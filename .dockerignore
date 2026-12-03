@@ -1,0 +1,100 @@
+# Dependencies
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js
+.next
+.next/cache
+out
+dist
+build
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.test.local
+.env.production.local
+.env*.local
+
+# Testing
+coverage
+.nyc_output
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+.cursor
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+docs
+README.md
+CHANGELOG.md
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Misc
+.vercel
+.terraform
+*.pem
+*.key
+*.cert
+
+# Large directories
+strapi-cms
+.cache
+
+# Data files
+*.csv
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+
+# ML models
+*.model
+*.pkl
+*.h5
+*.pth
+*.onnx
+*.pb
+
+# Test files
+test-mobile-sidebar.html
+test.txt
+
+Frontend
+
+node_modules
