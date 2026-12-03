@@ -1,0 +1,410 @@
+name: Dependabot Security Check
+
+on:
+  pull_request:
+    branches:
+      - main
+      - qa
+    types: [opened, synchronize, reopened]
+
+jobs:
+  dependabot-security-check:
+    name: Check Dependabot Security Alerts
+    runs-on: ubuntu-latest
+
+    # Only run on PRs from qa->main or develop->qa
+    if: |
+      (github.event.pull_request.base.ref == 'main' && github.event.pull_request.head.ref == 'qa') ||
+      (github.event.pull_request.base.ref == 'qa' && github.event.pull_request.head.ref == 'develop')
+    permissions:
+      contents: read
+      pull-requests: write
+      security-events: read
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "18"
+          cache: "npm"
+          cache-dependency-path: package-lock.json
+
+      - name: Check Dependabot Security Alerts (API)
+        id: check-alerts-api
+        continue-on-error: true
+        uses: actions/github-script@v7
+        with:
+          script: |
+            console.log('=== Dependabot Security Alert Check (API) ===');
+            console.log('Repository:', context.repo.owner + '/' + context.repo.repo);
+            console.log('PR Number:', context.issue.number);
+            try {
+              // Fetch Dependabot alerts using GitHub API
+              const { data: alerts } = await github.rest.dependabot.listAlertsForRepo({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                state: 'open'
+              });
+              
+              console.log('Alerts received:', Array.isArray(alerts) ? alerts.length : 'Not an array');
+              
+              if (!Array.isArray(alerts)) {
+                throw new Error('Unexpected response format');
+              }
+              
+              // Filter alerts by severity
+              const critical = alerts.filter(a => a.security_advisory?.severity === 'critical');
+              const high = alerts.filter(a => a.security_advisory?.severity === 'high');
+              const moderate = alerts.filter(a => a.security_advisory?.severity === 'moderate');
+              const low = alerts.filter(a => a.security_advisory?.severity === 'low');
+              const total = alerts.length;
+              
+              console.log('=== Dependabot Security Alerts ===');
+              console.log('Total alerts:', total);
+              console.log('Critical:', critical.length);
+              console.log('High:', high.length);
+              console.log('Moderate:', moderate.length);
+              console.log('Low:', low.length);
+              
+              // Set outputs
+              core.setOutput('critical_count', critical.length.toString());
+              core.setOutput('high_count', high.length.toString());
+              core.setOutput('moderate_count', moderate.length.toString());
+              core.setOutput('low_count', low.length.toString());
+              core.setOutput('total_count', total.toString());
+              core.setOutput('has_vulnerabilities', (total > 0).toString());
+              core.setOutput('api_available', 'true');
+              
+              // Generate report
+              let report = '#  Dependabot Security Alert Check\n\n';
+              report += '## Summary\n\n';
+              report += `| Severity | Count |\n`;
+              report += `|----------|-------|\n`;
+              report += `| 🔴 Critical | ${critical.length} |\n`;
+              report += `| 🟠 High | ${high.length} |\n`;
+              report += `| 🟡 Moderate | ${moderate.length} |\n`;
+              report += `| 🟢 Low | ${low.length} |\n`;
+              report += `| **Total** | **${total}** |\n\n`;
+              
+              if (total === 0) {
+                report += ' **No security alerts found!**\n\n';
+              } else {
+                report += '##  Security Alerts Detected\n\n';
+                report += '<details><summary>Click to view detailed alert list</summary>\n\n';
+                
+                // Show critical and high first
+                [...critical, ...high, ...moderate, ...low].slice(0, 20).forEach(alert => {
+                  const severity = alert.security_advisory?.severity || 'unknown';
+                  const emoji = severity === 'critical' ? '🔴' : severity === 'high' ? '🟠' : severity === 'moderate' ? '🟡' : '🟢';
+                  const packageName = alert.dependency?.package?.name || 'Unknown';
+                  const ecosystem = alert.dependency?.package?.ecosystem || 'npm';
+                  
+                  report += `### ${emoji} ${packageName} (${severity.toUpperCase()})\n`;
+                  report += `- **Package:** ${packageName}\n`;
+                  report += `- **Ecosystem:** ${ecosystem}\n`;
+                  report += `- **Severity:** ${severity}\n`;
+                  
+                  if (alert.security_advisory?.summary) {
+                    report += `- **Summary:** ${alert.security_advisory.summary.substring(0, 200)}...\n`;
+                  }
+                  
+                  if (alert.security_advisory?.cve_id) {
+                    report += `- **CVE:** ${alert.security_advisory.cve_id}\n`;
+                  }
+                  
+                  if (alert.html_url) {
+                    report += `- **View Alert:** [${alert.html_url}](${alert.html_url})\n`;
+                  }
+                  
+                  report += `\n`;
+                });
+                
+                if (total > 20) {
+                  report += `\n*... and ${total - 20} more alerts.*\n`;
+                }
+                
+                report += '</details>\n\n';
+                report += '##  Recommended Actions\n\n';
+                report += `1. Review the alerts in the [Security tab](https://github.com/${context.repo.owner}/${context.repo.repo}/security/dependabot)\n`;
+                report += '2. Merge Dependabot security update PRs if available\n';
+                report += '3. Manually update vulnerable packages\n';
+                report += '4. For critical/high severity, prioritize immediate fixes\n\n';
+              }
+              
+              report += `---\n*Report generated at: ${new Date().toISOString()}*\n`;
+              report += `*View all alerts: [Security Tab](https://github.com/${context.repo.owner}/${context.repo.repo}/security/dependabot)*\n`;
+              
+              core.setOutput('DEPENDABOT_REPORT', report);
+              
+            } catch (error) {
+              console.log('Dependabot API not available, will use npm audit fallback');
+              console.error('Error:', error.message);
+              core.setOutput('api_available', 'false');
+            }
+      - name: Check Security Vulnerabilities (npm audit fallback)
+        id: check-alerts-npm
+        if: steps.check-alerts-api.outputs.api_available != 'true'
+        continue-on-error: true
+        run: |
+          echo "Running npm audit (fallback method - works on all GitHub plans)..."
+          # Run npm audit and capture JSON output
+          npm audit --json > audit-report.json || true
+          # Parse the audit report
+          if [ -f audit-report.json ]; then
+            CRITICAL=$(node -e "const data = require('./audit-report.json'); console.log(data.metadata?.vulnerabilities?.critical || 0);" 2>/dev/null || echo "0")
+            HIGH=$(node -e "const data = require('./audit-report.json'); console.log(data.metadata?.vulnerabilities?.high || 0);" 2>/dev/null || echo "0")
+            MODERATE=$(node -e "const data = require('./audit-report.json'); console.log(data.metadata?.vulnerabilities?.moderate || 0);" 2>/dev/null || echo "0")
+            LOW=$(node -e "const data = require('./audit-report.json'); console.log(data.metadata?.vulnerabilities?.low || 0);" 2>/dev/null || echo "0")
+            TOTAL=$((CRITICAL + HIGH + MODERATE + LOW))
+            
+            echo "critical_count=$CRITICAL" >> $GITHUB_OUTPUT
+            echo "high_count=$HIGH" >> $GITHUB_OUTPUT
+            echo "moderate_count=$MODERATE" >> $GITHUB_OUTPUT
+            echo "low_count=$LOW" >> $GITHUB_OUTPUT
+            echo "total_count=$TOTAL" >> $GITHUB_OUTPUT
+            echo "has_vulnerabilities=$([ $TOTAL -gt 0 ] && echo 'true' || echo 'false')" >> $GITHUB_OUTPUT
+          else
+            echo "critical_count=0" >> $GITHUB_OUTPUT
+            echo "high_count=0" >> $GITHUB_OUTPUT
+            echo "moderate_count=0" >> $GITHUB_OUTPUT
+            echo "low_count=0" >> $GITHUB_OUTPUT
+            echo "total_count=0" >> $GITHUB_OUTPUT
+            echo "has_vulnerabilities=false" >> $GITHUB_OUTPUT
+          fi
+      - name: Output Vulnerability Details to GitHub Actions
+        if: steps.check-alerts-api.outputs.api_available != 'true' && steps.check-alerts-npm.outputs.has_vulnerabilities == 'true'
+        continue-on-error: true
+        run: |
+          echo "Extracting detailed vulnerability information..."
+          if [ -f audit-report.json ]; then
+            node << 'EOF'
+            const fs = require('fs');
+            const data = JSON.parse(fs.readFileSync('audit-report.json', 'utf8'));
+            
+            const vulnerabilities = [];
+            
+            // Extract vulnerabilities from the audit report
+            if (data.vulnerabilities) {
+              Object.entries(data.vulnerabilities).forEach(([name, vuln]) => {
+                if (vuln.severity === 'critical' || vuln.severity === 'high') {
+                  const via = vuln.via || [];
+                  const issues = via.filter(v => typeof v === 'object');
+                  
+                  issues.forEach(issue => {
+                    vulnerabilities.push({
+                      name: name,
+                      severity: vuln.severity,
+                      title: issue.title || issue.name || 'Unknown',
+                      url: issue.url || '',
+                      range: vuln.range || 'unknown'
+                    });
+                  });
+                }
+              });
+            }
+            
+            // Sort by severity (critical first)
+            vulnerabilities.sort((a, b) => {
+              if (a.severity === 'critical' && b.severity !== 'critical') return -1;
+              if (a.severity !== 'critical' && b.severity === 'critical') return 1;
+              return a.name.localeCompare(b.name);
+            });
+            
+            // Output as GitHub Actions annotations
+            console.log(`\n Found ${vulnerabilities.length} critical/high vulnerabilities:\n`);
+            vulnerabilities.forEach((vuln, index) => {
+              const severity = vuln.severity === 'critical' ? 'error' : 'error';
+              const emoji = vuln.severity === 'critical' ? '🔴' : '🟠';
+              const message = `${emoji} [${index + 1}/${vulnerabilities.length}] ${vuln.severity.toUpperCase()}: ${vuln.name}@${vuln.range} - ${vuln.title}`;
+              console.log(`::${severity}::${message}`);
+              if (vuln.url) {
+                console.log(`::${severity}::   📎 ${vuln.url}`);
+              }
+            });
+            EOF
+          else
+            echo " audit-report.json not found, skipping detailed output"
+          fi
+      - name: Generate Report (npm audit fallback)
+        id: generate-report-npm
+        if: steps.check-alerts-api.outputs.api_available != 'true'
+        continue-on-error: true
+        uses: actions/github-script@v7
+        env:
+          CRITICAL: ${{ steps.check-alerts-npm.outputs.critical_count }}
+          HIGH: ${{ steps.check-alerts-npm.outputs.high_count }}
+          MODERATE: ${{ steps.check-alerts-npm.outputs.moderate_count }}
+          LOW: ${{ steps.check-alerts-npm.outputs.low_count }}
+          TOTAL: ${{ steps.check-alerts-npm.outputs.total_count }}
+        with:
+          script: |
+            const fs = require('fs');
+            const path = require('path');
+            const critical = parseInt(process.env.CRITICAL || '0');
+            const high = parseInt(process.env.HIGH || '0');
+            const moderate = parseInt(process.env.MODERATE || '0');
+            const low = parseInt(process.env.LOW || '0');
+            const total = parseInt(process.env.TOTAL || '0');
+            let report = '#  Security Vulnerability Check\n\n';
+            report += '> **Note**: Using npm audit (fallback method) since Dependabot API requires GitHub Advanced Security.\n';
+            report += '> This check works on all GitHub plans (Free, Team, Enterprise).\n\n';
+            report += '## Summary\n\n';
+            report += `| Severity | Count |\n`;
+            report += `|----------|-------|\n`;
+            report += `| 🔴 Critical | ${critical} |\n`;
+            report += `| 🟠 High | ${high} |\n`;
+            report += `| 🟡 Moderate | ${moderate} |\n`;
+            report += `| 🟢 Low | ${low} |\n`;
+            report += `| **Total** | **${total}** |\n\n`;
+            if (total === 0) {
+              report += ' **No security vulnerabilities found!**\n\n';
+            } else {
+              report += '##  Security Vulnerabilities Detected\n\n';
+              
+              // Try to read and parse the audit report for detailed information
+              try {
+                const auditPath = path.join(process.cwd(), 'audit-report.json');
+                if (fs.existsSync(auditPath)) {
+                  const auditData = JSON.parse(fs.readFileSync(auditPath, 'utf8'));
+                  const vulnerabilities = [];
+                  
+                  if (auditData.vulnerabilities) {
+                    Object.entries(auditData.vulnerabilities).forEach(([name, vuln]) => {
+                      if (vuln.severity === 'critical' || vuln.severity === 'high') {
+                        const via = vuln.via || [];
+                        const issues = via.filter(v => typeof v === 'object');
+                        
+                        issues.forEach(issue => {
+                          vulnerabilities.push({
+                            name: name,
+                            severity: vuln.severity,
+                            title: issue.title || issue.name || 'Unknown vulnerability',
+                            url: issue.url || '',
+                            range: vuln.range || 'unknown',
+                            cwe: issue.cwe || ''
+                          });
+                        });
+                      }
+                    });
+                  }
+                  
+                  // Sort by severity (critical first, then high)
+                  vulnerabilities.sort((a, b) => {
+                    if (a.severity === 'critical' && b.severity !== 'critical') return -1;
+                    if (a.severity !== 'critical' && b.severity === 'critical') return 1;
+                    return a.name.localeCompare(b.name);
+                  });
+                  
+                  if (vulnerabilities.length > 0) {
+                    report += '<details><summary>Click to view detailed vulnerability list</summary>\n\n';
+                    
+                    vulnerabilities.slice(0, 30).forEach(vuln => {
+                      const emoji = vuln.severity === 'critical' ? '🔴' : '🟠';
+                      report += `### ${emoji} ${vuln.name} (${vuln.severity.toUpperCase()})\n`;
+                      report += `- **Package:** \`${vuln.name}\`\n`;
+                      report += `- **Affected versions:** \`${vuln.range}\`\n`;
+                      report += `- **Issue:** ${vuln.title}\n`;
+                      if (vuln.url) {
+                        report += `- **More info:** [${vuln.url}](${vuln.url})\n`;
+                      }
+                      if (vuln.cwe) {
+                        report += `- **CWE:** ${vuln.cwe}\n`;
+                      }
+                      report += '\n';
+                    });
+                    
+                    if (vulnerabilities.length > 30) {
+                      report += `\n*... and ${vulnerabilities.length - 30} more vulnerabilities.*\n`;
+                    }
+                    
+                    report += '</details>\n\n';
+                  }
+                }
+              } catch (error) {
+                console.log('Could not parse detailed vulnerability information:', error.message);
+              }
+              
+              report += '##  Recommended Actions\n\n';
+              report += '1. Run `npm audit` for full details\n';
+              report += '2. Run `npm audit fix` to automatically fix vulnerabilities\n';
+              report += '3. Run `npm audit fix --force` for major updates (use with caution)\n';
+              report += '4. For critical/high severity, prioritize immediate fixes\n';
+              report += '5. Test thoroughly after applying fixes\n\n';
+            }
+            report += `---\n*Report generated at: ${new Date().toISOString()}*\n`;
+            report += `*Method: npm audit (works on all GitHub plans)*\n`;
+            core.setOutput('DEPENDABOT_REPORT', report);
+            // Also set the counts for the final step
+            core.setOutput('critical_count', critical.toString());
+            core.setOutput('high_count', high.toString());
+            core.setOutput('moderate_count', moderate.toString());
+            core.setOutput('low_count', low.toString());
+            core.setOutput('total_count', total.toString());
+            core.setOutput('has_vulnerabilities', (total > 0).toString());
+      - name: Comment PR with Security Report
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/github-script@v7
+        env:
+          DEPENDABOT_REPORT: ${{ steps.check-alerts-api.outputs.DEPENDABOT_REPORT || steps.generate-report-npm.outputs.DEPENDABOT_REPORT }}
+        with:
+          script: |
+            const report = process.env.DEPENDABOT_REPORT || '## Security Vulnerability Check\n\n⚠️ Could not check security vulnerabilities. Please check workflow logs.';
+            // Find existing comment
+            const { data: comments } = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+            });
+            const botComment = comments.find(c => 
+              c.user.type === 'Bot' && 
+              (c.body.includes('Dependabot Security Alert Check') || c.body.includes('Security Vulnerability Check'))
+            );
+            if (botComment) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: botComment.id,
+                body: report
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                body: report
+              });
+            }
+      - name: Fail on critical/high vulnerabilities
+        if: always()
+        run: |
+          set +x  # Suppress command echoing for cleaner logs
+          CRITICAL="${{ steps.check-alerts-api.outputs.critical_count || steps.generate-report-npm.outputs.critical_count || '0' }}"
+          HIGH="${{ steps.check-alerts-api.outputs.high_count || steps.generate-report-npm.outputs.high_count || '0' }}"
+          API_AVAILABLE="${{ steps.check-alerts-api.outputs.api_available || 'false' }}"
+          TOTAL=$((CRITICAL + HIGH))
+          if [ "$CRITICAL" != "0" ] || [ "$HIGH" != "0" ]; then
+            echo ""
+            echo "::error::❌ Security vulnerabilities detected! Merging is blocked until vulnerabilities are resolved."
+            echo "::error::"
+            if [ "$API_AVAILABLE" == "true" ]; then
+              echo "::error::Security scan detected $CRITICAL critical and $HIGH high severity security alerts."
+              echo "::error::Total critical/high alerts: $TOTAL"
+              echo "::error::View all alerts: https://github.com/${{ github.repository }}/security/dependabot"
+            else
+              echo "::error::Security scan detected $CRITICAL critical and $HIGH high severity security vulnerabilities."
+              echo "::error::Total critical/high vulnerabilities: $TOTAL"
+              echo "::error::"
+              echo "::error::📋 Detailed vulnerability list is available in the PR comment above."
+              echo "::error::"
+              echo "::error::🔧 To fix: Run 'npm audit fix'"
+              echo "::error::   For details: Run 'npm audit'"
+            fi
+            echo "::error::"
+            echo "::error::⚠️  This check must pass before merging. Please review and fix vulnerabilities."
+            exit 1
+          else
+            echo "✅ Security check completed. No critical or high severity vulnerabilities found."
+          fi
