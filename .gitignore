@@ -18,6 +18,11 @@ node_modules
 .env.test
 .env.test.local
 .env.production.local
+.env*.local
+
+# Vercel CLI: project link, pulled environment variables (secrets) and
+# prebuilt output from `vercel link`, `vercel pull` and `vercel build`
+.vercel
 
 # Large directories
 .next/
