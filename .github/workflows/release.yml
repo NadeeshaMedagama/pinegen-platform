@@ -1,0 +1,147 @@
+# Release Workflow
+# Cuts a release from a version tag:
+#   1. checks the version, 2. runs the full CI/CD Pipeline checks on it,
+#   3. creates the GitHub release with generated notes, then
+#   4. publishes Docker images (Docker Hub, then GitHub Packages, which reuses
+#      the same build cache) and updates the Marketplace action tags.
+# Start it by pushing a tag (git tag v1.2.0 && git push origin v1.2.0) or with
+# "Run workflow" (it creates the tag on the branch you pick).
+# Production on Vercel is deployed by the CI/CD Pipeline on every push to main.
+name: Release
+
+on:
+  push:
+    tags:
+      - "v[0-9]+.[0-9]+.[0-9]+*"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to release, for example v1.2.0 or v1.3.0-rc.1 (the tag is created on the selected branch)
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ inputs.version || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    name: Prepare release
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      prerelease: ${{ steps.version.outputs.prerelease }}
+      sha: ${{ steps.version.outputs.sha }}
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check the version
+        id: version
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+          EVENT_NAME: ${{ github.event_name }}
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          version="${INPUT_VERSION:-$REF_NAME}"
+          version="${version// /}"
+          [[ "$version" == v* ]] || version="v${version}"
+          if [[ ! "$version" =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(-[0-9A-Za-z.-]+)?$ ]]; then
+            echo "::error title=Bad version::'$version' is not a semantic version like v1.2.0 or v1.3.0-rc.1."
+            exit 1
+          fi
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]] && git rev-parse -q --verify "refs/tags/$version" > /dev/null; then
+            echo "::error title=Tag exists::$version already exists. Pick a new version, or re-run the workflow of that tag."
+            exit 1
+          fi
+          prerelease="false"
+          [[ "$version" == *-* ]] && prerelease="true"
+          {
+            echo "version=$version"
+            echo "prerelease=$prerelease"
+            echo "sha=$(git rev-parse HEAD)"
+          } >> "$GITHUB_OUTPUT"
+          echo "Releasing $version (pre-release: $prerelease) from $(git rev-parse --short HEAD)"
+
+  verify:
+    name: Verify
+    needs: prepare
+    uses: ./.github/workflows/ci-cd.yml
+    permissions:
+      contents: read
+    secrets: inherit
+
+  github-release:
+    name: Create GitHub release
+    needs: [prepare, verify]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      VERSION: ${{ needs.prepare.outputs.version }}
+      PRERELEASE: ${{ needs.prepare.outputs.prerelease }}
+      SHA: ${{ needs.prepare.outputs.sha }}
+    steps:
+      - name: Create the release (and the tag, if it was started by hand)
+        run: |
+          if gh release view "$VERSION" --repo "$REPO" > /dev/null 2>&1; then
+            echo "Release $VERSION already exists; keeping it."
+            exit 0
+          fi
+          args=(release create "$VERSION" --repo "$REPO" --target "$SHA" --title "$VERSION" --generate-notes)
+          if [[ "$PRERELEASE" == "true" ]]; then
+            args+=(--prerelease --latest=false)
+          else
+            args+=(--latest)
+          fi
+          gh "${args[@]}"
+
+      - name: Write summary
+        run: |
+          url="$(gh release view "$VERSION" --repo "$REPO" --json url --jq .url)"
+          echo "### Release ${VERSION}: ${url}" >> "$GITHUB_STEP_SUMMARY"
+
+  publish-dockerhub:
+    name: Docker Hub
+    needs: [prepare, github-release]
+    uses: ./.github/workflows/publish-dockerhub.yml
+    with:
+      version: ${{ needs.prepare.outputs.version }}
+    permissions:
+      contents: read
+    secrets: inherit
+
+  publish-github-packages:
+    name: GitHub Packages
+    # After Docker Hub so the build cache is warm, but even if Docker Hub failed.
+    needs: [prepare, github-release, publish-dockerhub]
+    if: ${{ !cancelled() && needs.github-release.result == 'success' }}
+    uses: ./.github/workflows/publish-github-packages.yml
+    with:
+      version: ${{ needs.prepare.outputs.version }}
+    permissions:
+      contents: read
+      packages: write
+      attestations: write
+      id-token: write
+    secrets: inherit
+
+  publish-marketplace:
+    name: Marketplace action
+    needs: [prepare, github-release]
+    uses: ./.github/workflows/publish-marketplace.yml
+    with:
+      version: ${{ needs.prepare.outputs.version }}
+    permissions:
+      contents: write
+    secrets: inherit
