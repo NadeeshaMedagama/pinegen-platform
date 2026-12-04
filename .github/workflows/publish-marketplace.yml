@@ -1,0 +1,164 @@
+# Publish Marketplace
+# Publishes the root action (action.yml, "PineGen Vercel Deploy") for a release:
+# checks the Marketplace metadata, then points the floating major and minor
+# tags (v1, v1.2) at the release so users can write `uses: <owner>/<repo>@v1`.
+# - Called by release.yml for every release tag.
+# - Runs on pull requests that change action.yml (metadata check only).
+# - Can be run by hand for an existing release tag.
+#
+# GitHub has no API for the "Publish this Action to the GitHub Marketplace"
+# checkbox. It must be ticked once on a release in the web UI; the job summary
+# links to the page. The repository must be public to be listed.
+name: Publish Marketplace
+
+on:
+  workflow_call:
+    inputs:
+      version:
+        description: Release tag to publish, for example v1.2.0
+        type: string
+        required: true
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Existing release tag to publish (for example v1.2.0)
+        type: string
+        required: true
+  pull_request:
+    paths:
+      - action.yml
+      - .github/workflows/publish-marketplace.yml
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Check action.yml metadata
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.version != '' && format('refs/tags/{0}', inputs.version) || github.sha }}
+          persist-credentials: false
+
+      - name: Check Marketplace requirements
+        run: |
+          errors=0
+          fail() { echo "::error file=action.yml,title=Marketplace metadata::$1"; errors=$((errors + 1)); }
+
+          [[ -f action.yml ]] || { echo "::error::action.yml must be in the repository root."; exit 1; }
+          if [[ -f action.yaml ]]; then
+            fail "Keep only one metadata file: remove action.yaml."
+          fi
+
+          name="$(yq -r '.name // ""' action.yml)"
+          description="$(yq -r '.description // ""' action.yml)"
+          icon="$(yq -r '.branding.icon // ""' action.yml)"
+          color="$(yq -r '.branding.color // ""' action.yml)"
+          using="$(yq -r '.runs.using // ""' action.yml)"
+
+          [[ -n "$name" ]] || fail "name is required."
+          [[ -n "$description" ]] || fail "description is required."
+          if (( ${#description} > 125 )); then
+            fail "description is ${#description} characters; the Marketplace allows 125."
+          fi
+          [[ -n "$icon" ]] || fail "branding.icon is required (a Feather icon name)."
+          case "$color" in
+            white|black|yellow|blue|green|orange|red|purple|gray-dark) ;;
+            *) fail "branding.color '$color' is not one of white, black, yellow, blue, green, orange, red, purple, gray-dark." ;;
+          esac
+          case "$using" in
+            composite|docker|node20|node24) ;;
+            *) fail "runs.using '$using' is not a supported runtime." ;;
+          esac
+
+          undocumented="$(yq -r '.inputs // {} | to_entries | map(select((.value.description // "") == "")) | .[].key' action.yml)"
+          if [[ -n "$undocumented" ]]; then
+            fail "Inputs without a description: $(echo "$undocumented" | tr '\n' ' ')"
+          fi
+
+          if (( errors > 0 )); then
+            exit 1
+          fi
+          echo "action.yml is ready for the Marketplace: '$name' ($using, icon '$icon', color '$color')."
+
+  publish:
+    name: Update action tags
+    needs: validate
+    if: inputs.version != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      VERSION: ${{ inputs.version }}
+    steps:
+      - name: Find the release
+        id: release
+        run: |
+          if [[ ! "$VERSION" =~ ^v([0-9]+)\.([0-9]+)\.([0-9]+)(-[0-9A-Za-z.-]+)?$ ]]; then
+            echo "::error title=Bad version::'$VERSION' is not a release tag like v1.2.0."
+            exit 1
+          fi
+          major="v${BASH_REMATCH[1]}"
+          minor="v${BASH_REMATCH[1]}.${BASH_REMATCH[2]}"
+          prerelease="false"
+          [[ -n "${BASH_REMATCH[4]}" ]] && prerelease="true"
+
+          if ! url="$(gh release view "$VERSION" --repo "$REPO" --json url --jq .url 2>/dev/null)"; then
+            echo "::error title=No release::There is no GitHub release for $VERSION. Run the Release workflow first."
+            exit 1
+          fi
+          sha="$(gh api "repos/$REPO/commits/$VERSION" --jq .sha)"
+
+          {
+            echo "major=$major"
+            echo "minor=$minor"
+            echo "prerelease=$prerelease"
+            echo "url=$url"
+            echo "sha=$sha"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Point major and minor tags at the release
+        if: steps.release.outputs.prerelease == 'false'
+        env:
+          SHA: ${{ steps.release.outputs.sha }}
+          MAJOR: ${{ steps.release.outputs.major }}
+          MINOR: ${{ steps.release.outputs.minor }}
+        run: |
+          for tag in "$MAJOR" "$MINOR"; do
+            if gh api "repos/$REPO/git/ref/tags/$tag" --silent 2>/dev/null; then
+              gh api --method PATCH "repos/$REPO/git/refs/tags/$tag" -f sha="$SHA" -F force=true --silent
+              echo "Moved $tag to $SHA"
+            else
+              gh api --method POST "repos/$REPO/git/refs" -f ref="refs/tags/$tag" -f sha="$SHA" --silent
+              echo "Created $tag at $SHA"
+            fi
+          done
+
+      - name: Write summary
+        env:
+          URL: ${{ steps.release.outputs.url }}
+          MAJOR: ${{ steps.release.outputs.major }}
+          PRERELEASE: ${{ steps.release.outputs.prerelease }}
+        run: |
+          {
+            echo "### PineGen Vercel Deploy ${VERSION}"
+            echo ""
+            if [[ "$PRERELEASE" == "true" ]]; then
+              echo "Pre-release: the floating tags were not moved."
+            else
+              echo "Use it with: \`uses: ${REPO}@${MAJOR}\`"
+            fi
+            echo ""
+            echo "**List it on GitHub Marketplace** (web UI only, GitHub has no API for this):"
+            echo ""
+            echo "1. Make sure the repository is public."
+            echo "2. Open ${URL}, then click **Edit**."
+            echo "3. Tick **Publish this Action to the GitHub Marketplace**, pick the categories (first time only), then **Update release**."
+          } >> "$GITHUB_STEP_SUMMARY"

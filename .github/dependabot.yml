@@ -1,0 +1,73 @@
+# Dependabot updates
+# Weekly version updates for npm (root app + apps/cms workspace), GitHub
+# Actions and the Docker base images. Pull requests target `develop`;
+# Dependabot security updates always target the default branch (`main`).
+# Minor and patch updates are grouped into one pull request per ecosystem and
+# are auto-merged by dependabot-auto-merge.yml once CI passes.
+version: 2
+
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+      day: monday
+      time: "05:00"
+    open-pull-requests-limit: 10
+    # Wait a few days before taking a new release (supply-chain safety).
+    cooldown:
+      default-days: 3
+      semver-major-days: 14
+    commit-message:
+      prefix: chore
+      include: scope
+    groups:
+      npm-minor-and-patch:
+        applies-to: version-updates
+        update-types: [minor, patch]
+        patterns: ["*"]
+    ignore:
+      # Framework majors need a planned migration, not a bot pull request.
+      - dependency-name: next
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@next/*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: eslint-config-next
+        update-types: ["version-update:semver-major"]
+      - dependency-name: react
+        update-types: ["version-update:semver-major"]
+      - dependency-name: react-dom
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+      day: monday
+      time: "05:00"
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 3
+    commit-message:
+      prefix: ci
+    groups:
+      github-actions:
+        patterns: ["*"]
+
+  - package-ecosystem: docker
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+      day: monday
+      time: "05:00"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: chore
+      include: scope
+    ignore:
+      # Move to a new Node.js major on purpose (with .nvmrc and engines.node).
+      - dependency-name: node
+        update-types: ["version-update:semver-major"]

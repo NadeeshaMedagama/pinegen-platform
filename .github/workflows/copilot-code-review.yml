@@ -1,0 +1,54 @@
+# Copilot Code Review
+# Asks GitHub Copilot to review every ready (non-draft) pull request into main
+# or develop. Copilot follows .github/copilot-instructions.md.
+#
+# Needs a COPILOT_REVIEW_TOKEN secret: a fine-grained token of a user who has
+# GitHub Copilot with code review, with "Pull requests: Read and write" on this
+# repository. Without it the job is skipped with a notice.
+# Alternative without a token: Settings > Rules > Rulesets > "Automatically
+# request Copilot code review".
+name: Copilot Code Review
+
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review]
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+jobs:
+  request-review:
+    name: Request Copilot review
+    # Secrets are not available to pull requests from forks or Dependabot.
+    if: >-
+      github.event.pull_request.draft == false &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Request a review from Copilot
+        env:
+          GH_TOKEN: ${{ secrets.COPILOT_REVIEW_TOKEN }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          if [[ -z "$GH_TOKEN" ]]; then
+            echo "::notice title=Copilot review skipped::Add a COPILOT_REVIEW_TOKEN secret to request Copilot reviews automatically. See docs/CI_CD.md."
+            exit 0
+          fi
+
+          if gh pr edit "$PR_NUMBER" --repo "$REPO" --add-reviewer @copilot; then
+            echo "Requested a Copilot review on #$PR_NUMBER."
+            exit 0
+          fi
+
+          echo "gh could not add @copilot (older gh?); trying the REST API."
+          if gh api --method POST "repos/$REPO/pulls/$PR_NUMBER/requested_reviewers" \
+               -f 'reviewers[]=copilot-pull-request-reviewer[bot]' --silent; then
+            echo "Requested a Copilot review on #$PR_NUMBER."
+            exit 0
+          fi
+
+          echo "::warning title=Copilot review not requested::GitHub refused the request. Check that the token owner has Copilot code review and that the token can write pull requests."

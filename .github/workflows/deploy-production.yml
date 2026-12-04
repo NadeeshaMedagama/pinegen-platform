@@ -1,0 +1,136 @@
+# Deploy Production Workflow
+# Builds the app on the runner and deploys it to Vercel with the root action
+# (action.yml, "PineGen Vercel Deploy").
+# - Called by ci-cd.yml after CI passes on a push to main.
+# - Can also be run by hand from the Actions tab (production or preview).
+#
+# Needs secrets VERCEL_TOKEN, VERCEL_ORG_ID and VERCEL_PROJECT_ID (repository
+# or "production" environment). See docs/CI_CD.md.
+name: Deploy Production
+
+on:
+  workflow_call:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Vercel environment to deploy to
+        type: choice
+        options:
+          - production
+          - preview
+        default: production
+
+permissions:
+  contents: read
+
+concurrency:
+  # One deployment per environment at a time; queued runs wait, never cancel.
+  group: vercel-deploy-${{ inputs.environment || 'production' }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy to Vercel (${{ inputs.environment || 'production' }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: ${{ inputs.environment || 'production' }}
+      url: ${{ steps.vercel.outputs.deployment-url }}
+    env:
+      TARGET_ENV: ${{ inputs.environment || 'production' }}
+      # Same heap as the CI build job (scripts/build-with-progress.js would use 4 GB).
+      NODE_OPTIONS: --max-old-space-size=6144
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Check Vercel settings
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID || vars.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID || vars.VERCEL_PROJECT_ID }}
+        run: |
+          missing=()
+          [[ -n "$VERCEL_TOKEN" ]] || missing+=(VERCEL_TOKEN)
+          [[ -n "$VERCEL_ORG_ID" ]] || missing+=(VERCEL_ORG_ID)
+          [[ -n "$VERCEL_PROJECT_ID" ]] || missing+=(VERCEL_PROJECT_ID)
+          if (( ${#missing[@]} )); then
+            echo "::error title=Vercel not configured::Add these secrets in Settings > Secrets and variables > Actions: ${missing[*]}. See docs/CI_CD.md."
+            exit 1
+          fi
+
+      - name: Check out code
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # tags, so the app version comes from `git describe`
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      # public/js/config.js holds the public runtime URLs and keys. Set the
+      # RUNTIME_CONFIG_JS variable on the GitHub environment to deploy a
+      # different config.js (for example production values) without committing it.
+      - name: Apply runtime config for this environment
+        if: vars.RUNTIME_CONFIG_JS != ''
+        env:
+          RUNTIME_CONFIG_JS: ${{ vars.RUNTIME_CONFIG_JS }}
+        run: |
+          printf '%s\n' "$RUNTIME_CONFIG_JS" > public/js/config.js
+          # lib/serverConfigFromFile.ts and lib/serverPublicConfig.js look for this exact text.
+          if ! grep -qF 'window.env = {' public/js/config.js; then
+            echo "::error title=Bad RUNTIME_CONFIG_JS::The variable must hold the full config.js, with the object written as 'window.env = {' (one space on each side of '='), as in the committed file."
+            exit 1
+          fi
+          echo "Using public/js/config.js from the RUNTIME_CONFIG_JS variable of the '${TARGET_ENV}' environment."
+
+      # The committed config.js points at QA. Stop before production gets QA
+      # hosts, Stripe test keys or localhost URLs. Comments are ignored.
+      - name: Check the runtime config for production
+        if: env.TARGET_ENV == 'production'
+        run: |
+          config="$(sed -E 's#(^|[^:])//.*$#\1#' public/js/config.js)"
+          problems=""
+          if grep -q 'pk_test_' <<< "$config"; then problems+=" a Stripe test key (pk_test_);"; fi
+          if grep -qE '[./]qa\.' <<< "$config"; then problems+=" QA hosts (*.qa.*);"; fi
+          if grep -qE 'localhost|127\.0\.0\.1' <<< "$config"; then problems+=" localhost URLs;"; fi
+          if [[ -n "$problems" ]]; then
+            message="public/js/config.js has${problems%;}. Set the RUNTIME_CONFIG_JS variable"
+            message+=" on the 'production' environment (Settings > Environments > production)"
+            message+=" to your production config.js. See docs/CI_CD.md."
+            echo "::error title=QA config in production::${message}"
+            exit 1
+          fi
+          echo "public/js/config.js has no QA hosts, Stripe test keys or localhost URLs."
+
+      - name: Set app version
+        run: echo "APP_VERSION=$(git describe --tags --always)" >> "$GITHUB_ENV"
+
+      - name: Build and deploy to Vercel
+        id: vercel
+        uses: ./
+        with:
+          vercel-token: ${{ secrets.VERCEL_TOKEN }}
+          vercel-org-id: ${{ secrets.VERCEL_ORG_ID || vars.VERCEL_ORG_ID }}
+          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID || vars.VERCEL_PROJECT_ID }}
+          environment: ${{ env.TARGET_ENV }}
+          smoke-test-url: ${{ vars.SITE_URL }}
+          smoke-test-path: ${{ vars.SMOKE_TEST_PATH || '/' }}
+          bypass-secret: ${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
+
+      - name: Write summary
+        env:
+          DEPLOYMENT_URL: ${{ steps.vercel.outputs.deployment-url }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          COMMIT: ${{ github.sha }}
+        run: |
+          {
+            echo "### Deployed ${APP_VERSION} to ${TARGET_ENV}"
+            echo ""
+            echo "- Commit: \`${COMMIT}\`"
+            echo "- Deployment: ${DEPLOYMENT_URL}"
+            if [[ -n "$SITE_URL" ]]; then
+              echo "- Site: ${SITE_URL}"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"

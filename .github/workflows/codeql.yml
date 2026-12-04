@@ -1,0 +1,76 @@
+# CodeQL Security Analysis
+# Scans the JavaScript/TypeScript code and the GitHub Actions workflows for
+# security problems. Results appear under Security > Code scanning.
+#
+# Code scanning is free for public repositories. A private repository needs
+# GitHub Code Security (organizations only), so while this repository is
+# private the scan is skipped with a notice. If it is private but has Code
+# Security, set the repository variable CODE_SECURITY_ON_PRIVATE to true.
+# Keep CodeQL "default setup" switched off (Settings > Code security): this
+# workflow is the "advanced setup", and GitHub refuses results from both.
+name: CodeQL Security Analysis
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  schedule:
+    - cron: "27 3 * * 1" # Mondays 03:27 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: codeql-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  analyze:
+    name: Analyze (${{ matrix.language }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [javascript-typescript, actions]
+    steps:
+      - name: Check that code scanning is available
+        id: scan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ON_PRIVATE: ${{ vars.CODE_SECURITY_ON_PRIVATE }}
+        run: |
+          visibility="$(gh api "repos/$GITHUB_REPOSITORY" --jq .visibility 2> /dev/null)" || visibility=unknown
+          if [[ "$visibility" == "public" || "$ON_PRIVATE" == "true" ]]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=CodeQL skipped::This repository is ${visibility}. Code scanning is free once it is public; with GitHub Code Security, set the CODE_SECURITY_ON_PRIVATE variable to true."
+          fi
+
+      - name: Check out code
+        if: steps.scan.outputs.enabled == 'true'
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Initialize CodeQL
+        if: steps.scan.outputs.enabled == 'true'
+        uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+          queries: security-extended
+          config-file: ./.github/codeql/codeql-config.yml
+
+      - name: Analyze
+        if: steps.scan.outputs.enabled == 'true'
+        uses: github/codeql-action/analyze@v4
+        with:
+          category: /language:${{ matrix.language }}

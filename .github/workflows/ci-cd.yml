@@ -1,0 +1,224 @@
+# CI/CD Pipeline
+# - Pull requests and pushes to main/develop: type check, unit tests,
+#   production build, Docker image builds and (PRs) dependency review.
+# - Pushes to main: after type check, tests and build pass, deploy to Vercel
+#   production with deploy-production.yml.
+# - Release (release.yml) reuses this workflow to verify a tag before publishing.
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  # github.workflow is the caller's name when another workflow calls this one,
+  # so a release run never waits on (or cancels) a normal CI run.
+  group: ${{ github.workflow }}-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  CI: "true"
+  NEXT_TELEMETRY_DISABLED: "1"
+  NODE_OPTIONS: --max-old-space-size=6144
+
+jobs:
+  typecheck:
+    name: Type check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Type check (tsc --noEmit)
+        run: npm run lint
+
+  test:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      # Same as `npm run test:ci`, split in two steps so coverage gets a summary.
+      - name: Run Jest with coverage
+        run: >-
+          npx jest --ci --coverage --maxWorkers=2
+          --coverageReporters=json-summary
+          --coverageReporters=lcov
+          --coverageReporters=text-summary
+        env:
+          NODE_ENV: test
+          SUPPRESS_JEST_WARNINGS: "true"
+          DISABLE_COVERAGE_THRESHOLD: "true"
+
+      - name: Check geo constants match the Cloudflare worker
+        run: npm run test:geo-worker-sync
+
+      - name: Write coverage summary
+        if: always()
+        run: |
+          node <<'EOF'
+          const fs = require("fs");
+          const file = "coverage/coverage-summary.json";
+          if (!fs.existsSync(file)) {
+            console.log("No coverage summary found.");
+            process.exit(0);
+          }
+          const total = JSON.parse(fs.readFileSync(file, "utf8")).total;
+          const rows = ["lines", "statements", "functions", "branches"].map(
+            (key) => `| ${key} | ${total[key].pct.toFixed(2)}% | ${total[key].covered}/${total[key].total} |`,
+          );
+          fs.appendFileSync(
+            process.env.GITHUB_STEP_SUMMARY,
+            ["### Test coverage", "", "| Metric | Coverage | Covered |", "|---|---|---|", ...rows, ""].join("\n"),
+          );
+          EOF
+
+      - name: Upload coverage report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: coverage-report
+          path: coverage/
+          retention-days: 14
+          if-no-files-found: ignore
+
+  build:
+    name: Production build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      # No secrets on purpose: the build must work without them, as on Vercel
+      # and in Docker. Runtime secrets are only read when the server runs.
+      - name: Build
+        run: npm run build
+
+      - name: Check build output
+        run: |
+          test -f .next/BUILD_ID
+          test -f .next/standalone/server.js
+          # next.config.js traces public/js/config.js into every server route.
+          test -f .next/standalone/public/js/config.js
+          echo "Build ID: $(cat .next/BUILD_ID)"
+
+  docker:
+    name: Docker build (${{ matrix.name }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: app
+            dockerfile: Dockerfile
+          - name: cms
+            dockerfile: Dockerfile.cms
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v4
+
+      # Only pushes to main/develop write the cache, so PRs do not evict it.
+      - name: Build image (not pushed)
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          file: ${{ matrix.dockerfile }}
+          platforms: linux/amd64
+          push: false
+          build-args: |
+            APP_VERSION=ci-${{ github.sha }}
+          cache-from: type=gha,scope=pinegen-${{ matrix.name }}-amd64
+          cache-to: ${{ github.event_name == 'push' && format('type=gha,scope=pinegen-{0}-amd64,mode=max', matrix.name) || '' }}
+
+  dependency-review:
+    name: Dependency review
+    # Needs a public repository, or GitHub Code Security on a private one
+    # (then set the CODE_SECURITY_ON_PRIVATE variable to true).
+    if: >-
+      github.event_name == 'pull_request' &&
+      (!github.event.repository.private || vars.CODE_SECURITY_ON_PRIVATE == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Review new and changed dependencies
+        uses: actions/dependency-review-action@v5
+        with:
+          fail-on-severity: high
+
+  ci-result:
+    name: CI result
+    if: always()
+    needs: [typecheck, test, build, docker, dependency-review]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fail if any CI job failed
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          echo "$NEEDS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
+          echo "$NEEDS" | jq -e 'to_entries | all(.value.result == "success" or .value.result == "skipped")' > /dev/null
+
+  deploy-production:
+    name: Deploy production
+    needs: [typecheck, test, build]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/deploy-production.yml
+    permissions:
+      contents: read
+    secrets: inherit

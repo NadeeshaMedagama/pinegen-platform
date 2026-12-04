@@ -1,0 +1,272 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 PineGen AI
+# This file is MIT-licensed; the rest of the repository is proprietary (see LICENSE).
+name: PineGen Vercel Deploy
+description: Build a Vercel project on the GitHub runner, deploy the prebuilt output to Vercel, and smoke-test the live URL.
+author: PineGen AI
+
+branding:
+  icon: upload-cloud
+  color: green
+
+inputs:
+  vercel-token:
+    description: Vercel access token (create one at https://vercel.com/account/tokens). Pass it from a secret.
+    required: true
+  vercel-org-id:
+    description: Vercel team or user ID (`orgId` in .vercel/project.json after `vercel link`).
+    required: true
+  vercel-project-id:
+    description: Vercel project ID (`projectId` in .vercel/project.json after `vercel link`).
+    required: true
+  environment:
+    description: Target environment. `production`, `preview`, or the name of a custom Vercel environment.
+    required: false
+    default: preview
+  working-directory:
+    description: Directory that contains the project to deploy.
+    required: false
+    default: "."
+  node-version:
+    description: Node.js version to set up before building. Leave empty to use the Node.js already on the runner.
+    required: false
+    default: ""
+  vercel-cli-version:
+    description: Vercel CLI version to install (an npm version or range, for example `68` or `latest`).
+    required: false
+    default: "68"
+  prebuilt:
+    description: "`true` builds on the runner with `vercel build` and uploads the output. `false` uploads the source and lets Vercel build it."
+    required: false
+    default: "true"
+  archive:
+    description: Upload as one compressed archive (`tgz`), which is faster for projects with many files. Set to an empty string to upload files one by one.
+    required: false
+    default: tgz
+  smoke-test:
+    description: "`true` checks that the deployed site answers before the step succeeds."
+    required: false
+    default: "true"
+  smoke-test-url:
+    description: URL to check instead of the new deployment URL, for example your production domain.
+    required: false
+    default: ""
+  smoke-test-path:
+    description: Path appended to the URL that is checked, for example `/` or `/api/health`.
+    required: false
+    default: /
+  smoke-test-retries:
+    description: How many times to try the smoke test, 10 seconds apart.
+    required: false
+    default: "12"
+  bypass-secret:
+    description: Vercel "Protection Bypass for Automation" secret, needed to smoke-test deployments behind Vercel Authentication.
+    required: false
+    default: ""
+
+outputs:
+  deployment-url:
+    description: Unique URL of the new deployment.
+    value: ${{ steps.deploy.outputs.deployment-url }}
+  inspect-url:
+    description: Vercel dashboard URL for the deployment (empty if the CLI did not print one).
+    value: ${{ steps.deploy.outputs.inspect-url }}
+  smoke-test-status:
+    description: HTTP status the smoke test ended with (empty when the smoke test is off).
+    value: ${{ steps.smoke.outputs.status }}
+
+runs:
+  using: composite
+  steps:
+    - name: Check inputs
+      shell: bash
+      env:
+        VERCEL_TOKEN: ${{ inputs.vercel-token }}
+        VERCEL_ORG_ID: ${{ inputs.vercel-org-id }}
+        VERCEL_PROJECT_ID: ${{ inputs.vercel-project-id }}
+        TARGET_ENV: ${{ inputs.environment }}
+        WORKDIR: ${{ inputs.working-directory }}
+      run: |
+        set -euo pipefail
+        missing=()
+        [[ -n "$VERCEL_TOKEN" ]] || missing+=("vercel-token")
+        [[ -n "$VERCEL_ORG_ID" ]] || missing+=("vercel-org-id")
+        [[ -n "$VERCEL_PROJECT_ID" ]] || missing+=("vercel-project-id")
+        if (( ${#missing[@]} )); then
+          echo "::error title=PineGen Vercel Deploy::Missing required input(s): ${missing[*]}. Pass them from repository or environment secrets."
+          exit 1
+        fi
+        echo "::add-mask::$VERCEL_TOKEN"
+        if [[ ! "$TARGET_ENV" =~ ^[A-Za-z0-9_-]+$ ]]; then
+          echo "::error title=PineGen Vercel Deploy::environment must be production, preview, or a custom environment name (letters, digits, - and _)."
+          exit 1
+        fi
+        if [[ ! -d "$WORKDIR" ]]; then
+          echo "::error title=PineGen Vercel Deploy::working-directory '$WORKDIR' does not exist. Did you run actions/checkout first?"
+          exit 1
+        fi
+
+    - name: Set up Node.js
+      if: inputs.node-version != ''
+      uses: actions/setup-node@v7
+      with:
+        node-version: ${{ inputs.node-version }}
+
+    - name: Install Vercel CLI
+      shell: bash
+      env:
+        CLI_VERSION: ${{ inputs.vercel-cli-version }}
+      run: |
+        set -euo pipefail
+        npm install --global --no-audit --no-fund "vercel@${CLI_VERSION}"
+        vercel --version
+
+    - name: Pull Vercel project settings and environment variables
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        VERCEL_TOKEN: ${{ inputs.vercel-token }}
+        VERCEL_ORG_ID: ${{ inputs.vercel-org-id }}
+        VERCEL_PROJECT_ID: ${{ inputs.vercel-project-id }}
+        TARGET_ENV: ${{ inputs.environment }}
+      run: |
+        set -euo pipefail
+        vercel pull --yes --environment="$TARGET_ENV" --token="$VERCEL_TOKEN"
+
+    - name: Build on the runner
+      if: inputs.prebuilt == 'true'
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        VERCEL_TOKEN: ${{ inputs.vercel-token }}
+        VERCEL_ORG_ID: ${{ inputs.vercel-org-id }}
+        VERCEL_PROJECT_ID: ${{ inputs.vercel-project-id }}
+        TARGET_ENV: ${{ inputs.environment }}
+      run: |
+        set -euo pipefail
+        args=(build --token="$VERCEL_TOKEN")
+        case "$TARGET_ENV" in
+          production) args+=(--prod) ;;
+          preview) ;;
+          *) args+=(--target="$TARGET_ENV") ;;
+        esac
+        vercel "${args[@]}"
+
+    - name: Deploy to Vercel
+      id: deploy
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        VERCEL_TOKEN: ${{ inputs.vercel-token }}
+        VERCEL_ORG_ID: ${{ inputs.vercel-org-id }}
+        VERCEL_PROJECT_ID: ${{ inputs.vercel-project-id }}
+        TARGET_ENV: ${{ inputs.environment }}
+        PREBUILT: ${{ inputs.prebuilt }}
+        ARCHIVE: ${{ inputs.archive }}
+      run: |
+        set -euo pipefail
+        args=(deploy --token="$VERCEL_TOKEN")
+        [[ "$PREBUILT" == "true" ]] && args+=(--prebuilt)
+        [[ -n "$ARCHIVE" ]] && args+=(--archive="$ARCHIVE")
+        case "$TARGET_ENV" in
+          production) args+=(--prod) ;;
+          preview) ;;
+          *) args+=(--target="$TARGET_ENV") ;;
+        esac
+
+        # The CLI prints the deployment URL on stdout and progress on stderr.
+        out_file="$(mktemp)"
+        log_file="$(mktemp)"
+        set +e
+        vercel "${args[@]}" > "$out_file" 2> "$log_file"
+        rc=$?
+        set -e
+        cat "$log_file" >&2
+        if (( rc != 0 )); then
+          echo "::error title=PineGen Vercel Deploy::vercel deploy failed with exit code $rc. See the log above."
+          exit "$rc"
+        fi
+
+        deployment_url="$(grep -Eo 'https://[^[:space:]]+' "$out_file" | tail -n 1 || true)"
+        if [[ -z "$deployment_url" ]]; then
+          deployment_url="$(grep -Eo '(Production|Preview): https://[^[:space:]]+' "$log_file" | grep -Eo 'https://[^[:space:]]+' | tail -n 1 || true)"
+        fi
+        if [[ -z "$deployment_url" ]]; then
+          echo "::error title=PineGen Vercel Deploy::Could not read the deployment URL from the Vercel CLI output."
+          exit 1
+        fi
+        inspect_url="$(grep -Eo 'https://vercel\.com/[^[:space:]]+' "$log_file" | head -n 1 || true)"
+
+        echo "deployment-url=$deployment_url" >> "$GITHUB_OUTPUT"
+        echo "inspect-url=$inspect_url" >> "$GITHUB_OUTPUT"
+        echo "Deployed: $deployment_url"
+
+    - name: Smoke test
+      id: smoke
+      if: inputs.smoke-test == 'true'
+      shell: bash
+      env:
+        DEPLOYMENT_URL: ${{ steps.deploy.outputs.deployment-url }}
+        SMOKE_URL: ${{ inputs.smoke-test-url }}
+        SMOKE_PATH: ${{ inputs.smoke-test-path }}
+        RETRIES: ${{ inputs.smoke-test-retries }}
+        BYPASS_SECRET: ${{ inputs.bypass-secret }}
+      run: |
+        set -euo pipefail
+        base="${SMOKE_URL:-$DEPLOYMENT_URL}"
+        path="$SMOKE_PATH"
+        [[ "$path" == /* ]] || path="/$path"
+        target="${base%/}${path}"
+        if [[ ! "$RETRIES" =~ ^[1-9][0-9]*$ ]]; then
+          RETRIES=12
+        fi
+
+        curl_args=(--silent --show-error --location --max-time 30 --output /dev/null --write-out '%{http_code}')
+        if [[ -n "$BYPASS_SECRET" ]]; then
+          echo "::add-mask::$BYPASS_SECRET"
+          curl_args+=(--header "x-vercel-protection-bypass: $BYPASS_SECRET" --header "x-vercel-set-bypass-cookie: true" --cookie-jar "$(mktemp)")
+        fi
+
+        status=000
+        for attempt in $(seq 1 "$RETRIES"); do
+          status="$(curl "${curl_args[@]}" "$target" || echo 000)"
+          echo "Attempt $attempt/$RETRIES: HTTP $status from $target"
+          if [[ "$status" =~ ^[23][0-9][0-9]$ ]]; then
+            echo "status=$status" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [[ "$status" == "401" && -z "$BYPASS_SECRET" && -z "$SMOKE_URL" ]]; then
+            echo "status=$status" >> "$GITHUB_OUTPUT"
+            echo "::warning title=PineGen Vercel Deploy::The deployment URL is behind Vercel Authentication (HTTP 401), so it was not smoke-tested. Set smoke-test-url to a public domain or pass bypass-secret."
+            exit 0
+          fi
+          if (( attempt < RETRIES )); then
+            sleep 10
+          fi
+        done
+        echo "status=$status" >> "$GITHUB_OUTPUT"
+        echo "::error title=PineGen Vercel Deploy::Smoke test failed: $target answered HTTP $status. To undo a production deploy, run 'vercel rollback' or use Instant Rollback in the Vercel dashboard."
+        exit 1
+
+    - name: Write job summary
+      if: always() && steps.deploy.outputs.deployment-url != ''
+      shell: bash
+      env:
+        TARGET_ENV: ${{ inputs.environment }}
+        DEPLOYMENT_URL: ${{ steps.deploy.outputs.deployment-url }}
+        INSPECT_URL: ${{ steps.deploy.outputs.inspect-url }}
+        SMOKE_STATUS: ${{ steps.smoke.outputs.status }}
+      run: |
+        {
+          echo "### Vercel deployment (${TARGET_ENV})"
+          echo ""
+          echo "| | |"
+          echo "|---|---|"
+          echo "| Deployment | ${DEPLOYMENT_URL} |"
+          if [[ -n "$INSPECT_URL" ]]; then
+            echo "| Inspect | ${INSPECT_URL} |"
+          fi
+          if [[ -n "$SMOKE_STATUS" ]]; then
+            echo "| Smoke test | HTTP ${SMOKE_STATUS} |"
+          fi
+        } >> "$GITHUB_STEP_SUMMARY"
