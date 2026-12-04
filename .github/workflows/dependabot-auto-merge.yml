@@ -1,0 +1,117 @@
+# Dependabot Auto-merge
+# Approves Dependabot patch and minor updates into `develop` and turns on
+# GitHub auto-merge, so they merge by themselves once the required checks pass.
+# Major updates and pull requests into `main` (security updates, which deploy
+# production) are left for a person to review and merge.
+#
+# Repository settings this relies on (see docs/CI_CD.md):
+# - Settings > General > "Allow auto-merge".
+# - A ruleset (or branch protection) on `develop` that requires the
+#   "CI result" check. Without required checks this workflow does nothing,
+#   because GitHub would merge straight away, before CI finishes.
+# - Settings > Actions > General > "Allow GitHub Actions to create and approve
+#   pull requests", if the ruleset also requires an approving review.
+name: Dependabot Auto-merge
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  auto-merge:
+    name: Auto-merge minor and patch updates
+    if: >-
+      github.event.pull_request.user.login == 'dependabot[bot]' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+      PR_URL: ${{ github.event.pull_request.html_url }}
+      BASE: ${{ github.event.pull_request.base.ref }}
+      AUTO_MERGE_BRANCH: develop
+    steps:
+      - name: Read Dependabot metadata
+        id: meta
+        uses: dependabot/fetch-metadata@v3
+
+      - name: Decide whether to auto-merge
+        id: decide
+        env:
+          UPDATE_TYPE: ${{ steps.meta.outputs.update-type }}
+          DEPENDENCIES: ${{ steps.meta.outputs.dependency-names }}
+        run: |
+          # Prints the number the jq filter gives, or 0 if the API call fails.
+          count() {
+            local value
+            value="$(gh api "$1" --jq "$2" 2> /dev/null)" || value=0
+            [[ "$value" =~ ^[0-9]+$ ]] || value=0
+            echo "$value"
+          }
+          merge=false
+          reason=""
+          case "$UPDATE_TYPE" in
+            version-update:semver-patch|version-update:semver-minor) merge=true ;;
+            *) reason="it is a ${UPDATE_TYPE:-unknown} update" ;;
+          esac
+          if [[ "$merge" == "true" && "$BASE" != "$AUTO_MERGE_BRANCH" ]]; then
+            merge=false
+            reason="it targets '$BASE'; only '$AUTO_MERGE_BRANCH' is auto-merged"
+          fi
+          if [[ "$merge" == "true" ]]; then
+            ruleset_checks="$(count "repos/$REPO/rules/branches/$BASE" '[.[] | select(.type == "required_status_checks")] | length')"
+            classic_checks="$(count "repos/$REPO/branches/$BASE" '(.protection.required_status_checks.contexts // []) | length')"
+            if (( ruleset_checks + classic_checks == 0 )); then
+              merge=false
+              reason="'$BASE' has no required status checks, so GitHub would merge before CI finishes"
+              echo "::warning title=Auto-merge skipped::Add a ruleset on '$BASE' that requires the 'CI result' check. See docs/CI_CD.md."
+            fi
+          fi
+          echo "merge=$merge" >> "$GITHUB_OUTPUT"
+          echo "Dependencies: $DEPENDENCIES"
+          echo "Update type: ${UPDATE_TYPE:-unknown}"
+          if [[ "$merge" == "true" ]]; then
+            echo "Auto-merge: yes"
+          else
+            echo "Auto-merge: no, because $reason"
+          fi
+
+      - name: Approve
+        if: steps.decide.outputs.merge == 'true'
+        env:
+          UPDATE_TYPE: ${{ steps.meta.outputs.update-type }}
+        run: |
+          approved="$(gh pr view "$PR_URL" --json reviews --jq '[.reviews[] | select(.author.login == "github-actions" and .state == "APPROVED")] | length')" || approved=0
+          if [[ "$approved" =~ ^[1-9][0-9]*$ ]]; then
+            echo "Already approved."
+            exit 0
+          fi
+          if ! gh pr review "$PR_URL" --approve --body "Auto-approved ${UPDATE_TYPE#version-update:} update from Dependabot. It merges once the required checks pass."; then
+            echo "::warning title=Not approved::GitHub Actions may not approve pull requests here. If reviews are required, enable 'Allow GitHub Actions to create and approve pull requests'."
+          fi
+
+      - name: Turn on auto-merge (squash)
+        if: steps.decide.outputs.merge == 'true'
+        run: |
+          enabled="$(gh pr view "$PR_URL" --json autoMergeRequest --jq '.autoMergeRequest != null')" || enabled=false
+          if [[ "$enabled" == "true" ]]; then
+            echo "Auto-merge is already on."
+            exit 0
+          fi
+          if ! gh pr merge "$PR_URL" --auto --squash; then
+            echo "::warning title=Auto-merge not enabled::Turn on Settings > General > 'Allow auto-merge'."
+          fi
+
+      - name: Note major updates
+        if: >-
+          github.event.action == 'opened' &&
+          steps.meta.outputs.update-type == 'version-update:semver-major'
+        run: |
+          gh pr comment "$PR_URL" --body "Major version update: not auto-merged. Check the release notes for breaking changes, then merge by hand."
