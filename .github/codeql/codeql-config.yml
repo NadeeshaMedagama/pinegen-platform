@@ -1,0 +1,7 @@
+name: PineGen CodeQL config
+
+# Build output and the archived legacy pages are not scanned.
+paths-ignore:
+  - "**/.next"
+  - coverage
+  - archive
