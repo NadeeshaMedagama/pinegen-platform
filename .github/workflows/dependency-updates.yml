@@ -1,0 +1,119 @@
+# Dependency Updates
+# Weekly lockfile maintenance, alongside Dependabot (which handles the direct
+# dependencies in package.json):
+# - moves every package in package-lock.json, sub-dependencies included, to
+#   the newest version its package.json range allows (`npm update`), skipping
+#   packages pinned to a dist-tag such as "latest", which would jump a major,
+# - applies non-breaking `npm audit fix` changes,
+# - opens one pull request into `develop` with a report of what is still
+#   outdated (mostly major versions) and of open npm audit findings.
+#
+# Pull requests opened with the built-in GITHUB_TOKEN do not start other
+# workflows, so this workflow starts the CI/CD Pipeline on the branch itself.
+# Set a DEPENDENCY_UPDATE_TOKEN secret (fine-grained token: Contents and Pull
+# requests read/write) to have the pull request trigger CI normally instead.
+name: Dependency Updates
+
+on:
+  schedule:
+    - cron: "0 4 * * 3" # Wednesdays 04:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dependency-updates
+  cancel-in-progress: false
+
+env:
+  BASE_BRANCH: ${{ vars.DEPENDENCY_UPDATE_BASE || 'develop' }}
+  UPDATE_BRANCH: chore/dependency-updates
+
+jobs:
+  update:
+    name: Refresh dependencies
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - name: Check out ${{ env.BASE_BRANCH }}
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ env.BASE_BRANCH }}
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Refresh the lockfile within package.json ranges
+        run: |
+          # A file, not a pipe: if the helper fails, the step stops here instead
+          # of running a bare `npm update`, which would also move "latest" pins.
+          node .github/scripts/dependency-updates.mjs updatable > update-names.txt
+          echo "Refreshing $(wc -l < update-names.txt) packages."
+          xargs --no-run-if-empty npm update --workspaces --include-workspace-root --no-audit --no-fund < update-names.txt
+          rm -f update-names.txt
+
+      - name: Apply non-breaking npm audit fixes
+        run: npm audit fix --no-fund || echo "npm audit fix could not fix everything; see the report."
+
+      - name: Build the report
+        run: |
+          npm outdated --json --workspaces --include-workspace-root > outdated.json || true
+          npm audit --omit=dev --json > audit.json || true
+          {
+            echo "Weekly dependency refresh from the **Dependency Updates** workflow."
+            echo ""
+            echo "- Every package in the lockfile, sub-dependencies included, is moved to the newest version its package.json range allows."
+            echo "- Non-breaking \`npm audit fix\` changes are applied."
+            echo "- Packages pinned to \`latest\` and major upgrades are not touched."
+            echo ""
+            node .github/scripts/dependency-updates.mjs report outdated.json audit.json
+          } > dependency-report.md
+          cat dependency-report.md >> "$GITHUB_STEP_SUMMARY"
+          rm -f outdated.json audit.json
+
+      - name: Open or update the pull request
+        id: pr
+        uses: peter-evans/create-pull-request@v8
+        with:
+          token: ${{ secrets.DEPENDENCY_UPDATE_TOKEN || secrets.GITHUB_TOKEN }}
+          base: ${{ env.BASE_BRANCH }}
+          branch: ${{ env.UPDATE_BRANCH }}
+          delete-branch: true
+          add-paths: |
+            package.json
+            package-lock.json
+            apps/*/package.json
+          commit-message: "chore(deps): refresh lockfile and apply npm audit fixes"
+          title: "chore(deps): weekly dependency refresh"
+          body-path: dependency-report.md
+          labels: dependencies
+
+      - name: Start CI on the pull request branch
+        if: >-
+          steps.pr.outputs.pull-request-operation != '' &&
+          steps.pr.outputs.pull-request-operation != 'none' &&
+          steps.pr.outputs.pull-request-operation != 'closed'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HAS_PAT: ${{ secrets.DEPENDENCY_UPDATE_TOKEN != '' }}
+          PR_URL: ${{ steps.pr.outputs.pull-request-url }}
+        run: |
+          echo "Pull request: $PR_URL"
+          if [[ "$HAS_PAT" == "true" ]]; then
+            echo "The pull request was opened with DEPENDENCY_UPDATE_TOKEN, so CI starts on its own."
+            exit 0
+          fi
+          gh workflow run ci-cd.yml --repo "$GITHUB_REPOSITORY" --ref "$UPDATE_BRANCH"
+          echo "Started the CI/CD Pipeline on $UPDATE_BRANCH."
