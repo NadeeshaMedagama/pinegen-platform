@@ -1,0 +1,12 @@
+name = "pinegen-geo-router"
+main = "src/index.ts"
+compatibility_date = "2024-06-01"
+
+# Route in Cloudflare dashboard: pinegen.ai/* (or your production domain)
+# [routes]
+# pattern = "pinegen.ai/*"
+# zone_name = "pinegen.ai"
+
+[vars]
+GEO_REDIRECT_ENABLED = "true"
+# GEO_SKIP_HOSTS - set in Cloudflare dashboard (comma-separated CMS/staging hosts)

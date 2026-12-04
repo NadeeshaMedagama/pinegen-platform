@@ -1,0 +1,2232 @@
+{
+  "Hero": {
+    "title": "PineGen AI",
+    "subtitle": "Pine Script 生成器",
+    "titleLine1": "最佳 Pine Script AI 代码",
+    "titleLine2": "编辑器和生成器",
+    "description": "PineGen AI 帮助您生成 Pine Script 代码、修复错误并测试 TradingView 策略。",
+    "getStarted": "开始（免费）",
+    "startFreeTrial": "开始",
+    "generate": "生成",
+    "generateYourStrategy": "生成您的策略",
+    "bestPineScriptGenerator": "2026年最佳 Pine Script 生成器",
+    "phrases": {
+      "compiledCode": "编译代码",
+      "completeStrategies": "完整策略",
+      "withoutCoding": "无需编码",
+      "likeProDeveloper": "像专业开发者一样",
+      "withoutExplaining": "无需解释",
+      "fasterResults": "更快获得结果",
+      "customStrategyIdeas": "定制策略理念",
+      "privatelyYourself": "私密自我"
+    },
+    "promptTips": {
+      "rsiDivergence": "创建 RSI 背离策略...",
+      "movingAverage": "构建移动平均交叉系统...",
+      "volumeBreakout": "设计成交量突破检测器...",
+      "trendFollowing": "制作趋势跟踪指标...",
+      "volatilityStrategy": "生成波动率交易策略..."
+    },
+    "label": "为交易员而生。用结果说话。",
+    "stats": {
+      "users": "用户",
+      "strategies": "策略",
+      "successRate": "成功率",
+      "supportSystem": "支持系统"
+    }
+  },
+  "Features": {
+    "badge": "主要功能",
+    "title": "强大的功能",
+    "subtitle": "为每位交易者",
+    "description": "体验下一代 Pine Script 开发，使用专为现代交易者设计的 AI 驱动工具。",
+    "cards": {
+      "aiGenerator": {
+        "title": "AI 驱动的 Pine Script 生成器"
+      },
+      "chartPreview": {
+        "title": "实时 TradingView 图表预览"
+      },
+      "cleanCode": {
+        "title": "干净、无错误的 Pine Script 代码"
+      },
+      "customStrategy": {
+        "title": "自定义交易策略生成器"
+      },
+      "chatBased": {
+        "title": "基于聊天的无代码脚本编写"
+      },
+      "secureAccess": {
+        "title": "安全的 Pine Script 云访问"
+      }
+    }
+  },
+  "KeyFeaturesOfPineGenAI": {
+    "title": "PineGen AI 核心功能说明：",
+    "titleHighlight": "Pine Script",
+    "description": "生成、修复和回测 Pine Script 策略所需的一切工具。",
+    "startGeneratingCode": "开始生成代码",
+    "learnMore": "了解更多",
+    "tryPromptBuilder": "体验提示词生成器",
+    "InstantCodeGeneration": {
+      "title": "1) 即时代码生成",
+      "description": "PineGen AI 帮助您将纯英语的交易想法转化为适用于 TradingView 的 Pine Script，无需编程背景。",
+      "items": {
+        "item1": "用简单的语言描述您的策略",
+        "item2": "生成 TradingView Pine Script 的速度优于手动编写",
+        "item3": "非常适合初学者、交易员和非程序员",
+        "item4": "构建经过验证且可编译的策略代码",
+        "item5": "旨在实现更快速、无错误的策略构建"
+      }
+    },
+    "LivePreviewChart": {
+      "title": "2) 实时预览图表",
+      "description": "PineGen AI 提供内置的 TradingView 图表预览，让您通过视觉方式直观理解策略逻辑，无需猜测代码运行结果。",
+      "items": {
+        "item1": "更快速地预览策略表现",
+        "item2": "更清晰地理解入场、出场和逻辑",
+        "item3": "对 TradingView 新老用户均有帮助",
+        "item4": "使 Pine Script 创作更具实践性，降低技术门槛"
+      }
+    },
+    "BacktestingSummary": {
+      "title": "3) 回测摘要",
+      "description": "PineGen AI 协助交易员查看 TradingView 策略结果，以便在进一步优化脚本前快速了解其性能。",
+      "items": {
+        "item1": "一站式查看关键性能指标",
+        "item2": "更易于判断某个想法是否值得改进",
+        "item3": "让 Pine Script 策略回测更易于理解",
+        "item4": "将代码输出与实际交易表现紧密联系起来"
+      }
+    },
+    "IterativeRefinement": {
+      "title": "4) 迭代优化 / 代码重构",
+      "description": "PineGen AI 兼任 Pine Script AI 助手，随策略演进协助您完善交易规则、更新逻辑并优化结构。",
+      "items": {
+        "item1": "请求修改入场、出场、过滤条件或风险设置",
+        "item2": "重构代码，使其更简洁、易于管理",
+        "item3": "更快速地测试同一策略的新版本",
+        "item4": "适合追求持续优化的交易员"
+      }
+    },
+    "ChatContinuation": {
+      "title": "5) 对话续写",
+      "description": "无需重复编写提示词，PineGen AI 允许您在同一个对话中深入讨论，保持 AI 开发流程的一致性。",
+      "items": {
+        "item1": "无需重复背景即可添加新规则",
+        "item2": "通过追加提示词修改现有策略",
+        "item3": "更适合复杂策略的开发",
+        "item4": "使 Pine Script 生成过程更自然、更有引导性",
+        "item5": "从上次中断的地方继续",
+        "item6": "在聊天中保留之前的策略上下文"
+      }
+    },
+    "ChatThreadManagement": {
+      "title": "6) 对话列表管理",
+      "description": "PineGen AI 帮助交易员在独立的对话中管理不同的 AI 交易策略和脚本想法，避免混淆。",
+      "items": {
+        "item1": "将每个 Pine Script 策略保留在独立的工位中",
+        "item2": "更轻松地比较不同的交易概念",
+        "item3": "减少修订和实验过程中的混乱",
+        "item4": "随时回顾之前的对话记录",
+        "item5": "适合同时构建多个策略的活跃用户"
+      }
+    },
+    "PromptBuilder": {
+      "title": "7) 提示词生成器",
+      "description": "提示词生成器帮助用户清晰地构建请求，从而让 PineGen AI 生成更高质量的 Pine Script。",
+      "items": {
+        "item1": "引导初学者更清晰地描述策略",
+        "item2": "创建更优质的提示词以获得更佳输出",
+        "item3": "使入场、出场和逻辑请求更具体、完整",
+        "item4": "提升所生成 Pine Script 代码的质量",
+        "item5": "减少策略创作过程中的困惑"
+      }
+    },
+    "CodeExplanation": {
+      "title": "8) 代码解释",
+      "description": "通过清晰、易懂的说明了解 Pine Script 代码的运行机制。这有助于您更有信心地改进策略。",
+      "items": {
+        "item1": "更透彻地理解您的 Pine Script 代码",
+        "item2": "学习策略中每个部分的作用",
+        "item3": "更容易发现逻辑问题",
+        "item4": "基于深度理解改进您的交易策略"
+      }
+    }
+  },
+  "TradingStrategy": {
+    "titlePart1": "如何编写 Pine Script 策略",
+    "titlePart2": "三个简单步骤",
+    "subtitle": "无需代码。无需设置。PineGen AI 生成 Pine Script。",
+    "step1": {
+      "title": "描述想法",
+      "description": "用简单的英语描述您的 TradingView 策略规则。"
+    },
+    "step2": {
+      "title": "使用 AI 生成",
+      "description": "自动生成适用于 TradingView 的 Pine Script。"
+    },
+    "step3": {
+      "title": "图表实时验证",
+      "description": "在图表上进行预览和回测，然后快速优化。"
+    }
+  },
+  "Steps": {
+    "title": "从想法到执行 - 仅需四步",
+    "step1": {
+      "subtitle": "步骤 1",
+      "title": "描述您的策略",
+      "content": "每个伟大的交易策略都始于一个想法。有时是灵感的闪现，有时是无数小时盯着图表的产物。但往往，这些想法从未超越笔记本阶段。这就是 PineGen AI 改变故事的地方。",
+      "highlight": "您描述您的交易逻辑。没有术语，没有无尽的编码教程 - 只是您的概念，用简单的语言编写。"
+    },
+    "step2": {
+      "subtitle": "步骤 2",
+      "title": "AI 将想法转化为代码",
+      "content": "从那里开始转变。在几秒钟内，该想法被转换为生产就绪的 Pine Script 代码，干净地编写并针对 TradingView 进行了优化。无论是移动平均交叉、突破游戏还是剥头皮设置，您告诉我们策略，我们的 AI 会倾听。",
+      "highlight": "以前需要数小时 - 或雇佣开发人员的帮助 - 现在立即发生。"
+    },
+    "step3": {
+      "subtitle": "步骤 3",
+      "title": "看它变得生动",
+      "content": "但代码只是开始。使用 PineGen AI，您可以看到您的策略在实时 TradingView 图表上变得生动。实时观看信号出现。针对实时市场数据测试性能。感受来自知道您的代码不仅运行 - 它正确运行的信心。",
+      "highlight": "实时观看信号出现。针对实时市场数据测试性能。"
+    },
+    "step4": {
+      "subtitle": "步骤 4",
+      "title": "保存、导出和扩展",
+      "content": "当您准备好进一步时，您可以保存、导出或解锁为您提供更多动力的高级功能。将其存储在您的库中，完善它，或升级到为专业级交易构建的高级策略。以前缓慢、技术性的过程已成为无缝流程。",
+      "highlight": "从想法到代码到执行。这就是 PineGen AI 的承诺：将灵感转化为自动化，没有代码的障碍。"
+    }
+  },
+  "WhyChoose": {
+    "titlePart1": "为什么选择 PineGen AI",
+    "titlePart2": "用于 Pine Script 自动化",
+    "noCoding": {
+      "title": "无需编程",
+      "description": "使用简单的文本提示词创建 TradingView 策略。无需编程基础。"
+    },
+    "errorFree": {
+      "title": "无错误",
+      "description": "生成简洁的 Pine Script 代码，可在 Pine Script v6 中正确编译。"
+    },
+    "realTimeCompilation": {
+      "title": "实时代码编译",
+      "description": "即时生成、验证并测试 Pine Script。无需等待，无需手动修复。"
+    },
+    "costEffective": {
+      "title": "高性价比",
+      "description": "在快速构建高质量 TradingView 策略的同时，节省时间和金钱。"
+    },
+    "safeCloud": {
+      "title": "安全且基于云端",
+      "description": "Pine Script 策略安全地存储在云端，可随时随地访问。"
+    },
+    "smartDebugging": {
+      "title": "智能调试",
+      "description": "使用经过专门训练的 AI 调试器，即时修复损坏或不完整的 Pine Script。"
+    }
+  },
+  "StartBuilding": {
+    "title": "立即开始使用 PineGen AI 构建 TradingView 策略",
+    "description": "将交易想法转化为经AI验证的策略",
+    "descriptions": {
+      "landing": "将交易想法转化为经验证的 Pine Script 代码",
+      "about": "只需几点击即可用AI创建 Pine Script 策略。\n无需编码。无需困惑。",
+      "pricing": "只需几点击即可用AI创建 Pine Script 策略。\n无需编码。无需困惑。",
+      "default": "将交易想法转化为经AI验证的策略",
+      "welcome": "\"轻松构建 TradingView 策略\"",
+      "createAccount": "\"让 PineGen AI 成为想法与执行之间的桥梁\"",
+      "emailVerification": "\"让您的策略以想法的速度发展\"",
+      "loginIssues": "\"专注于逻辑。PineGen AI 处理其余\"",
+      "goodPrompt": "\"用 PineGen AI 让复杂想法可执行\"",
+      "longPrompts": "\"每个伟大策略都始于一个简单想法\"",
+      "chatMemory": "\"让您的策略以想法的速度发展\"",
+      "manageThreads": "\"让您的对话记录从草稿到最终脚本的旅程\"",
+      "promptBuilder": "\"把时间花在决策上，而不是调试上\"",
+      "exportSharing": "\"将想法转化为今天就能测试的策略\"",
+      "settingsAccount": "\"将策略思维转化为图表就绪的代码\"",
+      "howCreditsWork": "\"从想法到回测，无需编码障碍\"",
+      "billingFAQ": "\"PineGen AI 助您构建；数据助您相信。\"",
+      "support": "\"从提示到回测就绪的代码\"",
+      "troubleshootingHub": "\"通过更快的测试建立信心\""
+    },
+    "pricing": {
+      "title": "立即开始制定您的策略",
+      "description": "将复杂的自然语言提示词转换为零错误代码。无需编程。无需困惑。"
+    },
+    "referrals": {
+      "title": "免费 PineGen AI 积分，无需额外操作。",
+      "description": "分享您的推荐链接，当新用户加入 PineGen AI 时赚取积分。"
+    },
+    "buttonText": "开始"
+  },
+  "FeaturedUserGuides": {
+    "title": "精选 PineGen AI 资源",
+    "description": "探索我们的 PineGen AI 资源，发现利用 AI 构建更智能 Pine Script 策略所需的工具、指南和见解。",
+    "viewMoreArticles": "查看更多文章"
+  },
+  "ProductOverview": {
+    "title": "PineGen AI 是一款专为零编程基础交易者打造的 Pine Script 代码生成器，旨在帮助用户将交易创意转化为经过编译器验证的策略，从而实现更快速的优化、测试与改进。",
+    "subtitle": "PineGen AI 团队",
+    "viewCaseStudyBtn": "查看案例研究"
+  },
+  "FAQ": {
+    "title": "常见问题解答",
+    "description": "在通过 PineGen AI 创建您的第一个 Pine Script 策略之前，您需要了解的一切。",
+    "visitFAQPage": "访问常见问题解答页面",
+    "items": {
+      "whatIsPineGen": {
+        "question": "什么是 PineGen AI？",
+        "answer": "PineGen AI 是一款专为 TradingView 打造的 AI 驱动型 Pine Script 代码生成器。它通过无代码工作流、实时预览图表和回测摘要，帮助用户更快地生成、完善和解释 Pine Script 策略。"
+      },
+      "aiCreatePineScript": {
+        "question": "AI 可以帮助创建 TradingView 的 Pine Script 吗？",
+        "answer": "是的，AI 可以辅助创建 Pine Script，而 PineGen AI 旨在让这一过程变得更简单。通过 PineGen AI，您可以更快地将交易想法转化为代码，并利用其工作流来优化和测试您的 TradingView 策略。"
+      },
+      "freeTradingView": {
+        "question": "我可以免费使用 TradingView Pine Script 吗？",
+        "answer": "是的，您可以使用免费的 TradingView 账户运行 Pine Script。不过，某些高级功能、警报和工具可能取决于您的订阅计划。使用 PineGen AI，您可以借助 AI 更快地完成代码编写。"
+      },
+      "commonMistakes": {
+        "question": "常见的 Pine Script 编码错误有哪些？",
+        "answer": "最常见的错误包括重绘（repainting）问题、错误的入场/出场逻辑、风险管理设置不当以及语法错误。通过 PineGen AI 生成经过验证的结构化代码，可以有效减少此类问题。"
+      },
+      "difficulty": {
+        "question": "Pine Script 对初学者来说难学吗？",
+        "answer": "对于初学者来说，学习策略逻辑、语法和 TradingView 的特定规则确实具有挑战性。PineGen AI 通过简单的提示词（prompt）让初学者能够以更简单的方式创建、理解和完善策略。"
+      },
+      "automation": {
+        "question": "如何自动化 Pine Script 策略？",
+        "answer": "您可以通过在 TradingView 中编写策略逻辑并使用警报（Alerts）来触发自动化交易。PineGen AI 可以生成支持警报的代码，帮助您更快地准备好策略自动化。"
+      },
+      "freePineGen": {
+        "question": "PineGen AI 真的可以免费开始使用吗？",
+        "answer": "是的，PineGen AI 的入门非常简单且免费。新用户只需注册即可体验如何生成策略。免费开始使用："
+      },
+      "backtesting": {
+        "question": "如何对 Pine Script 策略进行回测？",
+        "answer": "您可以在 TradingView 中将策略应用于图表，并通过“策略测试器”查看其表现。PineGen AI 通过提供实时图表和回测预览，让创建和测试代码的过程更加直观。"
+      },
+      "pineVersion": {
+        "question": "TradingView 支持哪个版本的 Pine Script？",
+        "answer": "TradingView 目前主要支持 Pine Script v6，PineGen AI 同样使用 v6 版本生成代码。这确保了用户能利用最新的技术环境来构建策略。"
+      }
+    }
+  },
+  "ContactUs": {
+    "title": "您在 PineGen AI 的成功对我们至关重要！",
+    "description": "无论您是对 PineGen AI 有疑问、在过程中需要支持，还是想分享您的反馈，我们的团队都随时准备倾听并帮助您不断进步。",
+    "contactUs": "联系我们"
+  },
+  "Pricing": {
+    "badge": "选择您的计划",
+    "title": "价格与方案",
+    "description": "选择一个方案，开启您的 Pinegen AI Pine Script 之旅",
+    "loading": "正在加载价格...",
+    "CompareAllFeaturesBtn": "比较所有功能",
+    "mostPopularLabel": "最受欢迎",
+    "paymentsText1": "100% 安全支付保障，由以下提供支持 - ",
+    "paymentsText2": "Stripe 和 Paddle",
+    "toggle": {
+      "monthly": "按月",
+      "yearly": "按年",
+      "save": "节省 20%"
+    },
+    "perMonth": "/月",
+    "months": "个月",
+    "billedAnnually": "按年计费",
+    "creditsInfo": {
+      "title": "积分使用方式",
+      "codeFix": "代码 / 修复",
+      "explain": "解释",
+      "chatAsk": "聊天 / 提问"
+    },
+    "currentPlan": "当前方案",
+    "plans": {
+      "hobby": {
+        "name": "基础版",
+        "forBeginners": "适合初学者",
+        "description": "使用基础 Pine Script 生成和有限积分探索 PineGen AI。",
+        "price": "免费",
+        "priceDescription": "适合探索 PineGen AI 的初学者",
+        "whatsIncluded": "包含内容：",
+        "features": {
+          "credits": "5 积分 / 月",
+          "threads": "1 个对话对话框",
+          "promptBuilder": "提示词生成器",
+          "creditHistory": "查看积分历史",
+          "backtesting": "完整回测与预览",
+          "support": "有限的聊天支持 (低优先级)"
+        },
+        "getStarted": "免费开始使用",
+        "getStartedComparisionTable": "开始使用"
+      },
+      "pro": {
+        "name": "专业版",
+        "forActiveTraders": "适合活跃交易者",
+        "description": "适合需要更多 Pine Script 生成的交易者和开发者。",
+        "modalDescription": "适合构建更多策略的交易者。",
+        "priceDescription": "适合构建多种策略的活跃交易者",
+        "whatsIncluded": "包含内容：",
+        "features": {
+          "credits": "50 积分 / 月",
+          "threads": "5 个对话线程",
+          "promptBuilder": "提示词生成器",
+          "creditHistory": "查看积分历史",
+          "backtesting": "完整回测与预览",
+          "debugging": "代码解释与调试",
+          "support": "优先支持聊天",
+          "threadDelete": "线程删除功能",
+          "extraCredits": "购买额外积分"
+        },
+        "getStarted": "开始使用"
+      },
+      "business": {
+        "name": "商业版",
+        "forTradingTeams": "面向交易专家",
+        "description": "适合需要高产量生成的专业交易团队。",
+        "modalDescription": "适合需要更高生成量的团队。",
+        "priceDescription": "适合交易团队和专业开发者",
+        "whatsIncluded": "包含内容：",
+        "features": {
+          "credits": "每月 200 积分",
+          "threads": "20 个聊天会话",
+          "promptBuilder": "提示词生成器",
+          "creditHistory": "查看积分历史",
+          "backtesting": "完整回测与预览",
+          "debugging": "代码解释与调试",
+          "support": "高级支持聊天",
+          "threadManagement": "会话删除功能",
+          "extraCredits": "购买额外积分"
+        },
+        "getStarted": "开始使用"
+      },
+      "enterprise": {
+        "name": "企业版",
+        "forInstitutions": "面向企业团队",
+        "description": "适用于需要可扩展高产量生成的企业团队。",
+        "modalDescription": "适用于需要可扩展生成的企业团队。",
+        "whatsIncluded": "包含内容：",
+        "features": {
+          "everythingInBusinessPlus": "包含商业版全部功能，另有：",
+          "credits2500": "每月 2500 积分",
+          "unlimitedThreads": "无限聊天会话",
+          "bestPrioritySupport": "最佳优先支持",
+          "fasterAccurateAi": "更快、更准的 AI 生成",
+          "prioritizedPeakHours": "高峰时段优先生成",
+          "multiVariantStrategies": "同一策略多版本生成",
+          "freeStrategyOptimizations": "免费 AI 策略优化",
+          "teamWorkspaces": "团队工作区",
+          "fullApiAccess": "完整 PineGen AI API 权限",
+          "liveMarketStrategies": "基于实时市场的策略生成",
+          "multiSourceStrategies": "多源数据构建"
+        },
+        "contactSales": "联系销售",
+        "getStarted": "开始使用",
+        "comingSoon": "即将推出"
+      }
+    },
+    "modal": {
+      "title": "选择支付方式",
+      "monthly": "月度",
+      "annual": "年度",
+      "plans": {
+        "hobby": "业余计划",
+        "pro": "专业计划",
+        "business": "商业计划",
+        "enterprise": "企业计划"
+      },
+      "paymentMethods": {
+        "card": {
+          "title": "使用卡支付",
+          "description": "通过 Stripe 使用信用卡或借记卡"
+        }
+      },
+      "autoRenewal": {
+        "label": "启用自动续订",
+        "description": "保存您的卡以便未来无缝支付"
+      },
+      "securityNote": "您的支付信息是安全且加密的"
+    },
+    "notifications": {
+      "quotaReset": "您的订阅已续订，此期间的配额已重置！",
+      "dismiss": "关闭"
+    },
+    "extraCredits": {
+      "title": "需要更多积分？",
+      "description": "您已达到每月 AI 代码生成限制。您可以购买额外生成次数，以在下一个计费日期之前继续使用服务。",
+      "button": "购买额外积分"
+    },
+    "comingSoon": "即将推出",
+    "comparison": {
+      "title": "比较定价计划与功能",
+      "subtitle": "查看每个 PineGen AI 定价计划中包含的内容",
+      "features": "功能",
+      "comingSoonBadge": "即将推出",
+      "sections": {
+        "usageAccess": "使用与访问",
+        "aiGenerationFeatures": "AI 生成功能",
+        "strategyBuildingLogic": "策略构建逻辑",
+        "workspaceManagement": "工作区管理",
+        "testingOptimizationAnalysis": "测试与优化分析",
+        "developerAdvancedAccess": "开发者高级访问",
+        "supportAccountServices": "支持与账户服务"
+      },
+      "rows": {
+        "creditsPerMonth": "每月积分",
+        "extraCreditsPurchase": "购买额外积分",
+        "multiLanguageInterface": "多语言界面",
+        "paymentMethods": "支付方式 (银行卡 / 加密货币)",
+        "aiChatRefinement": "AI 对话细化",
+        "fasterAiGenerations": "更快速、更准确的 AI 生成",
+        "prioritizedPeakGenerations": "高峰时段优先生成",
+        "multiVariantGeneration": "生成具有多种变体的同一策略",
+        "multiSourceBuild": "源自多个数据源",
+        "liveMarketStrategies": "基于实时市场的策略生成",
+        "multiIndicatorSupport": "多指标支持",
+        "multiTimeframeLogic": "多时间框架逻辑",
+        "riskManagement": "风险管理",
+        "templatesAccess": "访问模板",
+        "conversationThreads": "对话线程",
+        "scriptSavingManagement": "脚本保存与管理",
+        "teamWorkspaces": "团队工作区",
+        "backtestingPreview": "回测与预览",
+        "codeExplanationDebugging": "代码解释与调试",
+        "freeAiStrategyOptimizations": "免费 AI 策略优化",
+        "supportLevel": "支持级别",
+        "dedicatedAccountManager": "专属客户经理",
+        "pineGenAiApiAccess": "完整的 PineGen AI API 访问权限",
+        "limited": "有限",
+        "unlimited": "无限",
+        "priorityUnlimited": "优先 + 无限",
+        "bestPrioritySupport": "顶级优先支持"
+      }
+    },
+    "faqSection": {
+      "title": "FAQ",
+      "creditsAndReset": {
+        "question": "什么是额度（Credit）？它是如何使用的？",
+        "answer": "在 PineGen AI 中，额度是您订阅方案中的月度使用单位。当您使用平台的 AI 功能（如生成、优化、解释 Pine Script 代码）时，会消耗相应的额度。您每月获得的额度数量取决于您所选的套餐。"
+      },
+      "freeTierAvailability": {
+        "question": "PineGen AI 是免费使用的吗？",
+        "answer1": "是的。PineGen AI 提供一个名为 Basic 的免费方案。",
+        "answer2": "免费方案旨在帮助刚开始使用 AI 生成 Pine Script 的用户。它每月包含 5 个额度、1 个聊天会话、提示词生成器、额度历史记录、完整的策略回测与预览，以及受限的低优先级支持。",
+        "answer3": "PineGen AI 可以免费使用，但与 Pro、Business 和 Enterprise 等付费方案相比，免费方案的限制较多。",
+        "answerWithoutEnterprise": "PineGen AI 可以免费使用，但与 Pro 和 Business 等付费计划相比，免费计划的限制较低。"
+      },
+      "starterPlanDetails": {
+        "question": "免费方案和 $39 (Pro) 方案之间的主要区别是什么？",
+        "answer1": "免费方案专为初学者设计。它每月包含 5 个额度和 1 个聊天会话，具备提示词生成器和回测等基础功能，主要用于体验平台。",
+        "answer2": "Pro 方案（$39/月）专为经常使用 PineGen AI 的活跃用户打造。它将额度提高到每月 50 个和 5 个聊天会话，并增加了代码解释与调试、优先级支持、会话管理以及购买额外额度的功能。",
+        "answer3": "免费方案适用于测试和学习，而 Pro 方案则为常规的策略构建提供了更大的灵活性、更高的上限和更好的支持。"
+      },
+      "differenceBetweenStarterAndBusinessPlan": {
+        "question": "$39 (Pro) 方案和 $99 (Business) 方案的主要区别是什么？",
+        "answer1": "Pro 方案面向希望突破免费限制的个人交易者和开发者。它每月提供 50 个额度，支持适度的策略生成和测试。如果您正在按自己的节奏积极构建策略，这个方案非常理想。",
+        "answer2": "Business 方案专为更高强度的使用和更复杂的流程而设计。它将额度增加到每月 200 个，聊天会话扩展至 20 个。除 Pro 方案的所有功能外，它还提供高级支持，适合更频繁依赖本平台的用户。"
+      },
+      "differenceBetweenBusinessAndEnterprisePlan": {
+        "question": "$99 (Business) 方案和 $999 (Enterprise) 方案之间有什么区别？",
+        "answer1": "Business 方案（$99/月）面向需要更高使用量的专业人士和小型团队。它包含每月 200 个额度和 20 个会话，适合频繁生成和优化策略的用户。",
+        "answer2": "Enterprise 方案（$999/月）专为大型团队和高规模运营设计。它包含了 Business 方案的所有功能，并将额度大幅扩展至每月 2500 个，且提供无限聊天会话。此外，它还提供最高优先级的支持、完整的 API 访问权限、多变体策略生成以及团队协作功能。"
+      },
+      "planUpgradeProcess": {
+        "question": "如果额度用完了怎么办？",
+        "answer1": "如果额度用完，在获得新额度之前，您将无法生成新的策略。",
+        "answer2": "您可以等待下一个账单周期开始时额度重置，也可以升级您的方案，或者购买额外的额度（仅限付费用户）。"
+      },
+      "usageTracking": {
+        "question": "如何查看额度历史记录？",
+        "answer": "要查看您的额度历史记录，请打开应用并检查提示框附近的“额度使用情况（Credit Usage）”部分。您也可以通过点击个人头像，打开“设置”，然后选择“额度使用情况”来查看。"
+      },
+      "enterprisePlanSuitability": {
+        "question": "Enterprise 方案适合哪些人？",
+        "answer": "Enterprise 方案适用于需要更高限额和高级功能的团队或高频用户。它最适合需要每月 2500 个额度、无限聊天会话、团队工作区、完整 API 访问和更快 AI 生成速度的企业。"
+      },
+      "promptRefinement": {
+        "question": "什么是提示词生成器（Prompt Builder）？",
+        "answer": "提示词生成器是一个帮助您创建更好策略生成指令的功能。它会引导您清晰地构建请求，帮助您定义进场条件、出场条件、指标、过滤器和风险管理，让描述策略变得更加容易。"
+      },
+      "advancedBacktesting": {
+        "question": "Enterprise 方案生成代码的速度是最快的吗？",
+        "answer1": "所有 PineGen AI 方案都能生成高质量的 Pine Script 代码。不过，Enterprise 方案提供最快且最高优先级的生成速度。",
+        "answer2": "虽然免费、Pro 和 Business 方案也能高效生成代码，但 Enterprise 用户在高峰时段享有最高优先级，处理速度和性能更强。"
+      },
+      "multiVariantGeneration": {
+        "question": "“多变体策略生成”是什么意思？",
+        "answer": "这意味着您可以针对同一个策略创意生成多个版本，以便比较不同的逻辑变体。此功能仅在 Enterprise 方案中提供，让测试替代方案变得更简单。"
+      },
+      "aiAnalysis": {
+        "question": "高级 AI 模型如何改进策略生成？",
+        "answer": "此功能仅限 Enterprise 方案。它使用更强大的 AI 系统来更准确地理解您的策略构思，并生成更简洁、更可靠的 Pine Script 代码，从而减少修复工作。"
+      },
+      "priorityProcessing": {
+        "question": "什么是优先级计算（Priority Compute）？它在高峰时段有什么帮助？",
+        "answer": "此功能仅限 Enterprise 方案。当需求量大时，它会优先处理您的生成请求，帮助缩短多人同时使用时的等待时间。"
+      },
+      "apiAccess": {
+        "question": "使用完整 API 访问权限可以做什么？",
+        "answer": "您可以将 PineGen AI 连接到您自己的应用程序或系统，并利用完整的 API 访问权限实现策略生成的自动化。"
+      },
+      "strategyDiscovery": {
+        "question": "实时策略发现（Real-Time Strategy Discovery）意味着什么？",
+        "answer": "它有助于根据当前市场状况而非仅依靠静态输入来生成策略。此功能仅在 Enterprise 方案中提供，旨在增强策略的时效性。"
+      },
+      "backtestSpeed": {
+        "question": "多源情报（Multi-Source Intelligence）如何提升策略质量？",
+        "answer1": "它通过整合多个信息源而非单一输入来构建策略，从而产生更全面、更有依据的输出。",
+        "answer2": "该功能仅限 Enterprise 方案，它与实时市场策略生成相辅相成，目标是使生成的策略在整体上更具相关性和竞争力。"
+      },
+      "planDowngrade": {
+        "question": "我可以随时取消方案吗？",
+        "answer": "是的，您可以随时取消订阅。取消后，您的方案将持续有效至当前计费周期结束，之后将不再产生费用。"
+      }
+    }
+  },
+  "Header": {
+    "aboutUs": "关于我们",
+    "pricing": "价格",
+    "manual": "手册",
+    "blogs": "博客",
+    "resources": "资源",
+    "learnInDepth": "深入学习",
+    "support": "支持",
+    "help": "帮助",
+    "contactUs": "联系我们",
+    "faq": "常见问题",
+    "language": "语言",
+    "login": "登录",
+    "getStarted": "开始",
+    "referrals": "推荐"
+  },
+  "Referrals": {
+    "hero": {
+      "title": "PineGen AI 推荐计划",
+      "description": "邀请交易者。赚取免费 PineGen AI 积分。与朋友、交易社区或团队成员分享您的推荐链接。当他们加入 PineGen AI、验证邮箱并开始使用平台时，您将自动获得奖励积分。",
+      "cta": "获取推荐链接",
+      "howItWorks": "如何运作",
+      "alreadyHaveAccount": "已有账户？",
+      "loginDashboard": "登录查看推荐仪表板"
+    },
+    "howItWorks": {
+      "title": "如何运作",
+      "steps": {
+        "step1": {
+          "title": "步骤 1：登录 PineGen AI",
+          "description": "在 Web、Android、iPhone 或 iPad 上获取推荐页面链接，通过电子邮件、社交媒体或任何与朋友交流的地方分享。"
+        },
+        "step2": {
+          "title": "步骤 2：分享推荐链接",
+          "description": "将链接发送给朋友、交易群组、Discord 社区、Telegram 群组或任何想更快生成 Pine Script 策略的人。"
+        },
+        "step3": {
+          "title": "步骤 3：赚取免费积分",
+          "description": "当您的推荐用户注册、验证邮箱并开始使用 PineGen AI 时，奖励积分将自动添加到您的账户。"
+        }
+      }
+    },
+    "faq": {
+      "title": "PineGen AI 推荐计划常见问题：",
+      "items": {
+        "q1": {
+          "question": "如何获取推荐链接？",
+          "answer": "登录 PineGen AI，打开推荐页面，创建账户并复制您的唯一推荐链接。您可以与朋友、交易社区或团队成员分享。"
+        },
+        "q2": {
+          "question": "如何赚取积分？",
+          "answer": "当有人通过您的推荐链接加入 PineGen AI、验证邮箱并开始使用平台时，您即可赚取积分。"
+        },
+        "q3": {
+          "question": "我可以赚取多少积分？",
+          "answer": "有效注册可获得积分，被推荐用户升级至 Pro 或 Business 还可获得额外奖励。"
+        },
+        "q4": {
+          "question": "如果被推荐人使用不同的邮箱，我还能获得积分吗？",
+          "answer": "仅当被推荐人在注册时与您的推荐链接或代码关联时才会发放积分。"
+        },
+        "q5": {
+          "question": "积分何时添加到我的账户？",
+          "answer": "推荐用户被验证、升级或标记为有效后，积分将自动添加。"
+        },
+        "q6": {
+          "question": "我可以推荐自己吗？",
+          "answer": "不可以。自我推荐、重复账户、虚假注册和可疑活动不符合奖励条件。"
+        },
+        "q7": {
+          "question": "如何跟踪我的进度？",
+          "answer": "注册并登录后，您可以查看包含所有重要指标的仪表板，包括实时对话和已赚积分。"
+        }
+      }
+    },
+    "dashboard": {
+      "header": {
+        "dashboard": "仪表板",
+        "backToApp": "返回 PineGen AI"
+      },
+      "earnCard": {
+        "title": "赚取免费 PineGen AI 积分",
+        "shareLinkLabel": "分享您的推荐链接",
+        "copy": "复制",
+        "copied": "已复制",
+        "emailInviteLabel": "通过邮件发送邀请",
+        "emailPlaceholder": "邮箱",
+        "sendInvitation": "发送邀请",
+        "sending": "发送中…",
+        "socialLabel": "发布到社交媒体",
+        "socialHint": "Instagram 和 YouTube 会将您的链接复制到剪贴板。",
+        "shareOn": "分享到 {platform}",
+        "inviteErrorEmpty": "请输入邮箱地址。",
+        "inviteErrorGeneric": "发送邀请失败。",
+        "inviteSuccess": "邀请发送成功。"
+      },
+      "yourReferrals": "您的推荐",
+      "credits": {
+        "total": "推荐积分总计",
+        "available": "可用积分",
+        "pending": "待处理积分",
+        "withdraw": "提现"
+      },
+      "statsCard": {
+        "title": "推荐统计",
+        "linkClicks": "链接点击",
+        "signups": "注册数",
+        "verifiedUsers": "已验证用户",
+        "proReferrals": "Pro 推荐",
+        "businessReferrals": "Business 推荐",
+        "creditsEarned": "已赚积分"
+      },
+      "usersTable": {
+        "title": "推荐用户表",
+        "empty": "暂无推荐用户。分享您的链接开始吧。",
+        "user": "用户",
+        "plan": "套餐",
+        "status": "状态",
+        "reward": "奖励",
+        "rewardCredits": "{count} 积分"
+      },
+      "seeMore": "查看更多",
+      "seeLess": "收起",
+      "status": {
+        "paid": "已支付",
+        "pending": "待处理",
+        "rejected": "已拒绝"
+      },
+      "plans": {
+        "hobby": "免费",
+        "pro": "Pro",
+        "business": "Business"
+      },
+      "loadError": "无法加载推荐数据。请刷新页面。",
+      "sessionExpired": "会话已过期。请重新登录以查看推荐仪表盘。",
+      "sessionExpiredSignIn": "登录",
+      "usersLoadWarning": "无法加载推荐用户列表。统计数据和链接仍可用。",
+      "usersPageError": "无法加载此页。将显示上次成功加载的页面。",
+      "usersLoading": "正在加载推荐",
+      "pagination": {
+        "previous": "上一页",
+        "next": "下一页",
+        "page": "第 {page} 页，共 {totalPages} 页"
+      },
+      "menu": {
+        "upgradePlan": "升级套餐",
+        "help": "帮助",
+        "helpCenter": "帮助中心",
+        "termsOfService": "服务条款",
+        "privacyPolicy": "隐私政策",
+        "logout": "退出登录"
+      },
+      "signOut": {
+        "title": "退出联盟专区？",
+        "description": "确定要退出联盟专区吗？您可以随时重新登录以访问推荐仪表板和奖励。",
+        "stay": "不，留在这里",
+        "confirm": "是的，退出",
+        "signingOut": "正在退出…",
+        "close": "关闭"
+      }
+    }
+  },
+  "Footer": {
+    "tagline": "Pine Script代码编辑器和生成器",
+    "taglineSecondary": "无需编码",
+    "followUs": "关注我们",
+    "quickLinks": "快速链接",
+    "home": "首页",
+    "pricing": "价格",
+    "manual": "手册",
+    "faq": "常见问题",
+    "aboutUs": "关于我们",
+    "contactUs": "联系我们",
+    "systemStatus": "系统状态",
+    "blogs": "博客",
+    "resources": "资源",
+    "support": "支持",
+    "helpCenter": "帮助中心",
+    "privacyPolicy": "隐私政策",
+    "refundPolicy": "退款政策",
+    "termsOfService": "服务条款",
+    "copyright": "©{year} PineGen AI. 保留所有权利",
+    "productInfo": "Ranga Technologies (Pvt) Ltd 产品",
+    "siteMap": "网站地图"
+  },
+  "Contact": {
+    "hero": {
+      "title": "联系我们",
+      "subtitle": "使用 PineGen AI 时遇到问题？全天候与我们聊天，我们会帮您解决。"
+    },
+    "getInTouch": {
+      "title": "取得联系",
+      "subtitle": "简单告诉我们你的需求，我们的团队会尽快回复你。"
+    },
+    "cards": {
+      "email": {
+        "label": "发送电子邮件",
+        "description": "如有产品、账单或支持相关问题，可随时联系团队。",
+        "email": "pinescriptsai@gmail.com"
+      },
+      "meeting": {
+        "label": "预约 1:1 会谈",
+        "timeRange": "09:00 – 17:00（GMT +5:30）",
+        "days": "周一至周五",
+        "button": "安排会谈"
+      }
+    },
+    "form": {
+      "sectionLabel": "有任何疑问？",
+      "title": "给我们发送消息",
+      "firstName": "名字",
+      "lastName": "姓氏",
+      "email": "电子邮箱",
+      "phone": "手机号",
+      "subject": "主题",
+      "message": "消息内容",
+      "placeholder": {
+        "firstName": "输入名字",
+        "lastName": "输入姓氏",
+        "email": "输入你的邮箱",
+        "phone": "输入你的手机号（可选）",
+        "subject": "这是关于什么？",
+        "message": "在这里填写你的消息..."
+      },
+      "button": "发送消息",
+      "sending": "正在发送...",
+      "requiredError": "请填写所有必填字段。",
+      "success": "消息已成功收到！"
+    },
+    "follow": {
+      "title": "关注我们",
+      "titlePart1": "关注",
+      "titlePart2": "我们",
+      "subtitle": "保持更新与灵感！"
+    },
+    "booking": {
+      "title": "安排会议",
+      "subtitle": "填写下面的详细信息以预订1:1会议",
+      "name": "全名",
+      "email": "电子邮件",
+      "date": "日期",
+      "time": "时间",
+      "message": "消息（可选）",
+      "placeholder": {
+        "name": "输入您的全名",
+        "email": "输入您的电子邮件",
+        "message": "有关会议的任何其他信息"
+      },
+      "submit": "预订会议",
+      "cancel": "取消",
+      "processing": "处理中...",
+      "success": "会议已成功安排！您将收到一封确认电子邮件。",
+      "validationError": "请填写所有必填字段。",
+      "pastDateError": "请选择未来的日期和时间。"
+    }
+  },
+  "AboutUs": {
+    "hero": {
+      "title": "关于",
+      "titleHighlight": "PineGen AI",
+      "description": "PineGen AI 是专为自动化创建 TradingView Pine Script 策略而设计的专业 AI 平台",
+      "getStarted": "开始使用"
+    },
+    "ourStory": {
+      "title": "我们的故事",
+      "beginning": {
+        "title": "开始",
+        "description": "八多年前，PineGen AI 不是作为一家公司开始的，而是作为日常交易惯例。\n\n一位独立的零售交易者花费大量时间手工计算技术指标、在 Excel 中分析图表，并以纪律和专注管理交易。这种方法有效，但缓慢、重复且受限于人工执行。"
+      },
+      "discovery": {
+        "title": "发现",
+        "description": "对效率的追求导致了 Pine Script 的发现--TradingView 用于构建自定义指标和策略的脚本语言。\n\n凭借编程、深度学习和自然语言处理实验的背景，掌握 Pine Script 很快。对 TradingView 策略开发和回测的影响是立竿见影的。"
+      },
+      "challenge": {
+        "title": "挑战",
+        "description": "随着 AI 工具的发展，出现了一个新问题：人工智能能否可靠地生成 Pine Script？\n\n当时的答案是：不能。由于 TradingView 的封闭执行模型、严格的语法规则和版本特定行为，通用 AI 模型反复生成损坏或无法使用的 Pine Script。"
+      },
+      "solution": {
+        "title": "解决方案",
+        "description": "解决方案不是另一个通用 AI 工具。它需要多年的研究、测试、迭代和失败，专门围绕 Pine Script AI 生成、验证和执行来训练模型。\n\n每一次改进都让它更接近一个不仅生成代码，而且生成正确、可用、适用于 TradingView 的 Pine Script 的平台。"
+      }
+    },
+    "visionMission": {
+      "vision": {
+        "title": "我们的愿景",
+        "description": "让每位交易者都能使用最受信任、最准确、最可靠的 AI 进行 Pine Script 开发"
+      },
+      "mission": {
+        "title": "我们的使命",
+        "description": "我们的使命是运用最新的 AI 进步持续发展我们的技术，同时将客户置于每一项改进的核心。"
+      }
+    }
+  },
+  "PromptInput": {
+    "placeholder": "向Pinegen提问任何问题...",
+    "placeholderGenerate": "在此输入您的交易想法...",
+    "placeholderLoading": "处理时输入您的下一个想法...",
+    "collapsedText": "向Pinegen提问...",
+    "showcaseTexts": {
+      "rsiDivergence": "创建 RSI 背离策略...",
+      "movingAverage": "构建移动平均交叉系统...",
+      "volumeBreakout": "设计成交量突破检测器...",
+      "trendFollowing": "制作趋势跟踪指标...",
+      "volatilityStrategy": "生成波动率交易策略..."
+    }
+  },
+  "Manual": {
+    "header": {
+      "title": "手册",
+      "subtitle": "设置账户并自信使用 PineGen AI 所需的一切"
+    },
+    "sidebar": {
+      "title": "手册",
+      "gettingStarted": "入门",
+      "welcome": "欢迎使用 PineGen AI",
+      "createAccount": "如何在 PineGen AI 中创建账户",
+      "emailVerification": "与电子邮件验证相关的问题",
+      "loginIssues": "登录问题",
+      "coreWorkflow": "使用 PineGen AI（核心工作流程）",
+      "goodPrompt": "如何编写好的提示",
+      "longPrompts": "输入长提示的最佳方法",
+      "chatMemory": "聊天延续记忆",
+      "manageThreads": "如何在 PineGen AI 中管理线程？",
+      "promptBuilder": "如何使用提示构建器（分步指南）",
+      "exportSharing": "导出、共享和部署 Pine Script 代码",
+      "settingsAccount": "设置和账户管理",
+      "firstProject": "如何在 PineGen AI 中创建项目",
+      "keyFeatures": "PineGen AI 中的主要功能",
+      "enterPrompt": "输入您的交易策略提示",
+      "scriptGeneration": "AI 脚本生成输出",
+      "debugging": "简化调试",
+      "saveScripts": "保存和管理您的脚本",
+      "creditsBilling": "积分、限制和计费",
+      "howCreditsWork": "积分如何工作？",
+      "billingFAQ": "计费常见问题（付款失败、发票、退款政策说明）",
+      "pricingOverview": "定价计划和积分",
+      "whyChoose": "为什么交易者选择 PineGen AI",
+      "support": "支持",
+      "supportItem": "支持",
+      "troubleshootingHub": "故障排除中心（最常见问题）"
+    },
+    "content": {
+      "welcome": {
+        "title": "欢迎使用 PineGen AI",
+        "description": "PineGen AI 是一个由 AI 驱动的工作空间，可快速将交易想法转换为 TradingView 就绪的 Pine Script 代码。您描述您想要的内容（策略/指标/警报），PineGen 会生成干净的脚本，您可以将其复制到 TradingView 并进行回测。",
+        "whatIs": {
+          "title": "什么是 PineGen AI？",
+          "description1": "PineGen AI 是一个 AI 驱动平台，可帮助交易者将所有级别的交易者的交易想法转换为 TradingView 就绪的 Pine Script 代码。",
+          "description2": "分享您的交易想法（策略、指标或警报），PineGen AI 会生成干净的、TradingView 就绪的 Pine Script，您可以复制到 TradingView 中进行测试、完善和迭代。"
+        },
+        "whatDoes": {
+          "title": "PineGen AI 如何帮助",
+          "subtitle": "使用 PineGen AI，您可以：",
+          "generate": "生成",
+          "generateDesc": "从纯语言规则生成新的 Pine Script 策略/指标 PineGen AI",
+          "fix": "修复 / 调试",
+          "fixDesc": "当 TradingView 抛出编译错误时的现有脚本（粘贴错误 + 代码，获得修复版本） PineGen AI",
+          "explain": "解释",
+          "explainDesc": "脚本（了解入场/出场、过滤器、重绘风险等）",
+          "chat": "聊天和提问",
+          "chatDesc": "与 pinescript 或一般应用相关的问题"
+        },
+        "whoItsFor": {
+          "title": "适用对象",
+          "beginners": {
+            "title": "初学者",
+            "description": "如果您还不了解 Pine Script，您仍然可以使用自己的语言描述交易逻辑来构建策略。PineGen AI 会将其转换为 TradingView 就绪的 Pine Script，您可以复制到 TradingView 进行测试。回测功能已在 PineGen AI 中提供。"
+          },
+          "advanced": {
+            "title": "高级用户",
+            "description": "如果您已经会编程，PineGen AI 可以帮助您更快地制作原型、修补错误并生成可以自定义和扩展的模块化代码。"
+          }
+        },
+        "supportedVersions": {
+          "title": "支持的 Pine 版本",
+          "intro": "Pine Script 版本由脚本顶部的标头控制，例如 //@version=6。",
+          "v6": {
+            "title": "v6（推荐/最新）：",
+            "description": "PineGen AI 描述生成 Pine Script v6 代码以及 v6 功能的\"原生支持\"。"
+          },
+          "v5v4": {
+            "title": "v5 / v4（旧版）：",
+            "description": "许多现有脚本仍使用 v5/v4。如果您正在使用旧代码，可能需要迁移。TradingView 提供官方迁移指南（例如，v5 → v6）。",
+            "descriptionLink": "TradingView",
+            "linkUrl": "https://www.tradingview.com"
+          },
+          "takeaway": {
+            "title": "实用建议：",
+            "description": "除非您有理由继续使用 v5/v4（与旧脚本/库的兼容性），否则新项目请使用 v6。生成后始终在 TradingView 中测试。"
+          }
+        }
+      },
+      "createAccount": {
+        "title": "如何在 PineGen AI 中创建账户",
+        "intro": {
+          "paragraph1": "PineGen AI 是一个 Pine Script AI 平台，旨在帮助您更快地创建 TradingView 脚本，无论您是需要 Pine Script 策略还是帮助调试现有的 Pine Script 代码。",
+          "paragraph2": "一旦您的账户创建完成，您将能够使用 Pine Script AI 生成器生成代码，并导出脚本用于 Pine Script TradingView。",
+          "paragraph3": "您可以在几分钟内创建一个账户。注册后，您将解锁 Pine Script 代码生成器等功能，以及在一个 Pine Script AI 工具内完善或修复代码的工具。"
+        },
+        "beforeYouStart": {
+          "title": "开始之前（快速检查清单）",
+          "item1": "一个您可以访问的工作电子邮件地址（用于验证）",
+          "item2": "一个强密码（或使用 Google 登录，如果可用）",
+          "item3": "一个现代浏览器（推荐 Chrome、Edge 或 Firefox）"
+        },
+        "step1": {
+          "title": "",
+          "item1": "打开您的网络浏览器。",
+          "item2": "访问 PineGen AI 网站。",
+          "item3": "点击登录或开始按钮"
+        },
+        "step2": {
+          "title": "步骤 2：选择您的注册方式",
+          "intro": "您通常会看到以下选项之一（或两者）：",
+          "optionA": {
+            "title": "选项 A - 使用电子邮件注册",
+            "item1Before": "输入您的 ",
+            "item1Bold": "电子邮件地址",
+            "item1After": "。",
+            "item2Before": "创建 ",
+            "item2Bold": "密码",
+            "item2After": "。",
+            "item3": "点击创建账户。"
+          },
+          "optionB": {
+            "title": "选项 B - 使用 Google 继续",
+            "item1Before": "点击 ",
+            "item1Bold": "使用 Google 继续",
+            "item1After": "。",
+            "item2": "选择您的 Google 账户。",
+            "item3": "授予登录权限。"
+          }
+        },
+        "step3": {
+          "title": "步骤 3：验证您的电子邮件",
+          "item1": "检查您的收件箱中是否有来自 PineGen AI 的验证电子邮件。",
+          "item2Before": "在该消息中点击 ",
+          "item2Bold": "验证电子邮件",
+          "item2After": "。",
+          "item3": "返回 PineGen AI 并登录。",
+          "cantFind": {
+            "title": "如果您找不到电子邮件：",
+            "item1Before": "检查 ",
+            "item1Bold": "垃圾邮件 / 促销邮件",
+            "item1After": "",
+            "item2Before": "在收件箱中搜索 \"",
+            "item2Bold": "PineGen",
+            "item2Middle": "\" 或 \"",
+            "item2Bold2": "verification",
+            "item2After": "\"",
+            "item3Before": "等待一分钟，然后点击 ",
+            "item3Bold": "重新发送电子邮件",
+            "item3After": ""
+          }
+        },
+        "step4": {
+          "title": "步骤 4：选择您的计划（免费或付费）",
+          "item1": "验证后，您将被重定向到 PineGen AI 定价页面。",
+          "item2Intro": "根据 PineGen AI 上可用的内容：",
+          "item2Sub1Before": "您可以立即开始使用",
+          "item2Sub1Bold": "免费 pine script ai（基础计划）",
+          "item2Sub1After": "（有限的积分/功能）",
+          "item2Sub2": "或者您可以选择付费计划（Pro 或 Business）以获得更高的限制和更多的生成次数",
+          "conclusion": "进入后，您可以开始为 TradingView 生成 pine script 代码 AI 并快速迭代。"
+        },
+        "step5": {
+          "title": "步骤 5：完成您的初始账户设置",
+          "intro": "登录后，进行这些快速设置：",
+          "item1": "设置您的个人资料名称（可选）",
+          "item2": "查看任何使用/积分部分，以便您了解生成限制"
+        },
+        "step6": {
+          "title": "步骤 6：完成您的初始账户设置",
+          "introBefore": "",
+          "introBold": "登录后，进行这些快速设置：",
+          "introAfter": "",
+          "item1": "设置您的个人资料名称（可选）",
+          "item2": "查看任何使用/积分部分，以便您了解生成限制"
+        }
+      },
+      "emailVerification": {
+        "title": "电子邮件验证问题与解决方案 ",
+        "intro": {
+          "paragraph1Before": "电子邮件验证是一个安全步骤，用于确认您拥有用于创建 PineGen AI 账户的电子邮件地址。它还有助于保护您的账户，并确保您在使用 PineGen AI 作为 ",
+          "paragraph1Bold": "Pine Script AI 生成器",
+          "paragraph1After": " 时可以接收重要消息（如密码重置、支持更新）。",
+          "paragraph2": "以下是最常见的电子邮件验证问题以及如何修复它们。"
+        },
+        "section1": {
+          "title": "1) 电子邮件验证过程（分步）",
+          "step1Before": "使用您的电子邮件在 PineGen AI 上",
+          "step1Bold": "注册",
+          "step1After": "。",
+          "step2Before": "PineGen AI 向您的收件箱发送",
+          "step2Bold": "验证电子邮件",
+          "step2After": "。",
+          "step3Before": "打开电子邮件并点击",
+          "step3Bold": "验证电子邮件",
+          "step3After": "按钮/链接。",
+          "step4Before": "成功验证后，返回 PineGen AI 并",
+          "step4Bold": "登录",
+          "step4After": "。",
+          "step5": "您现在可以访问免费提供的功能"
+        },
+        "section2": {
+          "title": "2) 未收到验证电子邮件（修复方法）",
+          "intro": "如果您在几分钟内没有收到验证电子邮件，请按顺序尝试以下修复方法。",
+          "optionA": {
+            "title": "A) 检查正确的文件夹",
+            "item1Before": "",
+            "item1Bold": "垃圾邮件 / 垃圾邮件",
+            "item1After": "",
+            "item2Before": "",
+            "item2Bold": "促销邮件 / 更新",
+            "item2After": "（特别是 Gmail）",
+            "item3Before": "在收件箱中搜索：\"",
+            "item3Bold1": "PineGen",
+            "item3Middle": "\"、\"",
+            "item3Bold2": "verification",
+            "item3Middle2": "\" 或 \"",
+            "item3Bold3": "confirm email",
+            "item3After": "\""
+          },
+          "optionB": {
+            "title": "B) 重新发送电子邮件",
+            "item1Before": "点击",
+            "item1Bold": "使用 Google 继续",
+            "item1After": "。",
+            "item2": "选择您的 Google 帐户。",
+            "item3": "授予登录权限。"
+          },
+          "optionC": {
+            "title": "C) 确保您的电子邮件输入正确",
+            "item1Before": "小的拼写错误（如 ",
+            "item1Con": ".con",
+            "item1Middle": " 而不是 ",
+            "item1Com": ".com",
+            "item1After": "）将阻止发送。",
+            "item2Before": "如果您发现错误，请按照下面的",
+            "item2Bold": "错误电子邮件",
+            "item2After": "部分操作。"
+          },
+          "optionD": {
+            "title": "D) 禁用广告拦截器 / 隐私工具",
+            "intro": "某些扩展程序可能会在点击验证链接后阻止弹出窗口或重定向操作。",
+            "item1Before": "临时禁用 ",
+            "item1Bold": "AdBlock / uBlock / Brave Shields",
+            "item1After": "",
+            "item2": "然后点击重新发送验证链接并重试"
+          },
+          "optionE": {
+            "title": "E) 尝试无痕 / 隐私窗口",
+            "item1Before": "在",
+            "item1Bold": "无痕 / 隐私模式",
+            "item1After": "下打开 PineGen AI",
+            "item2Before": "登录并点击",
+            "item2Bold": "重新发送",
+            "item2After": "",
+            "item3": "打开验证电子邮件并再次点击链接"
+          },
+          "optionF": {
+            "title": "F) 如果都不起作用，请直接向客户支持发送消息，说明您的问题以及电子邮件地址",
+            "description": ""
+          }
+        },
+        "section3": {
+          "title": "3) 错误的电子邮件（该怎么办）",
+          "intro": "如果您使用错误的电子邮件地址注册（拼写错误或错误的邮箱），您将不会收到验证电子邮件。",
+          "whatToDo": "您应该做什么：",
+          "solution": "创建新账户",
+          "step1": "退出 PineGen AI",
+          "step2": "使用正确的电子邮件创建新账户",
+          "step3": "使用新电子邮件进行验证"
+        }
+      },
+      "loginIssues": {
+        "title": "登录问题",
+        "intro": "如果您无法登录 PineGen AI，通常是由错误密码、未验证的电子邮件、太多失败尝试或浏览器/扩展程序问题引起的。下面的修复方法将帮助您快速恢复访问，以便您可以继续使用 PineGen AI。",
+        "section1": {
+          "title": "1) 忘记密码 / 密码重置（分步）",
+          "optionA": {
+            "title": "A) 开始重置",
+            "item1": "转到 PineGen AI 中的登录页面。",
+            "item2": "输入您用于创建账户的电子邮件。",
+            "item3": "点击忘记密码？",
+            "item4": "您将被带到一个新标签页以输入 OTP"
+          },
+          "optionB": {
+            "title": "B) 打开重置电子邮件",
+            "item1": "检查您的收件箱中重置电子邮件中的 OTP。",
+            "item2": "如果您看不到，请检查垃圾邮件/垃圾邮件/促销邮件。",
+            "item3": "在指示的屏幕上输入 OTP"
+          },
+          "optionC": {
+            "title": "C) 创建新密码",
+            "item1": "输入一个新的强密码（密码必须至少 8 个字符长，包含至少一个大写字母、一个特殊字符和一个数字。）。",
+            "item2": "保存/确认新密码。",
+            "item3": "返回 PineGen AI 并使用新密码登录。"
+          }
+        },
+        "section2": {
+          "title": "2) 未收到密码重置电子邮件（修复方法）",
+          "intro": "如果重置电子邮件在几分钟内没有到达：",
+          "item1Before": "检查",
+          "item1Bold": "垃圾邮件/垃圾邮件/促销邮件",
+          "item1After": "",
+          "item2Before": "在收件箱中搜索 \"",
+          "item2Bold1": "PineGen",
+          "item2Middle": "\" 或 \"",
+          "item2Bold2": "Password Reset",
+          "item2After": "\"",
+          "item3": "确保您输入了正确的电子邮件（没有拼写错误）",
+          "item4": "尝试重新发送",
+          "item5": "使用无痕/隐私模式重试",
+          "item6": "临时禁用广告拦截器或隐私扩展程序（某些会阻止重定向）"
+        },
+        "section3": {
+          "title": "3) 登录被阻止 / 尝试次数过多（被阻止的尝试）",
+          "intro": "如果您多次输入错误密码，系统可能会临时阻止登录尝试以保护您的账户。",
+          "whatToDo": "该怎么办：",
+          "step1": "等待一小段时间然后重试（这通常是临时的）。",
+          "step2": "确保：",
+          "step2Check1": "大写锁定已关闭",
+          "step2Check2": "您使用的是正确的电子邮件",
+          "step2Check3": "您没有在密码前后复制额外的空格",
+          "step3": "如果您仍然被阻止，请使用忘记密码来重置访问。"
+        },
+        "section4": {
+          "title": "4) 电子邮件或密码不正确",
+          "optionA": {
+            "title": "A) 您使用 Google 注册但尝试使用密码登录",
+            "descriptionBefore": "如果您使用了",
+            "descriptionBold": "使用 Google 继续",
+            "descriptionAfter": "，您可能没有设置密码。",
+            "item1Before": "在登录页面上再次使用",
+            "item1Bold": "使用 Google 继续",
+            "item1After": ""
+          },
+          "optionB": {
+            "title": "B) 电子邮件未验证",
+            "item1": "转到您的电子邮件并完成验证",
+            "item2": "或请求新的验证电子邮件（请参阅电子邮件验证部分）"
+          },
+          "optionC": {
+            "title": "C) 您使用的电子邮件与注册时使用的不同",
+            "description": "尝试在收件箱中搜索原始的 PineGen AI 注册电子邮件，以确认您使用的地址。"
+          }
+        },
+        "section5": {
+          "title": "5) 浏览器 / 扩展程序问题（登录按钮不起作用）",
+          "intro": "有时登录过程会被浏览器扩展程序阻止。",
+          "checklist": "尝试此检查清单：",
+          "item1": "禁用 AdBlock/uBlock、隐私拦截器或脚本拦截器",
+          "item2": "临时关闭 \"阻止第三方 Cookie\"（如果已启用）",
+          "item3": "使用无痕/隐私模式",
+          "item4": "清除 PineGen AI 的网站 Cookie 并重试",
+          "item5": "尝试另一个浏览器"
+        },
+        "section6": {
+          "title": "6) 何时联系支持",
+          "contactSupportIf": "如果以下情况，请联系支持：",
+          "item1": "您不再可以访问用于账户的电子邮件",
+          "item2": "您已为计划付费但无法访问您的订阅",
+          "item3": "密码重置电子邮件和验证电子邮件从未到达（即使尝试修复后）",
+          "include": "包括：",
+          "includeItem1": "您账户上的电子邮件地址",
+          "includeItem2": "问题的简短描述（密码重置、验证、被阻止的尝试）。"
+        }
+      },
+      "firstProject": {
+        "title": "如何在 PineGen AI 中创建项目",
+        "description": "按照以下步骤在 PineGen AI 中创建您的第一个项目：",
+        "steps": {
+          "title": "步骤：",
+          "step1Bold": "登录",
+          "step1After": " PineGen AI",
+          "step2Bold": "创建新线程",
+          "step2After": "（一个线程 = 一个项目）",
+          "step3": "编写您的提示（或使用提示构建器）",
+          "step4": "PineGen AI 将生成经过验证的代码，并提供实时预览图表和回测摘要。",
+          "step5": "只需点击复制按钮复制代码，然后粘贴到 TradingView 中即可。"
+        }
+      },
+      "keyFeatures": {
+        "title": "PineGen AI 中的主要功能",
+        "description": "常用功能包括：",
+        "list": {
+          "title": "功能：",
+          "promptToCode": "提示到代码生成",
+          "promptToCodeDesc": "即时代码生成、实时代码编译和验证以及迭代优化",
+          "explainMode": "解释模式",
+          "explainModeDesc": "了解代码在做什么",
+          "backtesting": "回测和交易图表预览",
+          "backtestingDesc": "使用真实市场数据测试您的策略",
+          "chatMemory": "聊天延续记忆",
+          "chatMemoryDesc": "在对话中保持上下文",
+          "threads": "线程",
+          "threadsDesc": "用于组织项目。",
+          "scriptSaving": "脚本保存和管理",
+          "scriptSavingDesc": "保存和组织您生成的脚本"
+        }
+      },
+      "enterPrompt": {
+        "title": "输入您的交易策略提示",
+        "description": "在您的仪表板中，您会看到一个大的提示框。这是您用自然语言输入交易想法的地方--不需要 Pine Script 编码。",
+        "examples": {
+          "title": "示例提示：",
+          "example1": "\"当 50 EMA 上穿 200 EMA 且 RSI 低于 30 时买入\"",
+          "example2": "\"当 MACD 下穿且成交量下降时做空\""
+        },
+        "generate": "点击生成，AI 将立即将您的想法转换为干净、可直接使用的 Pine Script 代码。",
+        "tips": {
+          "title": "获得更好结果的提示：",
+          "tip1": "指定指标和入场/出场条件",
+          "tip2": "提及时间框架（例如，\"在 15 分钟图表上\"）",
+          "tip3": "如需要，包括止损/止盈逻辑"
+        }
+      },
+      "scriptGeneration": {
+        "title": "AI 脚本生成输出",
+        "description": "点击生成后，AI 会返回您与 TradingView 兼容的 Pine Script：",
+        "feature1": "完全格式化的 Pine Script v6",
+        "feature2": "内联注释以提高清晰度",
+        "feature3": "干净的代码查看器以提高可读性",
+        "feature4": "轻松复制或重新生成脚本"
+      },
+      "debugging": {
+        "title": "调试变得简单",
+        "description": "虽然我们的 AI 引擎最大限度地减少了错误，但策略的复杂性有时可能需要调整：",
+        "tip1": "使用内联注释来理解结构",
+        "tip2": "大多数问题都很小且易于调整",
+        "tip3": "直接在 TradingView 的 Pine 编辑器中测试",
+        "note": "我们还在后端预调试每个脚本，因此您尽可能经常获得干净、无错误的 Pine Script。"
+      },
+      "saveScripts": {
+        "title": "保存和管理您的脚本（专业版和商业版计划）",
+        "description": "专业版和商业版用户可以保存、组织和重新查看过去的脚本：",
+        "step1": "生成后点击保存脚本",
+        "step2": "添加名称和标签以便于组织",
+        "step3": "随时访问保存的脚本进行编辑或重新生成",
+        "note": "构建由 AI 和 Pine Script 自动化驱动的完整交易策略库。"
+      },
+      "pricingOverview": {
+        "title": "定价计划和积分",
+        "description": "根据 <link>PineGen AI</link> 的定价比较，月度和年度选项显示如下：",
+        "linkUrl": "https://www.pinegen.ai/pricing",
+        "monthlyTitle": "月度",
+        "yearlyTitle": "年度",
+        "yearlyNote": "（年度订阅含 20% 折扣）",
+        "monthlyBasic": "基础版：$0/月，5 积分/月，1 个线程",
+        "monthlyPro": "专业版：$39/月，50 积分/月，5 个线程",
+        "monthlyBusiness": "商业版：$99/月，200 积分/月，20 个线程",
+        "yearlyBasic": "基础版：$0/月，5 积分/月，1 个线程",
+        "yearlyPro": "专业版：$375 按年计费，50 积分/月，5 个线程",
+        "yearlyBusiness": "商业版：$951 按年计费，200 积分/月，20 个线程",
+        "basic": {
+          "title": "基础版",
+          "price": "$0/月",
+          "credits": "5 积分/月",
+          "threads": "1 个线程"
+        },
+        "pro": {
+          "title": "专业版",
+          "price": "$39/月",
+          "credits": "50 积分/月",
+          "threads": "5 个线程"
+        },
+        "business": {
+          "title": "商业版",
+          "price": "$99/月",
+          "credits": "200 积分/月",
+          "threads": "20 个线程"
+        }
+      },
+      "whyChoose": {
+        "title": "为什么交易者选择 Pinegen AI",
+        "description1Before": "Pinegen AI 弥合了简单生成器和专业代码编辑器之间的差距。它允许初学者无需编码即可构建策略，同时帮助高级交易者在几秒钟内",
+        "description1Bold": "修复和优化",
+        "description1After": "复杂的脚本。",
+        "description2Before": "无论您是在构建简单的 RSI 策略还是复杂的多时间框架策略，Pinegen AI 都能确保您的代码完美格式化以用于 ",
+        "description2Bold": "TradingView",
+        "description2After": "。"
+      },
+      "support": {
+        "title": "支持",
+        "intro": "本节说明如何有效地联系支持、如何以团队能够快速重现的方式报告错误，以及如何清楚地提交功能请求。",
+        "reportBug": {
+          "title": "如何正确报告错误（应包含的内容）",
+          "description": "一个好的错误报告回答三个问题：",
+          "item1": "您做了什么（步骤）",
+          "item2": "您期望什么",
+          "item3": "实际发生了什么",
+          "includeNote": "尽可能多地包含以下项目（您的报告越完整，解决得越快）：",
+          "required": {
+            "title": "必需（始终包含）",
+            "item1": "您的账户电子邮件（您在 PineGen AI 中使用的）",
+            "item2": "您的确切提示（复制/粘贴）",
+            "item3": "发生了什么（错误文本或错误行为）"
+          },
+          "veryHelpful": {
+            "title": "包含这些详情（如有可能）",
+            "item1": "完整的 Pine Script 代码（粘贴整个脚本，不是部分）",
+            "item2": "TradingView 错误消息（复制/粘贴确切的编译错误）",
+            "item3": "浏览器 + 设备（Chrome/Edge/Safari + Windows/Mac/iOS/Android）"
+          }
+        },
+        "gettingHelp": {
+          "title": "更快获得帮助（提示、错误）",
+          "compileError": {
+            "title": "1) 对于无法编译的代码",
+            "description": "发送一条包含以下内容的消息：",
+            "item1": "TradingView 编译错误",
+            "item2": "完整代码",
+            "exampleTitle": "示例（快速修复请求）：",
+            "example": "类型：修复\n 请使此代码在 Pine v6 中编译。除非需要，否则保持策略逻辑不变。\n TradingView 错误：\"Undeclared identifier …\"\n 代码：（粘贴完整脚本）"
+          },
+          "wrongBehavior": {
+            "title": "2) 对于可以编译但行为错误的代码",
+            "description": "包括：",
+            "item1": "您期望的（例如，\"应该在交叉时入场\"）",
+            "item2": "您实际看到的（例如，\"没有入场\"、\"入场太晚\"）",
+            "exampleTitle": "示例：",
+            "example": "脚本可以编译，但它在 BTCUSDT 5m 上从未进入交易。\n 期望：在 EMA 交叉 + RSI 确认时入场。\n 实际：没有出现入场。\n 这是代码：（粘贴）\n 请诊断并修复。"
+          },
+          "accountIssues": {
+            "title": "4) 对于账户/登录/计费问题",
+            "description": "提供：",
+            "item1": "账户电子邮件",
+            "item2": "您已经尝试过的（隐身模式、重新发送、不同浏览器）",
+            "item3": "支付日期/时间（如果适用）",
+            "exampleTitle": "示例：",
+            "example": "我无法收到密码重置电子邮件。我检查了垃圾邮件/促销邮件，并尝试了重新发送 + 隐身模式。\n 账户电子邮件：____\n 已附截图。"
+          }
+        },
+        "featureRequests": {
+          "title": "功能请求（如何提交）",
+          "description": "功能请求在描述以下内容时会更快获得批准：",
+          "item1": "问题",
+          "item2": "理想的解决方案",
+          "item3": "工作流程影响",
+          "item4": "一个小例子",
+          "exampleTitle": "功能请求示例（好的）",
+          "example": "功能：\"导出为 TradingView 就绪包\"\n 问题：我手动复制代码，有时会遗漏辅助函数。\n 解决方案：添加一个导出按钮，复制完整脚本 + 版本标题 + 可选注释。\n 优先级：重要。"
+        }
+      },
+      "troubleshootingHub": {
+        "title": "故障排除中心（最常见问题）",
+        "intro": "当某些功能不如预期工作时，请将此页面用作快速\"急救包\"。每个问题都包括最常见的原因和最快的修复方法。",
+        "beforeTroubleshooting": {
+          "title": "在进行深入故障排除之前，快速检查：",
+          "item1": "您在正确的线程中（包含您最新脚本的线程）",
+          "inTradingView": {
+            "title": "在 TradingView 中：",
+            "item1": "点击添加到图表",
+            "item2": "对于策略，打开策略测试器",
+            "item3": "对于指标，确保它是可见的（比例/叠加设置）"
+          }
+        },
+        "codeCompilesNoSignals": {
+          "title": "1) 代码可以编译但没有信号",
+          "commonCauses": {
+            "title": "常见原因",
+            "item1": "条件太严格",
+            "item2": "会话/时间过滤器阻止了所有K线",
+            "item3": "策略仅在确认的K线收盘时触发，但您期望的是K线内行为",
+            "item4": "逻辑的符号/时间框架错误",
+            "item5": "您正在测试策略但期望指标样式的信号"
+          },
+          "fastFixes": {
+            "title": "快速修复",
+            "item1": "暂时放宽条件",
+            "item2": "一次移除 1 个过滤器（会话 → 趋势过滤器 → 确认）",
+            "item3": "确认提醒：\"RSI 阈值是否太高？\" \"回调是否太具体？\"",
+            "item4": "检查会话/时区过滤器",
+            "item4Note": "如果您使用了\"市场开盘\"或会话规则，请确认交易所时间和会话字符串。",
+            "item5": "确认策略设置",
+            "item5Note": "如果您使用了 barstate.isconfirmed，入场发生在蜡烛收盘时。"
+          }
+        },
+        "resultsDiffer": {
+          "title": "2) 结果与预期不同",
+          "commonCauses": {
+            "title": "常见原因",
+            "item1": "对交叉逻辑的误解（交叉 vs 上方/下方）",
+            "item2": "重绘或前瞻行为（特别是使用更高时间框架数据时）",
+            "item3": "入场/出场发生在收盘时，但您期望立即执行",
+            "item4": "TradingView 策略设置（佣金/滑点）与您的预期不匹配",
+            "item5": "与您预期不同的时间框架"
+          },
+          "fastFixes": {
+            "title": "快速修复",
+            "item1": "要求 PineGen 用简单的中文重新表述您的规则",
+            "item1Note": "（解释类型）",
+            "item2": "用简单的中文解释确切的多头/空头入场和出场条件，并列出每个过滤器。",
+            "item3": "确认\"交叉\"行为",
+            "item3Note": "ta.crossover(a,b) 仅在交叉的那一刻触发，而不是在它保持在上方时。",
+            "item4": "如果您想要\"上方\"，请使用 a > b。",
+            "item5": "检查重绘风险",
+            "item5Note": "如果使用 request.security()，请确认前瞻不会导致未来泄漏。",
+            "item6": "在适当的地方优先使用确认K线逻辑。",
+            "item7": "使用\"信号标记\"验证",
+            "item7Note": "在条件变为真时精确绘制形状/标签。这显示逻辑是否触发但入场被阻止。"
+          }
+        },
+        "characterLimit": {
+          "title": "3) 字符限制 / 长提示失败",
+          "whatHappening": {
+            "title": "发生了什么",
+            "description": "每个提示最多有 10,000 个字符。过长的提示可能会失败或产生不完整的输出。"
+          },
+          "bestFixes": {
+            "title": "最佳修复",
+            "item1": "使用第 1 部分 / 第 2 部分：",
+            "item1Sub1": "第 1 部分：核心逻辑（入场/出场）",
+            "item1Sub2": "第 2 部分：风险、过滤器、警报、完善",
+            "item2": "先使用规范，再使用逻辑",
+            "item2Sub1": "从您想要的开始（策略类型、目标）",
+            "item2Sub2": "然后清楚地列出规则",
+            "item3": "将所有部分保持在同一个线程中",
+            "item3Note": "PineGen 会记住线程内的上下文。"
+          }
+        },
+        "creditsDeducted": {
+          "title": "4) 积分已扣除但未收到输出",
+          "commonCauses": {
+            "title": "常见原因",
+            "item1": "生成响应时网络中断",
+            "item2": "生成期间页面刷新/导航",
+            "item3": "临时服务器延迟",
+            "item4": "输出已生成但延迟出现在线程中，或出现在不同的线程中"
+          },
+          "fastFixes": {
+            "title": "快速修复",
+            "item1": "检查同一线程并滚动",
+            "item1Note": "有时响应在下方，您错过了。",
+            "item2": "刷新页面并重新打开线程",
+            "item3": "避免重复提交",
+            "item3Note": "如果您多次点击生成，可能会多次消耗积分。",
+            "item4": "在隐身模式 / 另一个浏览器中尝试",
+            "item4Note": "有助于排除扩展/缓存问题。",
+            "item5": "如果仍然缺失，请发送给支持：",
+            "item5Sub1": "账户电子邮件",
+            "item5Sub2": "请求的大致时间",
+            "item5Sub3": "提示类型 + 提示文本",
+            "item5Sub4": "积分变化的截图（可选）"
+          }
+        },
+        "livePreviewNotLoading": {
+          "title": "5) 实时预览未加载",
+          "note": "（如果实时预览在您的计划中 / 您当前的 UI 中可用。）",
+          "commonCauses": {
+            "title": "常见原因",
+            "item1": "浏览器扩展阻止脚本（广告拦截器/隐私保护）",
+            "item2": "第三方 Cookie 被阻止",
+            "item3": "连接缓慢或临时预览服务问题",
+            "item4": "脚本错误阻止预览渲染"
+          },
+          "fastFixes": {
+            "title": "快速修复",
+            "item1": "暂时禁用扩展（AdBlock/uBlock/Brave Shields）",
+            "item2": "尝试隐身/隐私模式",
+            "item3": "清除站点缓存/Cookie 并重新加载",
+            "item4": "确认脚本可以编译（如需要，使用修复）",
+            "item5": "尝试另一个浏览器/设备"
+          }
+        },
+        "backtestNotShowing": {
+          "title": "6) 回测未显示",
+          "commonCauses": {
+            "title": "常见原因",
+            "item1": "您构建的是指标而不是策略",
+            "item2": "您没有点击添加到图表",
+            "item3": "没有发生交易（因此策略测试器看起来是空的）",
+            "item4": "策略设置隐藏了结果（罕见，但可能）"
+          },
+          "fastFixes": {
+            "title": "快速修复",
+            "item1": "确认脚本使用 strategy()（不是 indicator()）",
+            "item2": "如果显示\"无数据 / 无交易\"：",
+            "item2Sub1": "添加调试标记以确认条件是否触发",
+            "item2Sub2": "暂时放宽过滤器以确认它可以交易"
+          }
+        }
+      },
+      "customerSupport": {
+        "title": "客户支持",
+        "description": "我们随时为您提供帮助，解答您可能遇到的任何问题。",
+        "contact": {
+          "title": "联系我们：",
+          "email": "电子邮件支持：support@pinegen.ai",
+          "liveChat": "在线聊天：应用内可用",
+          "helpCenter": "帮助中心：访问我们的帮助中心查看常见问题和指南"
+        }
+      },
+      "goodPrompt": {
+        "title": "如何为 PineGen AI 编写好的提示",
+        "intro": "当您的想法清晰时，PineGen AI 效果最佳。您不需要编码技能，只需要结构化的交易逻辑。本指南准确展示了如何描述您的策略，以便 PineGen AI 能够首次尝试就生成干净、准确的 Pine Script v6。",
+        "guideTitle": "分步提示编写指南",
+        "guideIntro": "像交易员一样思考，而不是程序员。描述应该发生什么以及何时发生，而不是如何编码。",
+        "step1": {
+          "title": "步骤 1：定义市场和时间框架",
+          "description": "始终首先告诉 PineGen AI 策略在哪里运行。",
+          "include": "包括：",
+          "item1": "资产（外汇、加密货币、股票、指数）",
+          "item2": "符号（可选但有用）",
+          "item3": "时间框架",
+          "example": "示例：",
+          "exampleText": "\"此策略适用于 5 分钟图表上的 BTCUSD。\""
+        },
+        "step2": {
+          "title": "步骤 2：清楚地描述入场条件",
+          "description": "准确说明何时应该开仓。",
+          "goodIncludes": "好的入场描述包括：",
+          "item1": "指标名称",
+          "item2": "关系（交叉、上方、下方）",
+          "item3": "确认规则",
+          "example": "示例：",
+          "exampleText": "\"当 20 EMA 上穿 50 EMA 且 RSI 高于 40 时做多。\"",
+          "avoid": "避免模糊的短语，如：",
+          "avoidItem1": "\"强劲趋势\"",
+          "avoidItem2": "\"看起来看涨\"",
+          "avoidItem3": "\"良好的动量\"",
+          "note": "PineGen AI 转换逻辑，而不是直觉。"
+        },
+        "step3": {
+          "title": "步骤 3：定义出场规则（风险是必需的）",
+          "description": "每个好的策略都需要出场。告诉 PineGen AI 如何退出交易。",
+          "canUse": "您可以使用：",
+          "item1": "固定止损和止盈",
+          "item2": "基于 ATR 的出场",
+          "item3": "追踪止损",
+          "item4": "基于时间的出场",
+          "example": "示例：",
+          "exampleText": "\"使用 1% 止损和 2% 止盈。仅在蜡烛收盘时退出交易。\"",
+          "whyMatters": "为什么这很重要：",
+          "whyMattersText": "缺少出场是 TradingView 策略失败或给出误导性回测的第一大原因。"
+        },
+        "comparison": {
+          "title": "好提示 vs 坏提示",
+          "bad": {
+            "title": "坏提示",
+            "text": "\"制作一个有利可图的剥头皮策略。\"",
+            "whyFails": "为什么失败：",
+            "reason1": "没有市场",
+            "reason2": "没有时间框架",
+            "reason3": "没有规则",
+            "reason4": "没有出场"
+          },
+          "good": {
+            "title": "好提示",
+            "text": "\"为 1 分钟图表上的 NASDAQ 构建一个 TradingView 策略。当 9 EMA 上穿 21 EMA 且 RSI 高于 45 时做多。使用 0.5% 止损和 1% 止盈。仅在纽约交易时段交易。\"",
+            "whyWorks": "为什么有效：",
+            "reason1": "清晰的结构",
+            "reason2": "明确的逻辑",
+            "reason3": "定义了风险",
+            "reason4": "控制了交易时段"
+          }
+        }
+      },
+      "longPrompts": {
+        "title": "输入长提示的最佳方法",
+        "subtitle": "编写长提示（字符限制 + 最佳提示结构）",
+        "introParagraph1": "某些策略过于详细，无法放入单个提示中。为了帮助您使用 PineGen AI 生成准确的结果，请使用以下方法在提示限制内构建长请求。",
+        "introParagraph2Before": "在创建复杂的 ",
+        "introParagraph2Bold": "Pine Script 策略",
+        "introParagraph2After": " 逻辑时，本节特别有用。",
+        "characterLimit": {
+          "title": "字符限制规则（重要）",
+          "rule": "每个提示的最大大小为 10,000 个字符。",
+          "ifLonger": "如果您的请求超过此限制：",
+          "item1": "将其拆分为多条消息",
+          "item2": "将所有内容保持在同一个线程中（PineGen 会记住线程内的上下文）",
+          "item3": "使用更小、更集中的提示以获得更好的准确性和更少的积分浪费",
+          "tipBefore": "",
+          "tipBold1": "提示：",
+          "tipAfter1": " 较小的提示通常会产生更干净的",
+          "tipBold2": "Pine Script 代码",
+          "tipAfter2": "，减少",
+          "tipBold3": "Pine Script 代码编辑器",
+          "tipAfter3": "中的错误，并在",
+          "tipBold4": "Pine Script 策略测试器",
+          "tipAfter4": "中产生更稳定的结果。"
+        },
+        "method1": {
+          "title": "方法 1：拆分为部分规则",
+          "description": "此方法非常适合复杂的策略和高级 TradingView 系统。",
+          "whyWorks": "为什么这有效",
+          "reason1": "保持生成准确",
+          "reason2": "使逻辑更易于调试和完善",
+          "reason3": "帮助您调整组件而不破坏整个脚本",
+          "reason4": "在基于线程的工作流程中效果很好（PineGen 会记住之前的消息）",
+          "recommendedTitle": "推荐结构",
+          "part1": {
+            "title": "第 1 部分：核心逻辑",
+            "description": "使用此消息定义：",
+            "item1": "市场偏向和入场规则",
+            "item2": "主要指标（EMA、RSI、MACD 等）",
+            "item3": "信号确认和条件",
+            "item4": "策略在高级别应该做什么"
+          },
+          "part2": {
+            "title": "第 2 部分：风险、过滤器、警报、完善",
+            "description": "使用下一条消息添加：",
+            "item1": "止损/止盈规则（ATR、固定百分比、风险回报比）",
+            "item2": "交易时段过滤器、趋势过滤器、波动率过滤器",
+            "item3": "警报 + 警报消息",
+            "item4": "可视化/绘图（可选）",
+            "item5": "基于回测的任何完善"
+          },
+          "note": "这为 Pine Script 代码生成器创建了清晰的工作流程。",
+          "example1": {
+            "title": "示例提示（第 1 部分）",
+            "label": "第 1 部分（核心策略逻辑）：",
+            "text": "为 TradingView 构建一个趋势跟踪 Pine Script 策略。逻辑：50 EMA 高于 200 EMA = 看涨偏向，低于 = 看跌偏向。入场：当价格回调至 EMA 50 且 RSI 确认动量时。仅使用确认的K线收盘。不重绘。"
+          },
+          "example2": {
+            "title": "示例提示（第 2 部分）",
+            "label": "第 2 部分（风险 + 过滤器 + 警报）：",
+            "text": "添加基于 ATR 的止损和止盈，风险回报比为 1:2。添加交易时段过滤器（伦敦时段）。添加入场和出场的警报条件。绘制 EMA 50 和 EMA 200，并清楚地标记入场/出场。"
+          }
+        },
+        "method2": {
+          "title": "方法 2：使用\"先规范，后逻辑\"格式",
+          "description": "此格式反映了专业交易员和系统设计师如何描述策略。",
+          "whyWorks": "为什么这有效",
+          "reason1": "减少多规则提示中的混淆",
+          "reason2": "确保 PineGen AI 首先理解您的意图",
+          "reason3": "产生更好的初稿，减少修订",
+          "reason4Before": "帮助为 ",
+          "reason4Bold": "Pine Script 策略测试器",
+          "reason4After": " 构建可靠的脚本",
+          "recommendedTitle": "推荐结构",
+          "item1Before": "",
+          "item1Bold": "规范（您想要的）",
+          "item1After": "",
+          "item2Before": "",
+          "item2Bold": "逻辑（它的行为方式）",
+          "item2After": "",
+          "item3": "可选：风险、过滤器、警报、绘图",
+          "example": {
+            "title": "示例（先规范，后逻辑）",
+            "text": "构建一个趋势跟踪策略。逻辑：50 EMA 高于 200 EMA = 看涨。入场：仅在看涨且 RSI 上穿 50 时买入。出场：当 RSI 下穿 50 或趋势转为看跌时平仓。仅使用确认的蜡烛收盘。不重绘。"
+          }
+        }
+      },
+      "chatMemory": {
+        "title": "聊天延续记忆（PineGen 如何记忆）",
+        "introParagraph1": "当您的想法清晰时，PineGen AI 效果最佳。您不需要编码技能，只需要结构化的交易逻辑。",
+        "introParagraph2": "本指南准确展示了如何描述您的策略，以便 PineGen AI 能够首次尝试就生成干净、准确的 Pine Script v6。",
+        "whatRemembers": {
+          "title": "PineGen 在线程内记住什么",
+          "descriptionBefore": "当您停留在 ",
+          "descriptionBold": "同一对话线程",
+          "descriptionAfter": " 中时，PineGen 通常会记住：",
+          "prompts": {
+            "title": "您之前的提示和要求",
+            "item1": "您已定义的规则（入场/出场、过滤器、交易时段）",
+            "item2": "您的偏好（Pine 版本、不重绘、警报需求）",
+            "item3": "您提到的任何约束（\"使用确认的K线收盘\"、\"仅策略\"等）"
+          },
+          "code": {
+            "title": "您正在处理的最新代码",
+            "item1": "最近生成的 Pine Script 代码",
+            "item2": "在线程中应用的修复和补丁",
+            "item3": "在 Pine Script 代码编辑器中正在完善的当前\"工作版本\""
+          },
+          "history": {
+            "title": "您的完善历史",
+            "item1": "您之前要求的更改（\"添加 ATR 止损/止盈\"、\"添加警报\"、\"优化入场\"）",
+            "item2": "在 Pine Script 策略测试器中回测后进行的调整",
+            "item3": "您请求的任何后续改进"
+          },
+          "context": {
+            "title": "\"继续\"提示的上下文",
+            "description": "这就是为什么这些提示在同一线程内效果很好：",
+            "example1": "\"现在添加警报。\"",
+            "example2": "\"使其不重绘。\"",
+            "example3": "\"添加趋势过滤器。\"",
+            "example4": "\"将其更新到 Pine v6。\"",
+            "example5": "\"修复 TradingView 的错误。\"",
+            "note": "因为 PineGen 记住了\"它\"指的是什么（线程中的当前脚本）。"
+          }
+        },
+        "bestPractice": {
+          "title": "在 PineGen AI 中使用聊天记忆（最佳实践）",
+          "practice1": {
+            "title": "一个项目使用一个线程",
+            "description": "每个策略使用一个线程，以便 PineGen AI 将所有上下文保持在一起。"
+          },
+          "practice2": {
+            "title": "开始新线程时，带上您的上下文",
+            "description": "如果您必须创建新线程，请包括：",
+            "item1": "项目的简短摘要",
+            "item2": "您代码的最新版本",
+            "item3": "您的要求和 pine script 版本",
+            "example": {
+              "title": "示例：",
+              "text": "我正在构建一个 Pine v6 趋势跟踪策略。\n 规则：50/200 EMA 趋势过滤器 + RSI 确认 + ATR 止损/止盈。\n 这是我当前的代码：（粘贴）\n 现在添加入场和出场的警报。"
+            }
+          }
+        }
+      },
+      "manageThreads": {
+        "title": "如何在 PineGen AI 中管理线程",
+        "intro": "线程是 PineGen AI 组织您工作的方式。如果您将 PineGen 用作 Pine Script AI 生成器，良好的线程管理使构建和维护多个 Pine Script 策略项目变得更加容易，而不会混淆它们。",
+        "whatIsThread": {
+          "title": "什么是线程",
+          "description": "线程是 PineGen AI 中的单个对话工作空间。它帮助您通过以下方式保持每个项目井然有序：",
+          "item1": "将您的消息保持在一起",
+          "item2": "记住该线程内的上下文",
+          "item3": "维护您正在处理的最新 pine script 代码版本",
+          "note": "将线程视为一个项目文件夹：",
+          "rule": "一个线程 = 一个策略项目。"
+        },
+        "managingMultiple": {
+          "title": "管理多个策略",
+          "description": "如果您处理多个策略，请将它们分成不同的线程以避免混淆。",
+          "bestPractice": {
+            "title": "最佳实践：每个项目一个线程",
+            "description": "为以下情况使用单独的线程：",
+            "item1": "剥头皮策略 vs 摆动策略",
+            "item2": "不同的资产/时间框架（BTC 策略 vs NASDAQ 策略）"
+          },
+          "specSheet": {
+            "title": "将第一条消息保留为\"规范表\"",
+            "description": "在每个线程中，以结构化摘要开始，例如：",
+            "item1": "Pine Script（版本 6）",
+            "item2": "入场规则",
+            "item3": "出场规则",
+            "item4": "风险规则（止损/止盈）",
+            "item5": "过滤器（交易时段、趋势、波动率）",
+            "item6": "需要的警报/绘图",
+            "note": "这有助于 PineGen AI 记住您的方向，并帮助您稍后返回而无需重新思考整个设计。"
+          }
+        },
+        "deleting": {
+          "title": "删除线程（以及会丢失什么）",
+          "description": "当您删除线程时，它被视为删除整个项目对话。",
+          "whatYouLose": {
+            "title": "您会失去什么",
+            "item1": "完整的对话历史",
+            "item2": "所有提示和完善",
+            "item3": "该线程内的\"记忆\"上下文",
+            "item4": "保存在该线程中的最新生成/修复的代码（除非您将其复制到其他地方）"
+          },
+          "whatYouDontLose": {
+            "title": "您不会失去什么",
+            "item1": "您的 PineGen AI 账户",
+            "item2": "您的订阅/积分余额（删除线程不会退还积分）",
+            "item3": "其他线程/项目"
+          },
+          "recommendation": {
+            "title": "删除前的建议",
+            "description": "在删除线程之前：",
+            "item1": "复制并保存最终的 Pine Script 代码",
+            "item2": "保存任何关键设置或提示\"规范\""
+          }
+        }
+      },
+      "promptBuilder": {
+        "title": "如何使用提示构建器（分步指南）",
+        "intro": "提示构建器帮助您创建清晰、结构化的提示，以便 PineGen AI 能够生成准确的 Pine Script 代码，减少错误和迭代。在构建 Pine Script 策略时特别有用，因为它使您的要求易于 Pine Script AI 生成器理解。",
+        "step1": {
+          "title": "步骤 1：打开提示构建器",
+          "item1": "登录 PineGen AI。",
+          "item2": "转到设置",
+          "item3": "点击提示构建器"
+        },
+        "step2": {
+          "title": "步骤 2：填写策略详情（一次一个部分）",
+          "sectionA": {
+            "title": "A) 市场 / 资产 / 时间框架（可选但推荐）",
+            "description": "添加上下文，例如：",
+            "item1": "市场：外汇 / 加密货币 / 股票",
+            "item2": "时间框架：1分钟 / 5分钟 / 1小时 / 1天",
+            "item3": "特殊条件：仅市场开盘、交易时段过滤器等",
+            "example": "示例：",
+            "example1": "\"用于 NASDAQ 5 分钟图表\"",
+            "example2": "\"仅在伦敦交易时段交易\""
+          },
+          "sectionB": {
+            "title": "B) 指标和输入",
+            "description": "选择您希望 PineGen 使用的工具：",
+            "item1": "EMA / SMA 周期",
+            "item2": "RSI 水平条件",
+            "item3": "MACD 参数",
+            "item4": "用于风险管理的 ATR",
+            "example": "示例：",
+            "example1": "\"使用 EMA 9 和 EMA 21\"",
+            "example2": "\"RSI 长度 14；确认高于 50\""
+          },
+          "sectionC": {
+            "title": "C) 入场规则",
+            "description": "编写清晰的入场规则：",
+            "item1": "必须发生什么才能进入交易？",
+            "item2": "做多条件和做空条件（如果两者都有）",
+            "example": "示例：",
+            "example1": "\"当 EMA 9 上穿 EMA 21 且 RSI > 50 时做多\"",
+            "example2": "\"当 EMA 9 下穿 EMA 21 且 RSI < 50 时做空\""
+          },
+          "sectionD": {
+            "title": "D) 出场规则",
+            "description": "定义交易如何平仓：",
+            "item1": "相反信号",
+            "item2": "止损/止盈",
+            "item3": "基于时间的出场",
+            "example": "示例：",
+            "example1": "\"当相反交叉发生时出场\"",
+            "example2": "\"如果 RSI 降至 45 以下则出场\""
+          }
+        },
+        "step3": {
+          "title": "步骤 3：生成提示",
+          "item1": "填写各部分后，点击生成提示。",
+          "item2": "提示构建器将以正确的格式创建结构化提示。",
+          "item3": "快速审查，删除任何不必要的内容以保持重点。"
+        },
+        "step4": {
+          "title": "步骤 4：提交提示",
+          "item1": "点击向上箭头图标。",
+          "item2": "PineGen AI 将生成您的 Pine Script 代码。",
+          "item3": "将结果复制到 TradingView 的 Pine 编辑器中。"
+        }
+      },
+      "exportSharing": {
+        "title": "导出、共享和部署 Pine Script 代码",
+        "intro": "一旦 PineGen AI 生成您的 Pine Script 代码，下一步就是导出它，在 TradingView 中测试它。本节解释了完整的工作流程，以便您可以自信地从想法 → 工作脚本 → 最终导出。",
+        "exporting": {
+          "title": "1) 导出代码（复制）",
+          "description": "从 PineGen AI 导出通常通过从输出面板复制生成的代码来完成。",
+          "stepTitle": "分步说明",
+          "step1": "在 PineGen AI 中生成或修复您的脚本（代码或修复类型）。",
+          "step2": "获取 PineGen AI 内生成的最终代码。",
+          "step3": "点击复制（或手动全选并复制）。",
+          "step4": "粘贴到 TradingView 的 Pine 编辑器中。"
+        },
+        "publishing": {
+          "title": "2) 发布规则（TradingView 发布基础）",
+          "description": "如果您计划在 TradingView 上发布脚本，您的代码应该是干净的、可读的，并遵循常见的社区标准。这些是一般最佳实践和常见的拒绝原因。",
+          "expectations": {
+            "title": "基本发布期望",
+            "item1": "正确的版本声明（例如，//@version=6）",
+            "item2": "清晰可读的结构（适当的命名、间距、注释）",
+            "item3": "没有明显的损坏逻辑或未使用的代码",
+            "item4": "避免误导性声明（例如，\"保证利润\"）",
+            "item5": "避免重绘行为（或清楚地披露）"
+          },
+          "rejectionReasons": {
+            "title": "脚本被拒绝的常见原因（高级）",
+            "item1": "版本不匹配或不支持的函数",
+            "item2": "未披露的重绘逻辑（不当使用前瞻值）",
+            "item3": "可读性差或故意混淆的代码",
+            "item4": "滥用策略",
+            "item5": "损坏的警报、缺少输入或不稳定的行为"
+          }
+        },
+        "deployment": {
+          "title": "3) 部署工作流程（推荐）",
+          "description": "使用此可重复的部署工作流程以获得最佳结果：",
+          "step1": {
+            "title": "步骤 1：生成（PineGen AI）",
+            "item1": "使用代码类型生成您的 Pine Script 策略",
+            "item2": "使用结构化提示（先规范 → 后逻辑）以获得准确性"
+          },
+          "step2": {
+            "title": "步骤 2：验证（在 PineGen AI 内）",
+            "description": "在转到 TradingView 之前：",
+            "item1": "要求 PineGen 验证/清理脚本",
+            "item2": "确保 Pine 版本匹配您的目标（推荐 v6）",
+            "item3": "如果需要，确认它不重绘",
+            "item4": "确保输入、绘图和警报正确包含",
+            "note": "如果您发现问题，切换到修复模式并请求补丁。"
+          },
+          "step3": {
+            "title": "步骤 3：TradingView 测试（Pine 编辑器 + 策略测试器）",
+            "item1": "打开 TradingView",
+            "item2": "打开 Pine 编辑器",
+            "item3": "粘贴代码",
+            "item4": "点击添加到图表",
+            "forStrategies": "对于策略：",
+            "item5": "打开策略测试器",
+            "item6": "检查性能指标（净利润、回撤、胜率等）",
+            "item7": "确认入场/出场正确触发并匹配您的预期规则"
+          },
+          "step4": {
+            "title": "步骤 4：完善（返回 PineGen AI）",
+            "description": "测试后，在同一线程中完善：",
+            "example1": "\"减少虚假信号\"",
+            "example2": "\"添加趋势过滤器\"",
+            "example3": "\"添加 ATR 止损和止盈\"",
+            "example4": "\"改进警报和标签\"",
+            "example5": "\"修复重绘风险\"",
+            "example6": "\"优化以减少交易\"",
+            "note": "保持完善小而集中，以减少迭代和积分。"
+          },
+          "step5": {
+            "title": "步骤 5：最终导出（复制最终版本）",
+            "description": "当您的脚本稳定时：",
+            "item1": "复制最终的 Pine Script 代码",
+            "item2": "将其保存在安全的地方（笔记、仓库、文档）",
+            "item3": "粘贴到 TradingView 并最后一次确认它干净地编译",
+            "item4": "如果发布，添加清晰的描述并确保行为真实且可测试"
+          }
+        }
+      },
+      "howCreditsWork": {
+        "title": "积分如何工作",
+        "intro": "积分是 PineGen AI 在处理您的请求时花费的\"使用单位\"，无论您是在生成新的 Pine Script 代码、修复错误、解释逻辑，还是完善 Pine Script 策略。",
+        "whatAre": {
+          "title": "什么是积分？",
+          "description": "每当 PineGen AI 为您运行任务时都会使用积分，例如生成代码、修复错误或解释脚本。\n要高效使用积分，尤其是较长的请求：",
+          "item1": "将其拆分为多条消息",
+          "item2": "将所有内容保留在<b>同一线程</b>中（PineGen 会记住线程内的上下文）",
+          "item3": "使用更小、更聚焦的提示以获得更好的准确性和更少的积分浪费"
+        },
+        "howCharged": {
+          "title": "积分如何计费（每次请求/每次功能使用）",
+          "description": "积分成本根据提示复杂度和每次请求消耗的 token 数量按比例计算，因此可能因提示而异。",
+          "important": "<b>重要提示：</b>积分在 PineGen AI 处理请求时（生成/修复/解释/完善）花费，而不是在您仅查看线程或复制代码时。"
+        },
+        "iterativeRefinement": {
+          "title": "为什么迭代完善会使用积分",
+          "description": "当您完善脚本（\"添加过滤器\"、\"更改入场\"、\"添加警报\"、\"使其不重绘\"）时，PineGen AI 不仅仅是编辑文本，它正在重新计算：",
+          "item1": "您更新的逻辑",
+          "item2": "代码结构和兼容性",
+          "item3": "错误检查和验证（如果启用）",
+          "note": "每次完善都是新的计算，因此会消耗积分。"
+        },
+        "whenCreditsFinish": {
+          "title": "积分用完时会发生什么？",
+          "description": "如果您的积分用完：",
+          "item1": "您无法运行新请求",
+          "item2": "您现有的线程仍然可见",
+          "item3": "您仍然可以查看之前的 Pine Script 代码、复制它，并在续费/升级后继续"
+        },
+        "renewal": {
+          "title": "积分续费",
+          "description": "您的积分根据您计划的计费周期（月度/年度，取决于您购买的内容）续费。您可以：",
+          "item1": "升级到更高级的计划以获得更多积分（如果可用）",
+          "item2": "续费以继续生成/修复/解释",
+          "note": "要查看确切的续费日期和包含的积分，请在 PineGen AI 内的设置 -> 订阅下查看您的计费/计划。"
+        }
+      },
+      "billingFAQ": {
+        "title": "计费常见问题（支付失败、发票、退款政策）",
+        "failedPayment": {
+          "title": "1) 我的支付失败/卡片被拒绝 - 我应该怎么办？",
+          "description": "支付失败通常是由您的银行/卡片安全规则（拒绝或阻止支付）引起的，而不是 PineGen AI 应用本身。",
+          "tryFixes": "按顺序尝试这些修复：",
+          "fix1": "检查银行验证（3D Secure / OTP / 银行应用批准）",
+          "fix1Note": "有时银行在支付完成前需要额外的确认步骤。",
+          "fix2": "在隐身/隐私窗口中重试（或使用不同的浏览器）",
+          "fix3": "暂时禁用广告拦截器/隐私扩展（某些会阻止结账步骤）",
+          "fix4": "关闭 VPN 并重试（突然的位置变化可能触发阻止）",
+          "fix5": "确保卡片可以进行在线 + 国际支付（某些银行的常见问题）",
+          "fix6": "尝试不同的支付方式（PineGen AI 支持卡片/加密货币作为支付方式）。",
+          "ifStillFails": "如果仍然失败：联系您的银行并询问为什么交易被拒绝/阻止（他们可以看到确切原因）。"
+        },
+        "chargedButNotActivated": {
+          "title": "2) 我被扣费了，但我看不到计划已激活",
+          "checklist": "执行此检查清单：",
+          "item1": "刷新并登出 → 重新登录",
+          "item2": "确认您使用结账时使用的相同电子邮件登录",
+          "item3": "检查您的电子邮件以获取支付确认/收据",
+          "item4": "如果仍未激活：联系支持并提供您的账户电子邮件。"
+        },
+        "invoiceReceipt": {
+          "title": "3) 我在哪里可以获取我的发票/收据？",
+          "options": "常见选项：",
+          "option1": "电子邮件收据：检查收件箱 + 垃圾邮件/促销邮件以查找支付确认电子邮件。",
+          "option2": "支持请求：如果找不到，请向支持发送消息，包含您的账户电子邮件 + 支付日期/金额，并请求发票。"
+        },
+        "refundPolicy": {
+          "title": "4) 退款政策说明（重要）",
+          "description": "PineGen AI 的退款政策规定，购买/订阅一旦完成即不可退款。",
+          "cancelInfo": "您可以随时取消以停止未来的计费。",
+          "cancelNote": "取消会停止自动续费，您在当前计费周期结束前仍可访问，但不会为已处理的支付退款。"
+        },
+        "cancelRenewal": {
+          "title": "5) 如何取消以避免下次续费？",
+          "step1": "转到设置中的订阅区域",
+          "step2": "选择取消订阅。"
+        }
+      },
+      "settingsAccount": {
+        "title": "设置和账户管理",
+        "intro": "本节说明如何管理您的 PineGen AI 账户设置、个人资料详情、密码、电子邮件更新、通知，以及如果您删除账户会发生什么。良好的账户管理有助于在使用 PineGen AI 作为您的 <b>Pine Script AI</b> 代码生成器时保持策略项目井然有序。",
+        "profile": {
+          "title": "1) 个人资料设置",
+          "description": "您的个人资料设置控制基本账户信息（如姓名和个人资料详情）。这些不会直接影响您的 Pine Script 代码生成，但它们可以帮助您跨设备管理账户。",
+          "howToTitle": "如何更新个人资料设置",
+          "step1": "登录 PineGen AI。",
+          "step2": "转到应用，点击左下角的您的姓名",
+          "step3": "打开设置",
+          "step4": "转到个人资料。",
+          "step5": "更新您的详情（例如，姓名）。",
+          "step6": "点击保存。"
+        },
+        "password": {
+          "title": "2) 密码更改",
+          "description": "如果您使用电子邮件 + 密码注册，可以从设置中更改密码。",
+          "howToTitle": "如何更改密码",
+          "step1": "转到设置 → 安全",
+          "step2": "选择更改密码。",
+          "step3": "输入：",
+          "item1": "当前密码",
+          "item2": "新密码",
+          "item3": "确认新密码",
+          "step4": "点击保存。",
+          "googleSignup": {
+            "title": "如果您使用 Google 注册",
+            "description": "如果您的账户使用继续使用 Google，密码更改通常由 Google 管理。在这种情况下，请使用 Google 安全设置或使用忘记密码创建密码。"
+          }
+        },
+        "notifications": {
+          "title": "3) 通知设置",
+          "description": "某些 PineGen AI 账户包括通知选项（这些可能因计划/版本而异）。通知可能包括：",
+          "item1": "计费或续费提醒",
+          "item2": "产品电子邮件更新",
+          "howToTitle": "如何管理通知",
+          "step1": "转到设置 → 通知（如果可用）。",
+          "step2": "启用/禁用您想要的通知类型。"
+        },
+        "subscription": {
+          "title": "5) 更改计划和订阅管理",
+          "description": "PineGen AI 通过设置支持计划升级和订阅管理。显示的计划包括免费的基础计划和具有不同积分和线程限制的付费计划（专业版/商业版）。",
+          "howToUpgrade": {
+            "title": "如何升级或更改计划",
+            "step1": "转到设置 -> 订阅 -> 更改计划",
+            "step2": "选择您想要的计划（例如，专业版或商业版）",
+            "step3": "完成结账",
+            "step4": "您的新限制（积分/线程）根据您的订阅规则应用"
+          },
+          "howToCheck": {
+            "title": "如何查看您当前的计划、积分和续费",
+            "step1": "打开设置 -> 个人资料",
+            "step2": "查看：",
+            "item1": "当前计划名称",
+            "item2": "剩余积分",
+            "item3": "可用线程",
+            "item4": "下次续费日期"
+          }
+        },
+        "deleting": {
+          "title": "6) 删除您的账户（会发生什么）",
+          "description": "删除您的账户是永久性的，会影响您对数据的访问。",
+          "whatHappens": {
+            "title": "删除账户时会发生什么",
+            "item1": "您将失去对 PineGen AI 账户的访问权限。",
+            "item2": "您可能会失去：",
+            "subItem1": "所有对话线程",
+            "subItem2": "这些线程内所有保存的历史记录",
+            "subItem3": "任何存储的偏好设置或设置"
+          },
+          "threadsCredits": {
+            "title": "线程、积分和历史记录会发生什么",
+            "item1": "线程：通常被删除或不再可访问",
+            "item2": "积分：未使用的积分通常在删除后无法使用",
+            "item3": "历史记录：您在平台内的对话历史记录不再可用"
+          },
+          "howToDelete": {
+            "title": "如何删除您的账户（一般步骤）",
+            "step1": "转到设置",
+            "step2": "找到数据控制",
+            "step3": "查找删除账户",
+            "step4": "确认删除"
+          }
+        }
+      }
+    }
+  },
+  "Generate": {
+    "freeTrialMode": "免费试用模式",
+    "description": "Pinegen AI 可以生成 [strong]100% 无错误[/strong]、完全编译的代码。\n[link]注册[/link] 以解锁无限访问。",
+    "signUp": "注册",
+    "preparingRequest": "正在准备您的请求...",
+    "pinescript": "PINESCRIPT",
+    "copy": "复制",
+    "copied": "已复制！",
+    "creditUsage": "积分使用",
+    "code": "代码",
+    "fix": "修复",
+    "explain": "解释",
+    "ask": "询问",
+    "chat": "聊天",
+    "signupToUnlock": "注册以解锁此功能",
+    "getFullAccess": "立即获得完全访问权限！",
+    "codeDescription": "从提示生成代码。",
+    "fixDescription": "粘贴代码；获取修复/补丁。",
+    "explainDescription": "解释代码或输出。",
+    "askDescription": "提出事实性或操作方法问题。",
+    "chatDescription": "一般对话或后续问题。",
+    "placeholder": "在此输入您的交易想法...",
+    "placeholderLoading": "处理时输入您的下一个想法..",
+    "userStats": "[strong]400+ 用户[/strong] 每周在 PineGen AI 上积极测试策略。",
+    "suggestedPrompts": {
+      "movingAverage": "创建移动平均交叉策略",
+      "bollingerBands": "设计布林带突破系统",
+      "rsiDivergence": "构建 RSI 背离指标"
+    },
+    "creditInfo": {
+      "title": "积分使用方式（免费试用）",
+      "free": "* 免费：5 积分",
+      "codeFix": "代码 / 修复",
+      "explain": "解释",
+      "chatAsk": "聊天 / 询问"
+    },
+    "creditLimitPopup": {
+      "title": "您已达到 PineGen AI 免费试用的免费积分限额。",
+      "description": "注册以解锁无限访问。",
+      "signUpButton": "注册"
+    },
+    "errors": {
+      "somethingWentWrong": "出了些问题。请重试。",
+      "serverBusy": "服务器繁忙。",
+      "serverBusyDescription": "由于需求量大。请稍后再试",
+      "serverAvailable": "服务器可用！",
+      "serverAvailableDescription": "准备生成您的 Pine Script！",
+      "freeLimitReached": "您已达到免费生成限制。请登录或创建账户以继续。正在重定向...",
+      "freeLimitReachedVerified": "您已达到免费生成限制。请登录并使用“开始”以获得更多代码生成",
+      "compilationFailed": "所有编译尝试均失败。请尝试不同的提示。",
+      "errorCheckingLimit": "检查使用限制时出错。请重试。"
+    },
+    "ariaLabels": {
+      "creditInformation": "积分信息",
+      "voiceInput": "语音输入",
+      "send": "发送",
+      "stop": "停止",
+      "close": "关闭"
+    }
+  },
+  "SupportPage": {
+    "heroTitle": "支持中心",
+    "heroSubtitle": "我们如何帮助您？",
+    "heroDescription": "提出问题、解决常见问题，并在几秒内获得引导式支持。",
+    "heroInputPlaceholder": "输入您的消息...",
+    "heroButton": "开始支持对话",
+    "welcomeText": "今天我可以如何帮助您？",
+    "inputPlaceholder": "输入您的消息...",
+    "errorSend": "消息发送失败。请重试。",
+    "escalationBanner": "团队成员稍后将在此与您联系。",
+    "escalationPrompt": "您想继续与人工客服进行此对话吗？",
+    "escalationKeepChatting": "继续与 AI 聊天",
+    "escalationConnect": "联系人工支持"
+  }
+}
