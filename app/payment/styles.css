@@ -1,0 +1,35 @@
+input[type="radio"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  margin-right: 8px;
+  position: relative;
+}
+
+input[type="radio"]:checked {
+  border-color: #B517F5;
+}
+
+input[type="radio"]:checked::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #B517F5;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+input[type="text"], input[type="number"] {
+  background: #252525;
+  border: 1px solid #333;
+  color: white;
+}
+
+input[type="text"]::placeholder {
+  color: #666;
+}
