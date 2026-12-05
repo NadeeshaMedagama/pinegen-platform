@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "incremental": false
+  },
+  "include": [
+    "next-env.d.ts",
+    "lib/schema/**/*",
+    "lib/currency/**/*",
+    "lib/pricing/**/*",
+    "app/components/seo/**/*",
+    "scripts/schema/**/*.ts",
+    "test/schema/**/*.ts"
+  ]
+}
