@@ -1,0 +1,584 @@
+[
+  {
+    "id": 1,
+    "group": "Duplicate article",
+    "from": "/resources/pinegen-ai-blogs/how-can-ai-help-debug-pine-script-faster",
+    "to": "/resources/pinegen-ai-user-guides/how-can-ai-help-debug-pine-script-faster"
+  },
+  {
+    "id": 2,
+    "group": "Duplicate article",
+    "from": "/resources/pinegen-ai-blogs/how-to-automate-your-backtesting-workflow-with-pine-script-ai",
+    "to": "/resources/pinegen-ai-user-guides/how-to-automate-your-backtesting-workflow-with-pine-script-ai"
+  },
+  {
+    "id": 3,
+    "group": "Duplicate article",
+    "from": "/resources/pinegen-ai-blogs/how-has-pine-script-evolved-over-time-and-where-is-it-headed-next",
+    "to": "/resources/pinegen-ai-user-guides/how-has-pine-script-evolved-over-time-and-where-is-it-headed-next"
+  },
+  {
+    "id": 4,
+    "group": "Duplicate article",
+    "from": "/resources/pinegen-ai-blogs/how-pinegen-ai-enabled-trading-teams-to-accelerate-strategy",
+    "to": "/resources/pine-script-user-case-studies/how-pinegen-ai-enabled-trading-teams-to-accelerate-strategy"
+  },
+  {
+    "id": 5,
+    "group": "Duplicate article",
+    "from": "/resources/pinegen-ai-blogs/the-2-minute-strategy-build-that-changed-how-traders-use-pine-script",
+    "to": "/resources/pine-script-user-case-studies/the-2-minute-strategy-build-that-changed-how-traders-use-pine-script"
+  },
+  {
+    "id": 6,
+    "group": "Duplicate article",
+    "from": "/resources/pinegen-ai-blogs/build-trading-strategies-instantly-with-ai",
+    "to": "/resources/pine-script-strategies/build-trading-strategies-instantly-with-ai"
+  },
+  {
+    "id": 7,
+    "group": "Duplicate article",
+    "from": "/resources/pinegen-ai-blogs/how-pine-script-ai-helps-build-tradingview-strategies",
+    "to": "/resources/pinegen-ai-user-guides/how-pine-script-ai-helps-you-build-tradingview-strategies-instantly"
+  },
+  {
+    "id": 8,
+    "group": "Duplicate article",
+    "from": "/blog/best-pine-script-generators-in-2025-a-real-users-review",
+    "to": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant"
+  },
+  {
+    "id": 9,
+    "group": "Duplicate article",
+    "from": "/blog/what-is-the-best-ai-for-pine-script",
+    "to": "/resources/pinegen-ai-blogs/what-is-the-best-ai-for-pine-script"
+  },
+  {
+    "id": 10,
+    "group": "Duplicate article",
+    "from": "/blog/how-to-write-an-error-free-pine-script-strategy",
+    "to": "/resources/pinegen-ai-user-guides/how-to-write-an-error-free-pine-script-strategy"
+  },
+  {
+    "id": 11,
+    "group": "Duplicate article",
+    "from": "/blog/prompt-based-pine-script-generation-is-revolutionizing-trading",
+    "to": "/resources/pinegen-ai-blogs/the-power-of-prompt-engineering-in-pine-script-generation"
+  },
+  {
+    "id": 12,
+    "group": "Old /blog URL",
+    "from": "/blog/Best-Pine-Script-Generators-in-2025-A-Real-User-Review",
+    "to": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant"
+  },
+  {
+    "id": 13,
+    "group": "Old /blog URL",
+    "from": "/blog/What-Is-the-Best-AI-for-Pine-Script",
+    "to": "/resources/pinegen-ai-blogs/what-is-the-best-ai-for-pine-script"
+  },
+  {
+    "id": 14,
+    "group": "Old /blog URL",
+    "from": "/blog/Prompt-Based-Pine-Script-Generation-is-Revolutionizing-Trading",
+    "to": "/resources/pinegen-ai-blogs/the-power-of-prompt-engineering-in-pine-script-generation"
+  },
+  {
+    "id": 15,
+    "group": "Old /blog URL",
+    "from": "/blog/How-PineGen-AI-Beat-Other-AI-Tools-in-Real-Trading-Tests",
+    "to": "/resources/pine-script-user-case-studies/the-2-minute-strategy-build-that-changed-how-traders-use-pine-script"
+  },
+  {
+    "id": 16,
+    "group": "Old /blog URL",
+    "from": "/blog/Advanced-Insights-into-Large-Language-Models",
+    "to": "/resources/pinegen-ai-blogs/advanced-insights-into-large-language-models"
+  },
+  {
+    "id": 17,
+    "group": "Old /blog URL",
+    "from": "/blog/Unlocking-Trading-Strategy-Creation-with-Just-a-Prompt",
+    "to": "/resources/pinegen-ai-blogs/the-power-of-prompt-engineering-in-pine-script-generation"
+  },
+  {
+    "id": 18,
+    "group": "Old /blog URL",
+    "from": "/blog/revolutionize-trading-with-pine-script-ai",
+    "to": "/resources/pinegen-ai-blogs/revolutionizing-trading-with-pine-script-ai"
+  },
+  {
+    "id": 19,
+    "group": "Old /blog URL",
+    "from": "/blog/ai-tools-speed-up-pine-coding-workflow",
+    "to": "/resources/pinegen-ai-blogs/can-ai-tools-really-speed-up-pine-script-coding-workflow-without-breaking-your-strategy"
+  },
+  {
+    "id": 20,
+    "group": "Old /blog URL",
+    "from": "/blog/How-Intelligent-Tools-Are-Enhancing-Developer-Productivity",
+    "to": "/resources/pinegen-ai-blogs/how-intelligent-tools-are-enhancing-developer-productivity"
+  },
+  {
+    "id": 21,
+    "group": "Old /blog URL",
+    "from": "/blog/EMA-vs-SMA-Which-Works-Best",
+    "to": "/resources/pinegen-ai-blogs/ema-vs-sma-which-works-best"
+  },
+  {
+    "id": 22,
+    "group": "Old /blog URL",
+    "from": "/blog/Integrating-Pine-Script-with-External-APIs",
+    "to": "/resources/pinegen-ai-blogs/integrating-pine-script-with-external-api"
+  },
+  {
+    "id": 23,
+    "group": "Old /blog URL",
+    "from": "/blog/How-Can-Pine-Script-Traders-Apply-Machine-Learning-Concepts",
+    "to": "/resources/pinegen-ai-blogs/how-can-pine-script-traders-apply-machine-learning-concepts"
+  },
+  {
+    "id": 24,
+    "group": "Old /blog URL",
+    "from": "/blog/automate-pine-script-strategies-with-ai",
+    "to": "/resources/pinegen-ai-blogs/automate-pine-script-strategies-with-ai"
+  },
+  {
+    "id": 25,
+    "group": "Old /blog URL",
+    "from": "/blog/PineGen-AI-vs-ChatGPT-Why-Specialized-AI-Wins-in-Algorithmic-Trading-Logic",
+    "to": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic"
+  },
+  {
+    "id": 26,
+    "group": "Old /blog URL",
+    "from": "/blog/Live-Preview-Feature-in-PineGen-AI-and-How-Does-It-Work",
+    "to": "/resources/pinegen-ai-user-guides/what-is-the-live-preview-feature-in-pinegen-ai"
+  },
+  {
+    "id": 27,
+    "group": "Old /blog URL",
+    "from": "/blog/visualizing-custom-data-in-tradingview",
+    "to": "/resources/pinegen-ai-blogs/visualizing-custom-data-in-tradingview"
+  },
+  {
+    "id": 28,
+    "group": "Old /blog URL",
+    "from": "/blog/Visualizing-Custom-Data-in-TradingView",
+    "to": "/resources/pinegen-ai-blogs/visualizing-custom-data-in-tradingview"
+  },
+  {
+    "id": 29,
+    "group": "Old /blog URL",
+    "from": "/blog/From-Manual-Coding-to-AI-Assisted-Development",
+    "to": "/resources/pinegen-ai-blogs/what-is-the-difference-between-pine-script-ai-and-manual-coding"
+  },
+  {
+    "id": 30,
+    "group": "Old /blog URL",
+    "from": "/blog/Building-Reliable-Multi-Timeframe-Trading-Strategies-with-the-Pine-Script-V6-Standard",
+    "to": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script"
+  },
+  {
+    "id": 31,
+    "group": "Old /blog URL",
+    "from": "/blog/Building-Multi-Timeframe-Trading-Strategies-in-PineGen-AI",
+    "to": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script"
+  },
+  {
+    "id": 32,
+    "group": "Old /blog URL",
+    "from": "/blog/How-to-Use-Multi-Timeframe-Analysis-in-Pine-Script",
+    "to": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script"
+  },
+  {
+    "id": 33,
+    "group": "Old /blog URL",
+    "from": "/blog/Multi-Timeframe-Strategies-in-Pine-Script-with-AI",
+    "to": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script"
+  },
+  {
+    "id": 34,
+    "group": "Old /blog URL",
+    "from": "/blog/How-Can-AI-Help-Debug-Pine-Script-Faster",
+    "to": "/resources/pinegen-ai-user-guides/how-can-ai-help-debug-pine-script-faster"
+  },
+  {
+    "id": 35,
+    "group": "Old /blog URL",
+    "from": "/blog/How-to-Automate-Your-Backtesting-Workflow-with-Pine-Script-AI",
+    "to": "/resources/pinegen-ai-user-guides/how-to-automate-your-backtesting-workflow-with-pine-script-ai"
+  },
+  {
+    "id": 36,
+    "group": "Old /blog URL",
+    "from": "/blog/How-Do-I-Create-Pine-Script-with-AI",
+    "to": "/resources/pinegen-ai-user-guides/how-do-i-create-pine-script-with-ai"
+  },
+  {
+    "id": 37,
+    "group": "Old /blog URL",
+    "from": "/blog/build-trading-strategies-instantly-with-ai",
+    "to": "/resources/pine-script-strategies/build-trading-strategies-instantly-with-ai"
+  },
+  {
+    "id": 38,
+    "group": "Old /blog URL",
+    "from": "/blog/Turning%20Any%20Trading%20Strategy%20Into%20a%20Pine%20Script%20Indicator%20Using%20PineGen%20AI",
+    "to": "/resources/pine-script-user-case-studies/turning-any-trading-strategy-into-a-pine-script-indicator-using-pinegen-ai"
+  },
+  {
+    "id": 39,
+    "group": "Old /blog URL",
+    "from": "/blog/insider-tricks-pro-traders-pine-script-ai",
+    "to": "/resources/pinegen-ai-blogs/insider-tricks-how-pro-traders-use-pine-script-ai-to-beat-the-market"
+  },
+  {
+    "id": 40,
+    "group": "Old /blog URL",
+    "from": "/blog/Best-No-code-Pine-Script-Generation-Tool-A-Real-User-In-depth-Perspective",
+    "to": "/resources/pinegen-ai-blogs/best-no-code-pine-script-generation-tool-a-real-user-in-depth-perspective"
+  },
+  {
+    "id": 41,
+    "group": "Old /blog URL",
+    "from": "/blog/best-no-code-pine-script-generation-tool-a-real-user-In-depth-perspective",
+    "to": "/resources/pinegen-ai-blogs/best-no-code-pine-script-generation-tool-a-real-user-in-depth-perspective"
+  },
+  {
+    "id": 42,
+    "group": "Old /blog URL",
+    "from": "/blog/AI-Generated-Pine-Script-for-Crypto-Trading",
+    "to": "/resources/pinegen-ai-blogs/ai-generated-pine-script-for-crypto-trading-unique-challenges-and-solutions"
+  },
+  {
+    "id": 43,
+    "group": "Old /blog URL",
+    "from": "/blog/What-Is-the-Difference-Between-Pine-Script-AI-and-Manual-Coding",
+    "to": "/resources/pinegen-ai-blogs/what-is-the-difference-between-pine-script-ai-and-manual-coding"
+  },
+  {
+    "id": 44,
+    "group": "Old /blog URL",
+    "from": "/blog/Mastering-Risk-Management-in-Pine-Script-with-AI-Powered-Code-Generation",
+    "to": "/resources/pinegen-ai-blogs/mastering-risk-management-in-pine-script-with-ai-powered-code-generation"
+  },
+  {
+    "id": 45,
+    "group": "Old /blog URL",
+    "from": "/blog/RSI-and-MACD-Crossover-Strategy",
+    "to": "/resources/pine-script-strategies/rsi-and-macd-crossover-strategy-ai-generated"
+  },
+  {
+    "id": 46,
+    "group": "Old /blog URL",
+    "from": "/blog/Volatility-Proof-Strategies-Using-AI-Powered-Pine-Script-Generation",
+    "to": "/resources/pine-script-strategies/building-volatility-proof-strategies-using-ai-powered-pine-script-generation"
+  },
+  {
+    "id": 47,
+    "group": "Old /blog URL",
+    "from": "/blog/VWAP-Indicator-in-Pine-Script-A-Real-User-Take-with-Pinegen-AI",
+    "to": "/resources/pine-script-user-case-studies/vwap-indicator-in-pine-script-a-real-user-take-with-pinegen-ai"
+  },
+  {
+    "id": 48,
+    "group": "Old /blog URL",
+    "from": "/blog/How-AI-Transforms-Trading-Strategies-into-Pine-Script-Code",
+    "to": "/resources/pine-script-user-case-studies/turning-any-trading-strategy-into-a-pine-script-indicator-using-pinegen-ai"
+  },
+  {
+    "id": 49,
+    "group": "Old /blog URL",
+    "from": "/blog/pine-script-ai-algorithmic-trading-2025-update",
+    "to": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2026"
+  },
+  {
+    "id": 50,
+    "group": "Old /resources URL",
+    "from": "/resources/pine",
+    "to": "/resources"
+  },
+  {
+    "id": 51,
+    "group": "Old /resources URL",
+    "from": "/resources/Build%20Session-Based-Trading-Strategies-Without-Writing-a-Single-Line-of-Code",
+    "to": "/resources/pine-script-strategies/build-session-based-trading-strategies-without-writing-a-single-line-of-code"
+  },
+  {
+    "id": 52,
+    "group": "Old /resources URL",
+    "from": "/resources/pinegen-ai-vs-claude-which-pine-script-ai-wins",
+    "to": "/resources/pinegen-ai-blogs/pinegen-ai-vs-claude-which-pine-script-ai-wins"
+  },
+  {
+    "id": 53,
+    "group": "Old /resources URL",
+    "from": "/resources/vwap-indicator-in-pine-script-a-real-user-take-with-pinegen-ai",
+    "to": "/resources/pine-script-user-case-studies/vwap-indicator-in-pine-script-a-real-user-take-with-pinegen-ai"
+  },
+  {
+    "id": 54,
+    "group": "Old /resources URL",
+    "from": "/resources/is-ai-the-future-of-pine-script-developments",
+    "to": "/resources/pinegen-ai-blogs/is-ai-the-future-of-pine-script-development"
+  },
+  {
+    "id": 55,
+    "group": "Old /resources URL",
+    "from": "/resources/why-every-algorithmic-trader-needs-pine-script-ai-in-2025",
+    "to": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2026"
+  },
+  {
+    "id": 56,
+    "group": "Old /resources URL",
+    "from": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2025",
+    "to": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2026"
+  },
+  {
+    "id": 57,
+    "group": "Old /resources URL",
+    "from": "/resources/pinegen-ai-vs-chatgot-why-specialized-ai-wins-in-algorithmic-trading-logic",
+    "to": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic"
+  },
+  {
+    "id": 58,
+    "group": "Old /resources URL",
+    "from": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgot-why-specialized-ai-wins-in-algorithmic-trading-logic",
+    "to": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic"
+  },
+  {
+    "id": 59,
+    "group": "Broken URL",
+    "from": "/resources/pinegen-ai-blogs/%2Fhow-to-start-algo-trading-without-coding-beginners-guide-usa",
+    "to": "/resources/pinegen-ai-blogs/how-to-start-algo-trading-without-coding-beginners-guide-usa"
+  },
+  {
+    "id": 60,
+    "group": "Broken URL",
+    "from": "/resources/pinegen-ai-blogs//how-to-start-algo-trading-without-coding-beginners-guide-usa",
+    "to": "/resources/pinegen-ai-blogs/how-to-start-algo-trading-without-coding-beginners-guide-usa"
+  },
+  {
+    "id": 61,
+    "group": "Broken URL",
+    "from": "/ar/signup",
+    "to": "/signup"
+  },
+  {
+    "id": 62,
+    "group": "Broken URL",
+    "from": "/fr/signup",
+    "to": "/signup"
+  },
+  {
+    "id": 63,
+    "group": "Broken URL",
+    "from": "/de/signup",
+    "to": "/signup"
+  },
+  {
+    "id": 64,
+    "group": "Broken URL",
+    "from": "/crypto-payment",
+    "to": "/pricing"
+  },
+  {
+    "id": 65,
+    "group": "Typo / alias",
+    "from": "/trail",
+    "to": "/trial"
+  },
+  {
+    "id": 66,
+    "group": "Typo / alias",
+    "from": "/terms",
+    "to": "/terms-and-conditions"
+  },
+  {
+    "id": 67,
+    "group": "Typo / alias",
+    "from": "/terms-of-service",
+    "to": "/terms-and-conditions"
+  },
+  {
+    "id": 68,
+    "group": "Typo / alias",
+    "from": "/about",
+    "to": "/about-us"
+  },
+  {
+    "id": 69,
+    "group": "Typo / alias",
+    "from": "/partner",
+    "to": "/partner-program"
+  },
+  {
+    "id": 70,
+    "group": "Typo / alias",
+    "from": "/partnership",
+    "to": "/partner-program"
+  },
+  {
+    "id": 71,
+    "group": "Typo / alias",
+    "from": "/affiliates",
+    "to": "/partner-program"
+  },
+  {
+    "id": 72,
+    "group": "Typo / alias",
+    "from": "/affiliates/dashboard",
+    "to": "/partner-program/dashboard"
+  },
+  {
+    "id": 73,
+    "group": "Typo / alias",
+    "from": "/referrals/dashboard",
+    "to": "/earn-credit/dashboard"
+  },
+  {
+    "id": 74,
+    "group": "Typo / alias",
+    "from": "/pine-scripts-ai",
+    "to": "/"
+  },
+  {
+    "id": 75,
+    "group": "Typo / alias",
+    "from": "/pine-script-ai-trading-strategy-guide",
+    "to": "/resources/pinegen-ai-user-guides"
+  },
+  {
+    "id": 76,
+    "group": "Typo / alias",
+    "from": "/user-manual",
+    "to": "/help-center/user-manual"
+  },
+  {
+    "id": 77,
+    "group": "Typo / alias",
+    "from": "/manual/getting-started",
+    "to": "/help-center/user-manual"
+  },
+  {
+    "id": 78,
+    "group": "Typo / alias",
+    "from": "/manual/using-pinegen-ai",
+    "to": "/help-center/user-manual"
+  },
+  {
+    "id": 79,
+    "group": "Trailing slash",
+    "from": "/privacy/",
+    "to": "/privacy"
+  },
+  {
+    "id": 80,
+    "group": "Trailing slash",
+    "from": "/refund/",
+    "to": "/refund"
+  },
+  {
+    "id": 81,
+    "group": "Trailing slash",
+    "from": "/resources/pinegen-ai-blogs/how-options-flow-and-0dte-trading-are-reshaping-us-market-during-global-conflict/",
+    "to": "/resources/pinegen-ai-blogs/how-options-flow-and-0dte-trading-are-reshaping-us-market-during-global-conflict"
+  },
+  {
+    "id": 82,
+    "group": "Trailing slash",
+    "from": "/resources/pinegen-ai-blogs/how-ai-is-transforming-risk-management-in-trading-strategy-design/",
+    "to": "/resources/pinegen-ai-blogs/mastering-risk-management-in-pine-script-with-ai-powered-code-generation"
+  },
+  {
+    "id": 83,
+    "group": "Trailing slash",
+    "from": "/resources/pine-script-strategies/how-traders-are-blending-signals-for-smarter-strategies-in-2025/",
+    "to": "/resources/pine-script-strategies/how-traders-are-blending-signals-for-smarter-strategies-in-2025"
+  },
+  {
+    "id": 84,
+    "group": "Trailing slash",
+    "from": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgot-why-specialized-ai-wins-in-algorithmic-trading-logic/",
+    "to": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic"
+  },
+  {
+    "id": 85,
+    "group": "Trailing slash",
+    "from": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2025/",
+    "to": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2026"
+  },
+  {
+    "id": 86,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pinegen-ai-blogs/ai-pine-script-tools-in-mid-2026-what-changed-since-our-last-look",
+    "to": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant"
+  },
+  {
+    "id": 87,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pine-script-user-case-studies/best-pine-script-ai-tools-in-2026",
+    "to": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant"
+  },
+  {
+    "id": 88,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pine-script-user-case-studies/best-pine-script-generators-in-2025-a-real-users-review",
+    "to": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant"
+  },
+  {
+    "id": 89,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pinegen-ai-blogs/prompt-based-pine-script-generation-is-revolutionizing-trading",
+    "to": "/resources/pinegen-ai-blogs/the-power-of-prompt-engineering-in-pine-script-generation"
+  },
+  {
+    "id": 90,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pinegen-ai-blogs/manual-to-ai-assisted-development",
+    "to": "/resources/pinegen-ai-blogs/what-is-the-difference-between-pine-script-ai-and-manual-coding"
+  },
+  {
+    "id": 91,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pine-script-strategies/building-multi-timeframe-strategies-in-pine-script-with-ai",
+    "to": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script"
+  },
+  {
+    "id": 92,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pine-script-strategies/multi-timeframe-strategies-in-pine-script-version-6-using-request-security",
+    "to": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script"
+  },
+  {
+    "id": 93,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pine-script-user-case-studies/building-multi-timeframe-trading-strategies-in-pinegen-ai",
+    "to": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script"
+  },
+  {
+    "id": 94,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pine-script-user-case-studies/building-multi-timeframe-strategies-with-pine-script-v6",
+    "to": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script"
+  },
+  {
+    "id": 95,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pinegen-ai-blogs/how-ai-is-transforming-risk-management-in-trading-strategy-design",
+    "to": "/resources/pinegen-ai-blogs/mastering-risk-management-in-pine-script-with-ai-powered-code-generation"
+  },
+  {
+    "id": 96,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pinegen-ai-blogs/automating-strategy-deployment-with-pinegen-ai",
+    "to": "/resources/pinegen-ai-blogs/automate-pine-script-strategies-with-ai"
+  },
+  {
+    "id": 97,
+    "group": "Merge (cluster plan)",
+    "from": "/resources/pinegen-ai-blogs/unlocking-trading-strategy-creation-with-just-a-prompt",
+    "to": "/resources/pinegen-ai-blogs/the-power-of-prompt-engineering-in-pine-script-generation"
+  }
+]
