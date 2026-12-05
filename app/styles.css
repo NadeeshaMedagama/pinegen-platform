@@ -1,0 +1,18 @@
+/* Custom gradient text styling */
+.gradient-text {
+  background: linear-gradient(90deg, #00BCE6 0%, #2962FF 38.5%, #D500F9 89%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+/* Custom gradient buttons */
+.gradient-button {
+  background: linear-gradient(90deg, #00BCE6 0%, #6338B8 30%, #D500F9 75.5%);
+}
+
+/* Card gradient */
+.card-gradient {
+  background: linear-gradient(90deg, #9A3AC7 0%, #1D1E5B 53%, #2962FF 100%);
+} 
