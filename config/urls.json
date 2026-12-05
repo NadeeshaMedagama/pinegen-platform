@@ -1,0 +1,5 @@
+{
+  "backendURL": "https://backend.qa.pinegen.ai",
+  "appURL": "https://www.pinegen.ai",
+  "strapiURL": "https://api.pinegen.ai"
+}
