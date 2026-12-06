@@ -14,8 +14,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white" alt="Next.js 16">
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript 5">
-  <img src="https://img.shields.io/badge/Node.js-%E2%89%A5%2020.9-339933?logo=nodedotjs&logoColor=white" alt="Node.js 20.9 or later">
-  <img src="https://img.shields.io/badge/license-Proprietary-lightgrey" alt="License: Proprietary">
+  <img src="https://img.shields.io/badge/Node.js-24%20LTS-339933?logo=nodedotjs&logoColor=white" alt="Node.js 24 LTS">
+  <img src="https://img.shields.io/badge/license-Proprietary%20%2B%20MIT%20action-lightgrey" alt="License: proprietary; the GitHub Action is MIT">
 </p>
 
 <p align="center">
@@ -45,7 +45,8 @@
 - [Docker](#docker)
 - [Internationalization and Regional Sites](#internationalization-and-regional-sites)
 - [Structured Data (Schema Platform)](#structured-data-schema-platform)
-- [Continuous Integration](#continuous-integration)
+- [CI/CD and Deployment](#cicd-and-deployment)
+- [GitHub Action: PineGen Vercel Deploy](#github-action-pinegen-vercel-deploy)
 - [Documentation](#documentation)
 - [Contributing](#contributing)
 - [Security](#security)
@@ -171,7 +172,7 @@ flowchart LR
 
 | Requirement | Version | Notes |
 | --- | --- | --- |
-| [Node.js](https://nodejs.org/) | 20.9 or later | Required by Next.js 16. The container images use Node.js 20. |
+| [Node.js](https://nodejs.org/) | 24 LTS | Set in `.nvmrc` and `engines`. CI, Vercel and the container images use Node.js 24. |
 | npm | 10 or later | The repository uses npm workspaces and a committed `package-lock.json`. |
 | MongoDB | — | A local instance or a hosted cluster |
 | Supabase project | — | Stores CMS content and the support knowledge base |
@@ -224,6 +225,8 @@ Variables prefixed with `NEXT_PUBLIC_` are embedded in the client bundle at buil
 `public/js/config.js` defines `window.env`, which the browser and the server read at runtime. It holds service endpoints and publishable keys, such as `BACKEND_URL`, `APP_URL`, `STRAPI_URL`, `SOCKET_IO_URL`, `STRIPE_PUBLISHABLE_KEY`, `PADDLE_CLIENT_TOKEN`, `GOOGLE_CLIENT_ID` and `CHECKOUT_PROVIDER` (`stripe` or `paddle`).
 
 Point these values at your environment before you start the application. The file is publicly served, so it must contain **only publishable values**, never secret keys.
+
+The committed file is set up for local development against the QA environment. Production deployments replace it with the `RUNTIME_CONFIG_JS` variable of the GitHub `production` environment, and the deployment stops if production would still get QA hosts, Stripe test keys or `localhost` URLs. See [Production runtime config](docs/CI_CD.md#production-runtime-config) in the CI/CD guide.
 
 ### Running Locally
 
@@ -308,7 +311,7 @@ npx playwright install chromium
 
 ## Building for Production
 
-The application is built with Next.js **standalone output**, which produces a self-contained server in `.next/standalone`.
+The application is built with Next.js **standalone output**, which produces a self-contained server in `.next/standalone`. Vercel builds skip standalone output, because Vercel packages the app itself; see [CI/CD and Deployment](#cicd-and-deployment).
 
 ```bash
 npm run build:linux   # macOS and Linux
@@ -335,7 +338,7 @@ docker build -f Dockerfile.cms -t pinegen-cms .
 docker run --env-file .env -p 3001:3001 pinegen-cms
 ```
 
-Both images use multi-stage builds on `node:20-alpine` and run as a non-root user.
+Both images use multi-stage builds on `node:24-alpine` and run as a non-root user. Each release also publishes them for `linux/amd64` and `linux/arm64` to Docker Hub (`pinegen`, `pinegen-cms`) and to GitHub Packages (`ghcr.io`).
 
 ## Internationalization and Regional Sites
 
@@ -363,18 +366,82 @@ Every public page declares its page template once through `<PageSchema />`. The 
 
 See the [schema platform guide](lib/schema/README.md) for the architecture, how-to guides and verification commands.
 
-## Continuous Integration
+## CI/CD and Deployment
 
 GitHub Actions workflows in `.github/workflows` do the following:
 
-- run the test suite with coverage on pull requests and post the results to the pull request;
-- check dependencies for known vulnerabilities on pull requests;
-- build and publish container images for the web platform and the CMS editor through manually triggered or tag-based workflows.
+- **Every pull request and push** to `main` or `develop` runs the CI/CD Pipeline: type check, tests with coverage, the production build, a Docker build of both images and, on pull requests, a dependency review. Its **CI result** check is the one to require in branch protection.
+- **Every push to `main`** deploys production to **Vercel** once the pipeline passes: the app is built on the runner and uploaded with the Vercel CLI, then smoke-tested.
+- **Tagging a version** (`v1.2.0`) creates a GitHub release with generated notes and publishes the images to Docker Hub and GitHub Packages.
+- **Security and upkeep**: CodeQL scans, Copilot code review on pull requests, weekly Dependabot updates with auto-merge for minor and patch versions, and a weekly lockfile refresh.
+
+Setup (secrets, variables, Vercel and repository settings), deploying, releasing and troubleshooting are covered in the [CI/CD guide](docs/CI_CD.md).
+
+## GitHub Action: PineGen Vercel Deploy
+
+This repository is also a GitHub Action, defined in [`action.yml`](action.yml). It builds a Vercel project on the GitHub runner, deploys the prebuilt output to Vercel, and smoke-tests the live URL. PineGen's own production deployments use it. The action is licensed under the MIT License; see [License](#license).
+
+```yaml
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: ${{ steps.vercel.outputs.deployment-url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - id: vercel
+        uses: NadeeshaMedagama/pinegen-platform@v1
+        with:
+          vercel-token: ${{ secrets.VERCEL_TOKEN }}
+          vercel-org-id: ${{ secrets.VERCEL_ORG_ID }}
+          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
+          environment: production
+          node-version: 24
+          smoke-test-url: https://www.example.com
+          smoke-test-path: /api/health
+```
+
+Run `vercel link` once in your project to get the organization and project IDs from `.vercel/project.json`. Keep the token in a secret.
+
+| Input | Default | Description |
+| --- | --- | --- |
+| `vercel-token` | Required | Vercel access token. Pass it from a secret. |
+| `vercel-org-id` | Required | Vercel team or user ID (`orgId` in `.vercel/project.json`). |
+| `vercel-project-id` | Required | Vercel project ID (`projectId` in `.vercel/project.json`). |
+| `environment` | `preview` | `production`, `preview`, or the name of a custom Vercel environment. |
+| `working-directory` | `.` | Directory that contains the project. |
+| `node-version` | Runner's Node.js | Node.js version to set up before building. |
+| `vercel-cli-version` | `68` | Vercel CLI version to install, such as `68` or `latest`. |
+| `prebuilt` | `true` | `true` builds on the runner and uploads the output; `false` lets Vercel build the uploaded source. |
+| `archive` | `tgz` | Upload as one compressed archive. Set to an empty string to upload files one by one. |
+| `smoke-test` | `true` | Check that the deployed site answers before the step succeeds. |
+| `smoke-test-url` | Deployment URL | URL to check instead, such as your production domain. |
+| `smoke-test-path` | `/` | Path to request, such as `/api/health`. |
+| `smoke-test-retries` | `12` | Attempts, 10 seconds apart. |
+| `bypass-secret` | None | Vercel **Protection Bypass for Automation** secret, for deployments behind Vercel Authentication. |
+
+| Output | Description |
+| --- | --- |
+| `deployment-url` | Unique URL of the new deployment. |
+| `inspect-url` | Vercel dashboard link for the deployment. |
+| `smoke-test-status` | HTTP status the smoke test ended with. |
 
 ## Documentation
 
 | Topic | Document |
 | --- | --- |
+| CI/CD, deployment and releases | [docs/CI_CD.md](docs/CI_CD.md) |
 | Testing guide | [TESTING.md](TESTING.md) |
 | Structured data platform | [lib/schema/README.md](lib/schema/README.md) |
 | Edge geo-routing | [cloudflare-workers/geo-router/README.md](cloudflare-workers/geo-router/README.md) |
@@ -407,7 +474,11 @@ If you discover a security vulnerability, **do not open a public issue**. Report
 
 Copyright © 2026 PineGen AI. All rights reserved.
 
-This software and its source code are proprietary and confidential. No part of this repository may be copied, modified, distributed, sublicensed or used, in whole or in part, without the prior written permission of PineGen AI.
+This repository is public so that its source code can be read, but it is not open source. Apart from the exception below, no part of it may be copied, modified, distributed, sublicensed or used, in whole or in part, without the prior written permission of PineGen AI. You may view and fork it on GitHub as GitHub's Terms of Service allow.
+
+**Exception:** the [PineGen Vercel Deploy](#github-action-pinegen-vercel-deploy) GitHub Action, [`action.yml`](action.yml), is licensed under the MIT License, so you can use it in your own workflows.
+
+See [LICENSE](LICENSE) for the full terms.
 
 ---
 
