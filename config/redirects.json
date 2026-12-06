@@ -1,0 +1,1841 @@
+{
+  "_comment": "IMPORTANT: newSlug must match the EXACT case from Strapi. The system will handle case variations automatically.",
+  "_auto_detection": "The system automatically detects slug changes from Strapi. Manual redirects here are merged with auto-detected ones.",
+  "_grouped_locale_rules": "Rules that apply to several retired locales use ONE entry with a locale alternation, e.g. \"/:locale(de|hi|it|zh)/contact-us\": Next.js and Vercel match it natively, and proxy.ts, the HTML sitemap filter and the tests expand it per locale with lib/redirects/expand-redirect-source.js. Keep the \"/{locale}/:path*\" catch-alls and the root \"/{locale}/\" rules literal: config/redirects.js moves the catch-alls after every explicit rule. Next.js warns above 1,000 custom routes (redirects + headers).",
+  "blogRedirects": [
+    {
+      "oldSlug": "Build Session-Based-Trading-Strategies-Without-Writing-a-Single-Line-of-Code",
+      "newSlug": "build-session-based-trading-strategies-without-writing-a-single-line-of-code",
+      "newCategory": "pine-script-strategies",
+      "reason": "not kept space between session and build"
+    },
+    {
+      "oldSlug": "How Large Language Models Work",
+      "newSlug": "how-large-language-models-work-from-data-to-intelligent-conversation",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "no hyphens"
+    },
+    {
+      "oldSlug": "How%20Large%20Language%20Models%20Work",
+      "newSlug": "how-large-language-models-work-from-data-to-intelligent-conversation",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "URL-encoded version of old slug"
+    },
+    {
+      "oldSlug": "The-Impact-of-Al-on-Software-Quality .- Testing-and-Security",
+      "newSlug": "the-impact-of-ai-on-software-quality-testing-and-security",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "comma missed after quality"
+    },
+    {
+      "oldSlug": "Volatility-Proof-Strategies-Using-Al-Powered-Pine-Script-Generation",
+      "newSlug": "building-volatility-proof-strategies-using-ai-powered-pine-script-generation",
+      "newCategory": "pine-script-strategies",
+      "reason": "added the word building"
+    },
+    {
+      "oldSlug": "Best-Pine-Script-Generators-in-2025-A-Real-User-Review",
+      "newSlug": "pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant",
+      "reason": "added s to users",
+      "newCategory": "pinegen-ai-blogs"
+    },
+    {
+      "oldSlug": "why-algorithmic-traders-rely-on-ai-coding",
+      "newSlug": "why-every-algorithmic-trader-needs-pine-script-ai-in-2026",
+      "reason": "every word is added, slug completely different",
+      "newCategory": "pinegen-ai-blogs"
+    },
+    {
+      "oldSlug": "PineGen-Al-vs-ChatGPT-Why-Specialized-Al-Wins-in-Algorithmic-Trading-Logic",
+      "newSlug": "pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic",
+      "newCategory": "pine-script-user-case-studies",
+      "reason": "fixed case Issue"
+    },
+    {
+      "oldSlug": "pinegen-ai-vs-chatgot-why-specialized-ai-wins-in-algorithmic-trading-logic",
+      "newSlug": "pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic",
+      "reason": "fixed chatgot to chatgpt Issue",
+      "newCategory": "pine-script-user-case-studies"
+    },
+    {
+      "oldSlug": "Multi-Timeframe-Strategies-in-Pine-Script-with-Al",
+      "newSlug": "how-to-use-multi-timeframe-analysis-in-pine-script",
+      "reason": "added word building",
+      "newCategory": "pine-script-strategies"
+    },
+    {
+      "oldSlug": "Power-of-Prompt-Engineering-in-Pine-Script-Generation",
+      "newSlug": "the-power-of-prompt-engineering-in-pine-script-generation",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "added word the"
+    },
+    {
+      "oldSlug": "Integrating-Pine-Script-with-External-APIs",
+      "newSlug": "integrating-pine-script-with-external-api",
+      "reason": "missing letter s in API (changed to singular)",
+      "newCategory": "pinegen-ai-blogs"
+    },
+    {
+      "oldSlug": "Live-Preview-Feature-in-PineGen-Al-and-How-Does-It-Work",
+      "newSlug": "what-is-the-live-preview-feature-in-pinegen-ai",
+      "newCategory": "pinegen-ai-user-guides",
+      "reason": "slug completely different"
+    },
+    {
+      "oldSlug": "RSI-and-MACD-Crossover-Strategy",
+      "newSlug": "rsi-and-macd-crossover-strategy-ai-generated",
+      "reason": "added ai generated",
+      "newCategory": "pine-script-strategies"
+    },
+    {
+      "oldSlug": "insider-tricks-pro-traders-pine-script-ai",
+      "newSlug": "insider-tricks-how-pro-traders-use-pine-script-ai-to-beat-the-market",
+      "reason": "added more words",
+      "newCategory": "pinegen-ai-blogs"
+    },
+    {
+      "oldSlug": "How-PineGen-Al-Enabled-Trading-Teams-to-Accelerate-Strategy-Build-Backtest-and-Deployment",
+      "newSlug": "how-pinegen-ai-enabled-trading-teams-to-accelerate-strategy",
+      "reason": "missing words (shortened)",
+      "newCategory": "pine-script-user-case-studies"
+    },
+    {
+      "oldSlug": "revolutionize-trading-with-pine-script-ai",
+      "newSlug": "revolutionizing-trading-with-pine-script-ai",
+      "reason": "revolutionizing used instead of revolutionize",
+      "newCategory": "pinegen-ai-blogs"
+    },
+    {
+      "oldSlug": "From-Manual-Coding-to-Al-Assisted-Development",
+      "newSlug": "what-is-the-difference-between-pine-script-ai-and-manual-coding",
+      "reason": "from word not there",
+      "newCategory": "pinegen-ai-blogs"
+    },
+    {
+      "oldSlug": "Al-Generated-Pine-Script-for-Crypto-Trading",
+      "newSlug": "ai-generated-pine-script-for-crypto-trading-unique-challenges-and-solutions",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "added words"
+    },
+    {
+      "oldSlug": "How-PineGen-Al-Helps-Small-Trading-Teams-Build-and-Ship-More-Strategies-in-Less-Time",
+      "newSlug": "how-pinegen-ai-enabled-trading-teams-to-accelerate-strategy",
+      "reason": "slug different (different article)",
+      "newCategory": "pine-script-user-case-studies"
+    },
+    {
+      "oldSlug": "The-Impact-of-AI-on-Software-Quality,-Testing-and-Security",
+      "newSlug": "the-impact-of-ai-on-software-quality-testing-and-security",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "comma removed, exact URL from image"
+    },
+    {
+      "oldSlug": "Volatility-Proof-Strategies-Using-AI-Powered-Pine-Script-Generation",
+      "newSlug": "building-volatility-proof-strategies-using-ai-powered-pine-script-generation",
+      "reason": "exact URL from image - AI capitalized",
+      "newCategory": "pine-script-strategies"
+    },
+    {
+      "oldSlug": "PineGen-AI-vs-ChatGPT-Why-Specialized-AI-Wins-in-Algorithmic-Trading-Logic",
+      "newSlug": "pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic",
+      "reason": "exact URL from image - note chatgot (not chatgpt) in destination",
+      "newCategory": "pine-script-user-case-studies"
+    },
+    {
+      "oldSlug": "Multi-Timeframe-Strategies-in-Pine-Script-with-AI",
+      "newSlug": "how-to-use-multi-timeframe-analysis-in-pine-script",
+      "reason": "exact URL from image - AI capitalized",
+      "newCategory": "pine-script-strategies"
+    },
+    {
+      "oldSlug": "Live-Preview-Feature-in-PineGen-AI-and-How-Does-It-Work",
+      "newSlug": "what-is-the-live-preview-feature-in-pinegen-ai",
+      "reason": "exact URL from image - AI capitalized",
+      "newCategory": "pinegen-ai-user-guides"
+    },
+    {
+      "oldSlug": "How-PineGen-AI-Enabled-Trading-Teams-to-Accelerate-Strategy-Build-Backtest-and-Deployment",
+      "newSlug": "how-pinegen-ai-enabled-trading-teams-to-accelerate-strategy",
+      "reason": "exact URL from image - AI capitalized",
+      "newCategory": "pine-script-user-case-studies"
+    },
+    {
+      "oldSlug": "From-Manual-Coding-to-AI-Assisted-Development",
+      "newSlug": "what-is-the-difference-between-pine-script-ai-and-manual-coding",
+      "reason": "exact URL from image - AI capitalized",
+      "newCategory": "pinegen-ai-blogs"
+    },
+    {
+      "oldSlug": "AI-Generated-Pine-Script-for-Crypto-Trading",
+      "newSlug": "ai-generated-pine-script-for-crypto-trading-unique-challenges-and-solutions",
+      "reason": "exact URL from image - AI capitalized",
+      "newCategory": "pinegen-ai-blogs"
+    },
+    {
+      "oldSlug": "How-PineGen-AI-Helps-Small-Trading-Teams-Build-and-Ship-More-Strategies-in-Less-Time",
+      "newSlug": "how-pinegen-ai-enabled-trading-teams-to-accelerate-strategy",
+      "reason": "exact URL from image - AI capitalized, different article but same destination",
+      "newCategory": "pine-script-user-case-studies"
+    },
+    {
+      "oldSlug": "building-reliable-multi-timeframe-trading-strategies-with-the-pine-script-v6-standard",
+      "newSlug": "how-to-use-multi-timeframe-analysis-in-pine-script",
+      "newCategory": "pine-script-strategies",
+      "reason": "legacy slug without category prefix in URL"
+    },
+    {
+      "oldSlug": "How-PineGen-AI-Beat-Other-AI-Tools-in-Real-Trading-Tests",
+      "newSlug": "the-2-minute-strategy-build-that-changed-how-traders-use-pine-script",
+      "newCategory": "pine-script-user-case-studies",
+      "reason": "indexed /blog slug differed from Strapi slug (same article)"
+    },
+    {
+      "oldSlug": "Visualizing-Custom-Data-in-TradingView",
+      "newSlug": "visualizing-custom-data-in-tradingview",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "canonical blog URL with category"
+    },
+    {
+      "oldSlug": "best-no-code-pine-script-generation-tool-a-real-user-In-depth-perspective",
+      "newSlug": "best-no-code-pine-script-generation-tool-a-real-user-in-depth-perspective",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "Strapi slug uses In-depth; path normalized lowercase"
+    },
+    {
+      "oldSlug": "Best-No-code-Pine-Script-Generation-Tool-A-Real-User-In-depth-Perspective",
+      "newSlug": "best-no-code-pine-script-generation-tool-a-real-user-in-depth-perspective",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "alternate casing from marketing URLs"
+    },
+    {
+      "oldSlug": "what-is-the-best-ai-for-pine-script",
+      "newSlug": "what-is-the-best-ai-for-pine-script",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "explicit category"
+    },
+    {
+      "oldSlug": "What-Is-the-Best-Al-for-Pine-Script",
+      "newSlug": "what-is-the-best-ai-for-pine-script",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "Al vs AI in public URL"
+    },
+    {
+      "oldSlug": "What-Is-the-Best-AI-for-Pine-Script",
+      "newSlug": "what-is-the-best-ai-for-pine-script",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "title-case public URL"
+    },
+    {
+      "oldSlug": "How-Has-Pine-Script-Evolved-Over-Time-and-Where-Is-it-Headed-Next",
+      "newSlug": "how-has-pine-script-evolved-over-time-and-where-is-it-headed-next",
+      "newCategory": "pinegen-ai-user-guides",
+      "reason": "canonical blog URL"
+    },
+    {
+      "oldSlug": "Tips-and-Tricks-fo-Effective-Prompting",
+      "newSlug": "tips-and-tricks-fo-effective-prompting",
+      "newCategory": "pinegen-ai-user-guides",
+      "reason": "Strapi slug uses fo typo"
+    },
+    {
+      "oldSlug": "Tips-and-Tricks-for-Effective-Prompting",
+      "newSlug": "tips-and-tricks-fo-effective-prompting",
+      "newCategory": "pinegen-ai-user-guides",
+      "reason": "for vs fo Strapi slug"
+    },
+    {
+      "oldSlug": "Build-Session-Based-Trading-Strategies-Without-Writing-a-Single-Line-of-Code",
+      "newSlug": "build-session-based-trading-strategies-without-writing-a-single-line-of-code",
+      "newCategory": "pine-script-strategies",
+      "reason": "broken Build prefix in some links"
+    },
+    {
+      "oldSlug": "BuildSession-Based-Trading-Strategies-Without-Writing-a-Single-Line-of-Code",
+      "newSlug": "build-session-based-trading-strategies-without-writing-a-single-line-of-code",
+      "newCategory": "pine-script-strategies",
+      "reason": "missing hyphen after Build"
+    },
+    {
+      "oldSlug": "Mastering-Risk-Management-in-Pine-Script-with-AI-Powered-Code-Generation",
+      "newSlug": "mastering-risk-management-in-pine-script-with-ai-powered-code-generation",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "canonical blog URL"
+    },
+    {
+      "oldSlug": "Mastering-Risk-Management-in-Pine-Script-with-Al-Powered-Code-Generation",
+      "newSlug": "mastering-risk-management-in-pine-script-with-ai-powered-code-generation",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "Al vs AI in public URL"
+    },
+    {
+      "oldSlug": "How-AI-is-Transforming-Risk-Management-in-Trading-Strategy-Design",
+      "newSlug": "mastering-risk-management-in-pine-script-with-ai-powered-code-generation",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "canonical blog URL"
+    },
+    {
+      "oldSlug": "How-to-Automate-Your-Backtesting-Workflow-with-Pine-Script-AI",
+      "newSlug": "how-to-automate-your-backtesting-workflow-with-pine-script-ai",
+      "newCategory": "pinegen-ai-user-guides",
+      "reason": "canonical blog URL"
+    },
+    {
+      "oldSlug": "How-to-Automate-Your-Backtesting-Workflow-with-Pine-Script-Al",
+      "newSlug": "how-to-automate-your-backtesting-workflow-with-pine-script-ai",
+      "newCategory": "pinegen-ai-user-guides",
+      "reason": "Al vs AI in public URL"
+    },
+    {
+      "oldSlug": "automate-pine-script-strategies-with-ai",
+      "newSlug": "automate-pine-script-strategies-with-ai",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "explicit category"
+    },
+    {
+      "oldSlug": "build-trading-strategies-instantly-with-ai",
+      "newSlug": "build-trading-strategies-instantly-with-ai",
+      "newCategory": "pine-script-strategies",
+      "reason": "explicit category"
+    },
+    {
+      "oldSlug": "EMA-vs-SMA-Which-Works-Best",
+      "newSlug": "ema-vs-sma-which-works-best",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "canonical blog URL"
+    },
+    {
+      "oldSlug": "How-Can-Al-Help-Debug-Pine-Script-Faster",
+      "newSlug": "how-can-ai-help-debug-pine-script-faster",
+      "newCategory": "pinegen-ai-user-guides",
+      "reason": "Al vs AI in public URL"
+    },
+    {
+      "oldSlug": "How-Can-AI-Help-Debug-Pine-Script-Faster",
+      "newSlug": "how-can-ai-help-debug-pine-script-faster",
+      "newCategory": "pinegen-ai-user-guides",
+      "reason": "title-case public URL"
+    },
+    {
+      "oldSlug": "Prompt-Based-Pine-Script-Generation-is-Revolutionizing-Trading",
+      "newSlug": "the-power-of-prompt-engineering-in-pine-script-generation",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "canonical blog URL"
+    },
+    {
+      "oldSlug": "how-can-pine-script-traders-apply-machine-learning-concepts",
+      "newSlug": "how-can-pine-script-traders-apply-machine-learning-concepts",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "explicit category"
+    },
+    {
+      "oldSlug": "how-to-build-a-tradingview-strategy-for-us-stocks-and-etfs-using-pine-script-ai",
+      "newSlug": "build-a-tradingview-strategy-for-us-stocks-and-etfs",
+      "newCategory": "pine-script-user-case-studies",
+      "reason": "requested 301 from long-form slug to shorter canonical slug"
+    },
+    {
+      "oldSlug": "why-backtesting-alone-isnt-enough-and-how-pinescript-automation-solves-the-real-gap",
+      "newSlug": "why-backtesting-alone-isnt-enough",
+      "newCategory": "pine-script-user-case-studies",
+      "reason": "requested 301 to concise canonical slug"
+    },
+    {
+      "oldSlug": "why-does-my-pine-script-backtest-show-unrealistic-profits-even-though-it-fails-in-live-trading",
+      "newSlug": "why-does-my-pine-script-backtest-show-unrealistic-profits",
+      "newCategory": "pine-script-user-case-studies",
+      "reason": "requested 301 from extended title slug"
+    },
+    {
+      "oldSlug": "how-i-improved-my-pine-script-trading-strategy-by-60-percent-and-the-exact-steps-you-can-follow",
+      "newSlug": "how-i-improved-my-pine-script-trading-strategy-by-60-percent",
+      "newCategory": "pinegen-ai-blogs",
+      "reason": "requested 301 from long blog slug to canonical slug"
+    }
+  ],
+  "otherRedirects": [
+    {
+      "source": "/earn-credits",
+      "destination": "/earn-credit",
+      "statusCode": 301
+    },
+    {
+      "source": "/$",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/&",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/crypto-payment",
+      "destination": "/pricing",
+      "statusCode": 301
+    },
+    {
+      "source": "/cdn-cgi/l/email-protection",
+      "destination": "/help-center/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/forgot-password",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/building-reliable-multi-timeframe-trading-strategies-with-the-pine-script-v6-standard",
+      "destination": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/pine-script-ai-trading-strategy-guide",
+      "destination": "/resources/pinegen-ai-user-guides",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-suer-case-studies",
+      "destination": "/resources/pine-script-user-case-studies",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-suer-case-studies/:path*",
+      "destination": "/resources/pine-script-user-case-studies/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-user-case-studies/building-reliable-multi-timeframe-trading-strategies-with-the-pine-script-v6-standard",
+      "destination": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-user-case-studies/how-to-build-a-tradingview-strategy-for-us-stocks-and-etfs-using-pine-script-ai",
+      "destination": "/resources/pine-script-user-case-studies/build-a-tradingview-strategy-for-us-stocks-and-etfs",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-user-case-studies/why-backtesting-alone-isnt-enough-and-how-pinescript-automation-solves-the-real-gap",
+      "destination": "/resources/pine-script-user-case-studies/why-backtesting-alone-isnt-enough",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/ai-tools-speed-up-pine-coding-workflow",
+      "destination": "/resources/pinegen-ai-blogs/can-ai-tools-really-speed-up-pine-script-coding-workflow-without-breaking-your-strategy",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/why-backtesting-alone-isnt-and-how-pinescript-automation-solves-gap",
+      "destination": "/resources/pine-script-user-case-studies/why-backtesting-alone-isnt-enough",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/best-no-code-pine-script-generation-tool",
+      "destination": "/resources/pinegen-ai-blogs/best-no-code-pine-script-generation-tool-a-real-user-in-depth-perspective",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/ema-vs-sma-which-moving-average-works-best-for-trading",
+      "destination": "/resources/pinegen-ai-blogs/ema-vs-sma-which-works-best",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/how-pine-script-ai-helps-build-tradingview-strategies",
+      "destination": "/resources/pinegen-ai-user-guides/how-pine-script-ai-helps-you-build-tradingview-strategies-instantly",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/pdt-rule-eliminated-day-trading-strategies-2026",
+      "destination": "/resources/pine-script-strategies/systematic-day-trading-without-pdt-rule",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/rise-of-ai-powered-trading-in-emerging-markets",
+      "destination": "/resources/pinegen-ai-blogs/the-rise-of-ai-powered-trading-in-emerging-markets",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai",
+      "destination": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/The-Impact-of-Al-on-Software-Quality%20.-%20Testing-and-Security",
+      "destination": "/resources/pinegen-ai-blogs/the-impact-of-ai-on-software-quality-testing-and-security",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/Build%20Session-Based-Trading-Strategies-Without-Writing-a-Single-Line-of-Code",
+      "destination": "/resources/pine-script-strategies/build-session-based-trading-strategies-without-writing-a-single-line-of-code",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/The-Impact-of-AI-on-Software-Quality,-Testing-and-Security",
+      "destination": "/resources/pinegen-ai-blogs/the-impact-of-ai-on-software-quality-testing-and-security",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/blog",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/blog",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/blog",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms-and-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-of-service",
+      "destination": "/terms-and-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Turning%20Any%20Trading%20Strategy%20Into%20a%20Pine%20Script%20Indicator%20Using%20PineGen%20AI",
+      "destination": "/resources/pine-script-user-case-studies/turning-any-trading-strategy-into-a-pine-script-indicator-using-pinegen-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/our-story",
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/indicator-screener",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing/our-story",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/admin",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/status",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/indicator-screener",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/status",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|it|zh)/indicator-screener",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/status",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/providers",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/referral",
+      "destination": "/earn-credit",
+      "statusCode": 301
+    },
+    {
+      "source": "/referral_page",
+      "destination": "/earn-credit",
+      "statusCode": 301
+    },
+    {
+      "source": "/referrals",
+      "destination": "/earn-credit",
+      "statusCode": 301
+    },
+    {
+      "source": "/referrals/dashboard",
+      "destination": "/earn-credit/dashboard",
+      "statusCode": 301
+    },
+    {
+      "source": "/affiliates",
+      "destination": "/partner-program",
+      "statusCode": 301
+    },
+    {
+      "source": "/affiliates/dashboard",
+      "destination": "/partner-program/dashboard",
+      "statusCode": 301
+    },
+    {
+      "source": "/partnership",
+      "destination": "/partner-program",
+      "statusCode": 301
+    },
+    {
+      "source": "/partnership-program",
+      "destination": "/partner-program",
+      "statusCode": 301
+    },
+    {
+      "source": "/partnership-program/dashboard",
+      "destination": "/partner-program/dashboard",
+      "statusCode": 301
+    },
+    {
+      "source": "/register",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/dashboard/activate",
+      "destination": "/activate",
+      "statusCode": 301
+    },
+    {
+      "source": "/generate",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/generate",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/generate",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/generate",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact",
+      "destination": "/help-center/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact/",
+      "destination": "/help-center/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/contact",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/contact/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/contact",
+      "destination": "/help-center/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/contact/",
+      "destination": "/help-center/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/contact",
+      "destination": "/fr/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/contact/",
+      "destination": "/fr/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/resources",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/resources/:path*",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/resources",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/resources/:path*",
+      "destination": "/resources/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/resources",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/resources/:path*",
+      "destination": "/resources/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/faq",
+      "destination": "/us/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/faq/",
+      "destination": "/us/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/faq",
+      "destination": "/uk/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/faq/",
+      "destination": "/uk/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/faq",
+      "destination": "/au/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/faq/",
+      "destination": "/au/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/faq",
+      "destination": "/sg/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/faq/",
+      "destination": "/sg/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/faq",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/faq/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/faq",
+      "destination": "/help-center/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/faq/",
+      "destination": "/help-center/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/faq",
+      "destination": "/fr/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/faq/",
+      "destination": "/fr/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "_comment": "AR (GCC) landing-only: /ar is the active landing page, and /pine-scripts-ai-ar redirects to it"
+    },
+    {
+      "source": "/pine-scripts-ai-ar",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/pine-scripts-ai-ar/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/pine-scripts-ai-ar/:path*",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/pricing",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/pricing/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/contact-us",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/contact-us/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/about-us",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/about-us/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/referrals",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/referrals/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "_comment": "AR archived sub-pages \u2192 GCC Arabic landing /ar"
+    },
+    {
+      "source": "/ar/support",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/support/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/manual",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/manual/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/signup",
+      "destination": "/signup",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/manual/:path*",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "_comment": "AR legal pages - redirect to GCC Arabic landing /ar"
+    },
+    {
+      "source": "/ar/privacy",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/privacy/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/terms-and-conditions",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/terms-and-conditions/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/refund",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/refund/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "_comment": "US mirrored sub-pages archived - redirect to global equivalents"
+    },
+    {
+      "source": "/us/about-us",
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/about-us/",
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/privacy",
+      "destination": "/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/privacy/",
+      "destination": "/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/refund",
+      "destination": "/refund",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/refund/",
+      "destination": "/refund",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/terms-and-conditions",
+      "destination": "/terms-and-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/terms-and-conditions/",
+      "destination": "/terms-and-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/support",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/support/",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/resources",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/resources/",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/resources/:path*",
+      "destination": "/resources/:path*",
+      "statusCode": 301
+    },
+    {
+      "_comment": "UK/AU/SG archived sub-pages \u2192 global canonical hubs"
+    },
+    {
+      "source": "/uk/support",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/support/",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/resources",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/resources/",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/resources/:path*",
+      "destination": "/resources/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/support",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/support/",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/resources",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/resources/",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/resources/:path*",
+      "destination": "/resources/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/support",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/support/",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/resources",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/resources/",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/resources/:path*",
+      "destination": "/resources/:path*",
+      "statusCode": 301
+    },
+    {
+      "_comment": "UK/AU/SG manual archived \u2192 global manual (US keeps /us/user-manual)"
+    },
+    {
+      "source": "/uk/manual",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/manual/",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/manual/:path*",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/manual",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/manual/",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/manual/:path*",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/manual",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/manual/",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/manual/:path*",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "_comment": "Global /manual and /us/manual legacy paths redirect to /help-center/user-manual and /us/user-manual"
+    },
+    {
+      "source": "/manual",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/manual/",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/manual/:path*",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/manual",
+      "destination": "/us/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/manual/",
+      "destination": "/us/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/manual/:path*",
+      "destination": "/us/user-manual",
+      "statusCode": 301
+    },
+    {
+      "_comment": "Typos and legacy paths"
+    },
+    {
+      "source": "/manual1",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/Juw",
+      "destination": "/sa/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/juw",
+      "destination": "/sa/user-manual",
+      "statusCode": 301
+    },
+    {
+      "_comment": "Global Help Center redirects for retired legacy paths"
+    },
+    {
+      "source": "/support",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/support/",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/help-center/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/help-center/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/user-manual",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/user-manual/",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq",
+      "destination": "/help-center/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/",
+      "destination": "/help-center/frequently-asked-questions",
+      "statusCode": 301
+    },
+    {
+      "_comment": "Trial is global-only at /trial - collapse legacy regional trial URLs"
+    },
+    {
+      "source": "/us/trial",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/us/trial/",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/trial",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk/trial/",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/trial",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/au/trial/",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/trial",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/sg/trial/",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/trial",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/trial/",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "_comment": "Fallback for unknown GCC /ar sub-paths only; homepage /ar is the active page"
+    },
+    {
+      "source": "/ar/:path+",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "_comment": "Retired locale direct 1-hop rules before /{de,hi,it,zh}/:path* catch-alls (prevents 2-hop chains)"
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/contact-us",
+      "destination": "/help-center/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/contact-us/",
+      "destination": "/help-center/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/manual",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/manual/",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/manual/:path*",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/user-manual",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/user-manual/",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/support",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/support/",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/trial",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/trial/",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/help-center",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/help-center/",
+      "destination": "/help-center/support",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/referrals",
+      "destination": "/earn-credit",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/terms",
+      "destination": "/terms-and-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/terms-of-service",
+      "destination": "/terms-and-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/about",
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/our-story",
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/:locale(de|hi|it|zh)/trail",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "_comment": "Legacy locale catch-alls (retired locale homepages collapse to global /)"
+    },
+    {
+      "source": "/de",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hi",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hi/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/it",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/it/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/:path*",
+      "destination": "/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/hi/:path*",
+      "destination": "/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/it/:path*",
+      "destination": "/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh/:path*",
+      "destination": "/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/how-can-ai-help-debug-pine-script-faster",
+      "destination": "/resources/pinegen-ai-user-guides/how-can-ai-help-debug-pine-script-faster",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/how-to-automate-your-backtesting-workflow-with-pine-script-ai",
+      "destination": "/resources/pinegen-ai-user-guides/how-to-automate-your-backtesting-workflow-with-pine-script-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/how-has-pine-script-evolved-over-time-and-where-is-it-headed-next",
+      "destination": "/resources/pinegen-ai-user-guides/how-has-pine-script-evolved-over-time-and-where-is-it-headed-next",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/how-pinegen-ai-enabled-trading-teams-to-accelerate-strategy",
+      "destination": "/resources/pine-script-user-case-studies/how-pinegen-ai-enabled-trading-teams-to-accelerate-strategy",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/the-2-minute-strategy-build-that-changed-how-traders-use-pine-script",
+      "destination": "/resources/pine-script-user-case-studies/the-2-minute-strategy-build-that-changed-how-traders-use-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/build-trading-strategies-instantly-with-ai",
+      "destination": "/resources/pine-script-strategies/build-trading-strategies-instantly-with-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/best-pine-script-generators-in-2025-a-real-users-review",
+      "destination": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-is-the-best-ai-for-pine-script",
+      "destination": "/resources/pinegen-ai-blogs/what-is-the-best-ai-for-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-write-an-error-free-pine-script-strategy",
+      "destination": "/resources/pinegen-ai-user-guides/how-to-write-an-error-free-pine-script-strategy",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/prompt-based-pine-script-generation-is-revolutionizing-trading",
+      "destination": "/resources/pinegen-ai-blogs/the-power-of-prompt-engineering-in-pine-script-generation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Best-Pine-Script-Generators-in-2025-A-Real-User-Review",
+      "destination": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/What-Is-the-Best-AI-for-Pine-Script",
+      "destination": "/resources/pinegen-ai-blogs/what-is-the-best-ai-for-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Prompt-Based-Pine-Script-Generation-is-Revolutionizing-Trading",
+      "destination": "/resources/pinegen-ai-blogs/the-power-of-prompt-engineering-in-pine-script-generation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/How-PineGen-AI-Beat-Other-AI-Tools-in-Real-Trading-Tests",
+      "destination": "/resources/pine-script-user-case-studies/the-2-minute-strategy-build-that-changed-how-traders-use-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Advanced-Insights-into-Large-Language-Models",
+      "destination": "/resources/pinegen-ai-blogs/advanced-insights-into-large-language-models",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Unlocking-Trading-Strategy-Creation-with-Just-a-Prompt",
+      "destination": "/resources/pinegen-ai-blogs/the-power-of-prompt-engineering-in-pine-script-generation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/revolutionize-trading-with-pine-script-ai",
+      "destination": "/resources/pinegen-ai-blogs/revolutionizing-trading-with-pine-script-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ai-tools-speed-up-pine-coding-workflow",
+      "destination": "/resources/pinegen-ai-blogs/can-ai-tools-really-speed-up-pine-script-coding-workflow-without-breaking-your-strategy",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/How-Intelligent-Tools-Are-Enhancing-Developer-Productivity",
+      "destination": "/resources/pinegen-ai-blogs/how-intelligent-tools-are-enhancing-developer-productivity",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/EMA-vs-SMA-Which-Works-Best",
+      "destination": "/resources/pinegen-ai-blogs/ema-vs-sma-which-works-best",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Integrating-Pine-Script-with-External-APIs",
+      "destination": "/resources/pinegen-ai-blogs/integrating-pine-script-with-external-api",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/How-Can-Pine-Script-Traders-Apply-Machine-Learning-Concepts",
+      "destination": "/resources/pinegen-ai-blogs/how-can-pine-script-traders-apply-machine-learning-concepts",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/automate-pine-script-strategies-with-ai",
+      "destination": "/resources/pinegen-ai-blogs/automate-pine-script-strategies-with-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/PineGen-AI-vs-ChatGPT-Why-Specialized-AI-Wins-in-Algorithmic-Trading-Logic",
+      "destination": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Live-Preview-Feature-in-PineGen-AI-and-How-Does-It-Work",
+      "destination": "/resources/pinegen-ai-user-guides/what-is-the-live-preview-feature-in-pinegen-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/visualizing-custom-data-in-tradingview",
+      "destination": "/resources/pinegen-ai-blogs/visualizing-custom-data-in-tradingview",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Visualizing-Custom-Data-in-TradingView",
+      "destination": "/resources/pinegen-ai-blogs/visualizing-custom-data-in-tradingview",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/From-Manual-Coding-to-AI-Assisted-Development",
+      "destination": "/resources/pinegen-ai-blogs/what-is-the-difference-between-pine-script-ai-and-manual-coding",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Building-Reliable-Multi-Timeframe-Trading-Strategies-with-the-Pine-Script-V6-Standard",
+      "destination": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Building-Multi-Timeframe-Trading-Strategies-in-PineGen-AI",
+      "destination": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/How-to-Use-Multi-Timeframe-Analysis-in-Pine-Script",
+      "destination": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Multi-Timeframe-Strategies-in-Pine-Script-with-AI",
+      "destination": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/How-Can-AI-Help-Debug-Pine-Script-Faster",
+      "destination": "/resources/pinegen-ai-user-guides/how-can-ai-help-debug-pine-script-faster",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/How-to-Automate-Your-Backtesting-Workflow-with-Pine-Script-AI",
+      "destination": "/resources/pinegen-ai-user-guides/how-to-automate-your-backtesting-workflow-with-pine-script-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/How-Do-I-Create-Pine-Script-with-AI",
+      "destination": "/resources/pinegen-ai-user-guides/how-do-i-create-pine-script-with-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/build-trading-strategies-instantly-with-ai",
+      "destination": "/resources/pine-script-strategies/build-trading-strategies-instantly-with-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/insider-tricks-pro-traders-pine-script-ai",
+      "destination": "/resources/pinegen-ai-blogs/insider-tricks-how-pro-traders-use-pine-script-ai-to-beat-the-market",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Best-No-code-Pine-Script-Generation-Tool-A-Real-User-In-depth-Perspective",
+      "destination": "/resources/pinegen-ai-blogs/best-no-code-pine-script-generation-tool-a-real-user-in-depth-perspective",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/best-no-code-pine-script-generation-tool-a-real-user-In-depth-perspective",
+      "destination": "/resources/pinegen-ai-blogs/best-no-code-pine-script-generation-tool-a-real-user-in-depth-perspective",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/AI-Generated-Pine-Script-for-Crypto-Trading",
+      "destination": "/resources/pinegen-ai-blogs/ai-generated-pine-script-for-crypto-trading-unique-challenges-and-solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/What-Is-the-Difference-Between-Pine-Script-AI-and-Manual-Coding",
+      "destination": "/resources/pinegen-ai-blogs/what-is-the-difference-between-pine-script-ai-and-manual-coding",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Mastering-Risk-Management-in-Pine-Script-with-AI-Powered-Code-Generation",
+      "destination": "/resources/pinegen-ai-blogs/mastering-risk-management-in-pine-script-with-ai-powered-code-generation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/RSI-and-MACD-Crossover-Strategy",
+      "destination": "/resources/pine-script-strategies/rsi-and-macd-crossover-strategy-ai-generated",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/Volatility-Proof-Strategies-Using-AI-Powered-Pine-Script-Generation",
+      "destination": "/resources/pine-script-strategies/building-volatility-proof-strategies-using-ai-powered-pine-script-generation",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/VWAP-Indicator-in-Pine-Script-A-Real-User-Take-with-Pinegen-AI",
+      "destination": "/resources/pine-script-user-case-studies/vwap-indicator-in-pine-script-a-real-user-take-with-pinegen-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/How-AI-Transforms-Trading-Strategies-into-Pine-Script-Code",
+      "destination": "/resources/pine-script-user-case-studies/turning-any-trading-strategy-into-a-pine-script-indicator-using-pinegen-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/pine-script-ai-algorithmic-trading-2025-update",
+      "destination": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/revolutionizing-trading-with-pine-script-ai",
+      "destination": "/resources/pinegen-ai-blogs/revolutionizing-trading-with-pine-script-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/why-identical-pine-script-strategies-behave-differently-across-assets",
+      "destination": "/resources/pine-script-user-case-studies/why-identical-pine-script-strategies-behave-differently-across-assets",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine",
+      "destination": "/resources",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-vs-claude-which-pine-script-ai-wins",
+      "destination": "/resources/pinegen-ai-blogs/pinegen-ai-vs-claude-which-pine-script-ai-wins",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/vwap-indicator-in-pine-script-a-real-user-take-with-pinegen-ai",
+      "destination": "/resources/pine-script-user-case-studies/vwap-indicator-in-pine-script-a-real-user-take-with-pinegen-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/is-ai-the-future-of-pine-script-developments",
+      "destination": "/resources/pinegen-ai-blogs/is-ai-the-future-of-pine-script-development",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/why-every-algorithmic-trader-needs-pine-script-ai-in-2025",
+      "destination": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2025",
+      "destination": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-vs-chatgot-why-specialized-ai-wins-in-algorithmic-trading-logic",
+      "destination": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgot-why-specialized-ai-wins-in-algorithmic-trading-logic",
+      "destination": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr/signup",
+      "destination": "/signup",
+      "statusCode": 301
+    },
+    {
+      "source": "/de/signup",
+      "destination": "/signup",
+      "statusCode": 301
+    },
+    {
+      "source": "/trail",
+      "destination": "/login",
+      "statusCode": 301
+    },
+    {
+      "source": "/about",
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/partner",
+      "destination": "/partner-program",
+      "statusCode": 301
+    },
+    {
+      "source": "/pine-scripts-ai",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/manual/getting-started",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/manual/using-pinegen-ai",
+      "destination": "/help-center/user-manual",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/refund/",
+      "destination": "/refund",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/how-options-flow-and-0dte-trading-are-reshaping-us-market-during-global-conflict/",
+      "destination": "/resources/pinegen-ai-blogs/how-options-flow-and-0dte-trading-are-reshaping-us-market-during-global-conflict",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/how-ai-is-transforming-risk-management-in-trading-strategy-design/",
+      "destination": "/resources/pinegen-ai-blogs/mastering-risk-management-in-pine-script-with-ai-powered-code-generation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-strategies/how-traders-are-blending-signals-for-smarter-strategies-in-2025/",
+      "destination": "/resources/pine-script-strategies/how-traders-are-blending-signals-for-smarter-strategies-in-2025",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgot-why-specialized-ai-wins-in-algorithmic-trading-logic/",
+      "destination": "/resources/pine-script-user-case-studies/pinegen-ai-vs-chatgpt-why-specialized-ai-wins-in-algorithmic-trading-logic",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2025/",
+      "destination": "/resources/pinegen-ai-blogs/why-every-algorithmic-trader-needs-pine-script-ai-in-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/ai-pine-script-tools-in-mid-2026-what-changed-since-our-last-look",
+      "destination": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-user-case-studies/best-pine-script-ai-tools-in-2026",
+      "destination": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-user-case-studies/best-pine-script-generators-in-2025-a-real-users-review",
+      "destination": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/prompt-based-pine-script-generation-is-revolutionizing-trading",
+      "destination": "/resources/pinegen-ai-blogs/the-power-of-prompt-engineering-in-pine-script-generation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/manual-to-ai-assisted-development",
+      "destination": "/resources/pinegen-ai-blogs/what-is-the-difference-between-pine-script-ai-and-manual-coding",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-strategies/building-multi-timeframe-strategies-in-pine-script-with-ai",
+      "destination": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-strategies/multi-timeframe-strategies-in-pine-script-version-6-using-request-security",
+      "destination": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-user-case-studies/building-multi-timeframe-trading-strategies-in-pinegen-ai",
+      "destination": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pine-script-user-case-studies/building-multi-timeframe-strategies-with-pine-script-v6",
+      "destination": "/resources/pine-script-strategies/how-to-use-multi-timeframe-analysis-in-pine-script",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/how-ai-is-transforming-risk-management-in-trading-strategy-design",
+      "destination": "/resources/pinegen-ai-blogs/mastering-risk-management-in-pine-script-with-ai-powered-code-generation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/automating-strategy-deployment-with-pinegen-ai",
+      "destination": "/resources/pinegen-ai-blogs/automate-pine-script-strategies-with-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/unlocking-trading-strategy-creation-with-just-a-prompt",
+      "destination": "/resources/pinegen-ai-blogs/the-power-of-prompt-engineering-in-pine-script-generation",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pinegen-ai-blogs/pine-script-compared-pineify-luxalgo-tradesage-and-more",
+      "destination": "/resources/pinegen-ai-blogs/pine-script-ai-tools-compared-pineify-luxalgo-tradesage-horizonai-roboquant",
+      "statusCode": 301
+    }
+  ]
+}
