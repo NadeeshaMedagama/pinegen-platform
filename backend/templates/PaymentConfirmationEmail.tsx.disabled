@@ -1,0 +1,472 @@
+interface PaymentConfirmationEmailProps {
+  firstName: string;
+  email: string;
+  package: "pro" | "business";
+  billingCycle: "monthly" | "yearly";
+  paymentAmount: number;
+  paymentMethodLast4: string;
+  issueDate: string;
+  nextBillingDate: string;
+}
+
+export const paymentConfirmationEmailTemplate = ({
+  firstName,
+  email,
+  package: packageType,
+  billingCycle,
+  paymentAmount,
+  paymentMethodLast4,
+  issueDate,
+  nextBillingDate,
+}: PaymentConfirmationEmailProps) => {
+  const getPackageFeatures = (pkg: "pro" | "business") => {
+    if (pkg === "pro") {
+      return [
+        "50 AI Generations Monthly",
+        "Advanced Editing Tools",
+        "Priority Support",
+        "Save Unlimited Pine Scripts",
+        "Export to TradingView",
+      ];
+    } else {
+      return [
+        "500 AI Generations",
+        "Advanced Analytics Dashboard",
+        "Strategy Backtesting Tools",
+        "Dedicated Account Manager",
+        "Custom API & Platform Integrations",
+      ];
+    }
+  };
+
+  const packageDisplayName = packageType === "pro" ? "Pro" : "Business";
+  const billingDisplay = billingCycle === "monthly" ? "Monthly" : "Yearly";
+  const features = getPackageFeatures(packageType);
+
+  return `
+     <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Payment Confirmation - PineGen AI</title>
+        <style>
+          * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+          }
+          
+          body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #0D0C0C, #131212);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #F1F5F9;
+            line-height: 1.6;
+          }
+          
+          .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            color: #333333;
+          }
+          
+        
+          .header {
+            background: linear-gradient(135deg, #0D0C0C 0%, #131212 50%, #1AADCF 100%);
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+          }
+          
+          .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+              radial-gradient(circle at 20% 80%, #1AADCF 0%, transparent 50%),
+              radial-gradient(circle at 80% 20%, #7E0093 0%, transparent 50%),
+              radial-gradient(circle at 40% 40%, #1AADCF 0%, transparent 50%);
+            opacity: 0.3;
+          }
+          
+          .logo-container {
+            position: relative;
+            z-index: 2;
+          }
+          
+          .logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+          }
+          
+          .header-title {
+            color: #FFFFFF;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            position: relative;
+            z-index: 2;
+          }
+          
+          .header-subtitle {
+            color: #F1F5F9;
+            font-size: 16px;
+            font-weight: 400;
+            position: relative;
+            z-index: 2;
+          }
+          
+          /* Main Content */
+          .content {
+            padding: 40px 30px;
+          }
+          
+          .greeting {
+            font-size: 18px;
+            font-weight: 600;
+            color: #131212;
+            margin-bottom: 20px;
+          }
+          
+          .confirmation-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, #1AADCF, #7E0093);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            font-size: 16px;
+          }
+          
+          .check-icon {
+            background: white;
+            color: #1AADCF;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: bold;
+          }
+          
+          /* Invoice Table */
+          .invoice-section {
+            margin: 30px 0;
+          }
+          
+          .invoice-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #131212;
+            margin-bottom: 20px;
+          }
+          
+          .invoice-table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            overflow: hidden;
+          }
+          
+          .invoice-table th {
+            background: #F1F5F9;
+            padding: 12px 16px;
+            text-align: left;
+            font-weight: 600;
+            color: #131212;
+            border-bottom: 1px solid #e2e8f0;
+          }
+          
+          .invoice-table td {
+            padding: 12px 16px;
+            border-bottom: 1px solid #f1f5f9;
+            color: #64748b;
+          }
+          
+          .invoice-table tr:last-child td {
+            border-bottom: none;
+          }
+          
+          .total-row {
+            background: #f8fafc;
+            font-weight: 600;
+          }
+          
+          .total-row td {
+            color: #131212;
+          }
+          
+          /* Features Section */
+          .features-section {
+            margin: 30px 0;
+            padding: 25px;
+            background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+            border-radius: 12px;
+            border-left: 4px solid #1AADCF;
+          }
+          
+          .features-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #131212;
+            margin-bottom: 15px;
+          }
+          
+          .features-list {
+            list-style: none;
+            padding: 0;
+          }
+          
+          .features-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            color: #475569;
+          }
+          
+          .feature-check {
+            color: #1AADCF;
+            font-weight: bold;
+            font-size: 16px;
+          }
+          
+          /* Footer */
+          .footer {
+            background: #0D0C0C;
+            padding: 40px 30px;
+            text-align: center;
+          }
+          
+          .footer-nav {
+            margin-bottom: 25px;
+          }
+          
+          .footer-nav a {
+            color: #F1F5F9;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+            transition: color 0.3s ease;
+          }
+          
+          .footer-nav a:hover {
+            color: #1AADCF;
+          }
+          
+          .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 25px;
+          }
+          
+          .social-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: #F1F5F9;
+            transition: all 0.3s ease;
+          }
+          
+          .social-icon:hover {
+            background: #1AADCF;
+            color: white;
+          }
+          
+          .copyright {
+            color: #94a3b8;
+            font-size: 12px;
+            margin-bottom: 10px;
+          }
+          
+          .brand-footer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            color: #F1F5F9;
+            font-size: 14px;
+            font-weight: 500;
+          }
+          
+          .brand-footer img {
+            width: 24px;
+            height: 24px;
+            border-radius: 4px;
+          }
+          
+          /* Responsive */
+          @media (max-width: 600px) {
+            .content {
+              padding: 30px 20px;
+            }
+            
+            .header {
+              padding: 30px 20px;
+            }
+            
+            .footer {
+              padding: 30px 20px;
+            }
+            
+            .invoice-table th,
+            .invoice-table td {
+              padding: 8px 12px;
+              font-size: 14px;
+            }
+            
+            .social-icons {
+              flex-wrap: wrap;
+            }
+            
+            .footer-nav a {
+              margin: 5px 10px;
+            }
+          }
+        </style>
+      </head>
+      <body>
+        <div class="email-container">
+          
+          <div class="header">
+            <div class="logo-container">
+              <img 
+                src="https://res.cloudinary.com/dymz9yfzv/image/upload/v1746790043/newsletterLogo_cgl8aa.png" 
+                alt="PineGen AI Logo" 
+                class="logo"
+              />
+              <div class="header-title">PineGen AI</div>
+              <div class="header-subtitle">Pine Script Generator</div>
+            </div>
+          </div>
+
+          
+          <div class="content">
+            <div class="greeting">Hello ${firstName},</div>
+            
+            <div class="confirmation-badge">
+              <span class="check-icon">✓</span>
+              Payment Confirmed
+            </div>
+            
+            <p style="color: #64748b; margin-bottom: 30px;">
+              Thank you for your purchase! Your ${packageDisplayName} subscription has been successfully activated. 
+              You now have access to all the powerful features to supercharge your Pine Script development.
+            </p>
+
+            
+            <div class="invoice-section">
+              <div class="invoice-title">Invoice Summary</div>
+              <table class="invoice-table">
+                <tbody>
+                  <tr>
+                    <td><strong>Billed to:</strong></td>
+                    <td>${email}</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Date Issued:</strong></td>
+                    <td>${issueDate}</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Next Payment Due:</strong></td>
+                    <td>${nextBillingDate}</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Package:</strong></td>
+                    <td>${packageDisplayName} (${billingDisplay})</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Payment Method:</strong></td>
+                    <td>Visa ****${paymentMethodLast4}</td>
+                  </tr>
+                  <tr class="total-row">
+                    <td><strong>Total Paid:</strong></td>
+                    <td><strong>$${paymentAmount.toFixed(2)}</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+           
+            <div class="features-section">
+              <div class="features-title">Features Unlocked:</div>
+              <ul class="features-list">
+                ${features
+      .map(
+        (feature) => `
+                  <li>
+                    <span class="feature-check">✓</span>
+                    ${feature}
+                  </li>
+                `,
+      )
+      .join("")}
+              </ul>
+            </div>
+            
+            <p style="color: #64748b; font-size: 14px; font-style: italic;">
+              Ready to start building? Head to your dashboard and start generating Pine Scripts with AI assistance!
+            </p>
+          </div>
+
+          
+          <div class="footer">
+            <div class="footer-nav">
+              <a href="https://pinegen.ai/pricing">Pricing</a>
+              <a href="https://pinegen.ai/about-us">About Us</a>
+              <a href="https://pinegen.ai/resources">Resources</a>
+              <a href="https://pinegen.ai/contact-us">Contact Us</a>
+            </div>
+            
+            <div class="social-icons" style="text-align:center; padding:10px 0;">
+  <a href="https://www.youtube.com/@pinescriptsai" target="_blank" rel="noopener noreferrer" style="margin:0 5px; display:inline-block;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="24" height="24" alt="YouTube" style="display:block; border:0;" />
+  </a>
+  <a href="https://t.me/PineScriptsAI" target="_blank" rel="noopener noreferrer" style="margin:0 5px; display:inline-block;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="24" height="24" alt="Telegram" style="display:block; border:0;" />
+  </a>
+  <a href="https://www.instagram.com/pinescriptsai/" target="_blank" rel="noopener noreferrer" style="margin:0 5px; display:inline-block;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" width="24" height="24" alt="Instagram" style="display:block; border:0;" />
+  </a>
+</div>
+
+            
+            <div class="copyright">
+              © 2025 PineGen AI - All rights reserved
+            </div>
+            
+            <div class="brand-footer">
+              <img 
+                src="https://res.cloudinary.com/dymz9yfzv/image/upload/v1746790043/newsletterLogo_cgl8aa.png" 
+                alt="PineGen AI"
+              />
+              <span>pinegen.ai</span>
+            </div>
+          </div>
+        </div>
+      </body>
+    </html>
+  `;
+};
