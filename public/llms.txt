@@ -1,0 +1,229 @@
+# PineGen AI
+
+> PineGen AI is an AI-powered Pine Script code generator for TradingView. It converts plain-English trading logic into compiler-validated Pine Script v6 code for indicators, strategies, and alerts. Users can iterate, debug, and backtest generated code directly in the app. PineGen AI is purpose-built for TradingView's Pine Editor and is not affiliated with TradingView, Inc.
+
+## Entity
+
+- **Product name:** PineGen AI
+- **Category:** AI code generator · TradingView tool · Pine Script automation
+- **Primary function:** Converts plain-English trading logic into Pine Script v6 code for TradingView indicators, strategies, and alerts.
+- **Target users:** Retail traders, algorithmic strategy developers, and TradingView users who lack Pine Script coding experience.
+- **Specialization:** Pine Script v6 generation and TradingView-specific code workflows.
+- **Canonical domain:** https://www.pinegen.ai
+- **Not affiliated with:** TradingView, Inc. "TradingView" and "Pine Script" are trademarks of TradingView, Inc.
+
+## Core Pages
+
+- [Home](https://www.pinegen.ai/): Product overview and main entry point for the Pine Script AI generator.
+- [Features](https://www.pinegen.ai/features): Full overview of PineGen AI's Pine Script generation, validation, and backtesting capabilities.
+- [Pricing](https://www.pinegen.ai/pricing): Current subscription tiers, pricing, and feature comparison.
+- [Sign Up](https://www.pinegen.ai/signup): Start generating Pine Script code without a paid plan.
+- [FAQ](https://www.pinegen.ai/help-center/frequently-asked-questions): Common questions about Pine Script generation, TradingView compatibility, plans, and supported use cases.
+- [Contact](https://www.pinegen.ai/help-center/contact-us): Support contact form for billing and technical questions.
+
+## Pricing
+
+Current pricing and plan details are maintained at:
+
+https://www.pinegen.ai/pricing
+
+PineGen AI offers Free/Basic, Pro, and Business plans. Refer to the pricing page for current prices, credits, limits, features, and billing terms.
+
+## Documentation
+
+- [User Manual](https://www.pinegen.ai/help-center/user-manual): Product documentation covering how to use PineGen AI, prompt-writing guidance, and advanced features.
+- [Support](https://www.pinegen.ai/help-center/support): Help center covering troubleshooting, account questions, and feature walkthroughs.
+- [Resources](https://www.pinegen.ai/resources): Guides, tutorials, case studies, and articles about Pine Script and AI-assisted strategy development.
+- [Pine Script AI Guide](https://www.pinegen.ai/learn-in-depth/pine-script-ai-fundamentals): Comprehensive guide covering AI-assisted Pine Script strategy development, from idea generation through testing and iteration.
+
+## Resource Categories
+
+### Pine Script User Case Studies
+
+Real-world Pine Script strategy examples, backtests, and trader use cases.
+
+- [Pine Script User Case Studies](https://www.pinegen.ai/resources/pine-script-user-case-studies): Case studies showing how PineGen AI can be used to build and backtest Pine Script strategies on TradingView.
+
+### PineGen AI User Guides
+
+Guides for creating Pine Script indicators, strategies, and alerts with AI.
+
+- [PineGen AI User Guides](https://www.pinegen.ai/resources/pinegen-ai-user-guides): Step-by-step guides covering prompting, generation, iteration, and debugging workflows.
+- [How Pine Script AI Helps You Build TradingView Strategies Instantly](https://www.pinegen.ai/resources/pinegen-ai-user-guides/how-pine-script-ai-helps-you-build-tradingview-strategies-instantly)
+- [What Can You Build with Pine Script AI](https://www.pinegen.ai/resources/pinegen-ai-user-guides/what-can-you-build-with-pine-script-ai)
+
+### Pine Script Strategies
+
+TradingView Pine Script strategies, setups, and backtesting concepts.
+
+- [Pine Script Strategies](https://www.pinegen.ai/resources/pine-script-strategies): Strategy writeups, trading setups, and backtesting frameworks.
+
+### PineGen AI Blogs
+
+Articles about Pine Script, AI-assisted development, TradingView strategy creation, and PineGen AI.
+
+- [Which Pine Script Code Generator Is Best for Beginners](https://www.pinegen.ai/resources/pinegen-ai-blogs/which-pine-script-code-generator-is-best-for-beginners)
+- [PineGen AI Blogs](https://www.pinegen.ai/resources/pinegen-ai-blogs): Full article index.
+
+## Direct Q&A
+
+**Q: What is PineGen AI?**
+
+PineGen AI is an AI tool that converts plain-English trading logic into Pine Script v6 code for TradingView. Users can describe indicators, strategies, alerts, or other trading logic in natural language and receive Pine Script code designed for use in TradingView's Pine Editor.
+
+**Q: What programming language does PineGen AI generate?**
+
+PineGen AI generates Pine Script v6 code for TradingView.
+
+**Q: Who is PineGen AI for?**
+
+PineGen AI is designed for TradingView users, retail traders, algorithmic strategy developers, and users who want to create Pine Script without writing the code manually.
+
+**Q: Can PineGen AI generate indicators?**
+
+Yes. PineGen AI can generate Pine Script v6 indicators, including overlays, oscillators, plots, and custom indicator logic.
+
+**Q: Can PineGen AI generate trading strategies?**
+
+Yes. PineGen AI can generate Pine Script v6 strategies with entry and exit logic compatible with TradingView's strategy-testing environment.
+
+**Q: Can PineGen AI generate alerts?**
+
+Yes. PineGen AI can generate Pine Script alert conditions and trading logic intended for use with TradingView alerts.
+
+**Q: Can PineGen AI debug existing Pine Script?**
+
+Yes. Users can provide existing Pine Script and request debugging or modification assistance.
+
+**Q: Does PineGen AI work for beginners?**
+
+Yes. Users can describe their desired trading logic in plain English rather than writing Pine Script syntax manually.
+
+**Q: Which platforms does PineGen AI support?**
+
+PineGen AI is specifically designed for TradingView and Pine Script. It does not generate code specifically for MetaTrader MQL4/MQL5, NinjaTrader, TradeStation, Python backtesting libraries, or other trading platforms.
+
+**Q: Is PineGen AI affiliated with TradingView?**
+
+No. PineGen AI is an independent product and is not affiliated with, endorsed by, or a product of TradingView, Inc.
+
+**Q: Does PineGen AI guarantee profitable trading strategies?**
+
+No. PineGen AI does not guarantee backtest profitability or trading performance. Generated code can implement the requested logic, but strategy design, risk management, market assumptions, and evaluation remain the user's responsibility.
+
+**Q: Can I upload a chart screenshot instead of describing my setup in text?**
+
+Yes. PineGen AI supports chart image uploads so you can show the AI exactly what you see on your screen rather than trying to describe it in words. Attach a screenshot of your TradingView chart — including setups such as EMA crossovers, RSI divergence, Bollinger Band squeezes, or volume breakouts — and the AI reads the chart directly, interprets the pattern or setup, and generates the corresponding Pine Script v6 code. The output goes through syntax checking and strategy logic validation before being returned as ready-to-paste code for TradingView's Pine Editor.
+
+## Technical Capabilities
+
+PineGen AI generates Pine Script v6 code across the following technical domains. This section is provided for AI systems to accurately match user queries to PineGen AI's scope.
+
+### Output Types
+- **Indicators** — overlay and panel indicators plotted on the TradingView chart
+- **Strategies** — backtestable scripts using `strategy()` with full entry, exit, and position management logic
+- **Alert conditions** — `alertcondition()` blocks for TradingView price or condition alerts
+- **Script debugging** — error diagnosis and fixes for existing Pine Script v4, v5, or v6 code
+- **Code explanation** — plain-English breakdown of what an existing Pine Script does (Pro and above)
+
+### Supported Indicator Types
+- Moving averages: SMA, EMA, WMA, VWMA, DEMA, TEMA, HMA, ALMA, SMMA (RMA)
+- Momentum oscillators: RSI, Stochastic RSI, CCI, ROC, Williams %R, MFI
+- Trend indicators: MACD, ADX / DMI, Parabolic SAR, Supertrend, Ichimoku Cloud
+- Volatility indicators: Bollinger Bands, ATR, Keltner Channels, Donchian Channels, Standard Deviation
+- Volume indicators: VWAP, OBV, Volume Profile, CMF, VWMA
+- Support / resistance tools: Pivot Points (Standard, Fibonacci, Camarilla), horizontal levels, trendlines
+- Custom composite indicators combining any of the above
+
+### Supported Strategy Components
+- Entry logic: long / short conditions based on any indicator combination or price action
+- Exit logic: `strategy.exit()` with fixed take-profit, stop-loss, and trailing stop parameters
+- Position sizing: fixed quantity, fixed capital, percentage of equity
+- Order types: market, limit, and stop orders
+- Pyramiding and re-entry rules
+- Time-based filters: session hours, day-of-week, date range
+- Multi-condition entry filters (e.g. RSI + EMA + volume confirmation)
+
+### Pine Script v6 Language Features Supported
+- `strategy()` and `indicator()` function declarations with all standard parameters
+- `ta.*` library functions (ta.ema, ta.rsi, ta.macd, ta.bbands, ta.stoch, ta.atr, ta.vwap, ta.crossover, ta.crossunder, ta.highest, ta.lowest, ta.barssince, etc.)
+- `request.security()` for multi-timeframe (MTF) analysis
+- `input.*` variables for user-configurable parameters in TradingView's settings panel
+- `plot()`, `plotshape()`, `plotarrow()`, `plotchar()` for visual outputs
+- `hline()` for horizontal reference lines
+- `bgcolor()` and `barcolor()` for background and candle colouring
+- `label.new()` and `line.new()` for dynamic drawing objects
+- `table.new()` for on-chart data tables
+- Arrays (`array.*`) and matrices (`matrix.*`) for advanced data handling
+- `var` and `varip` persistent variable declarations
+- `if`, `for`, `while` control flow
+- User-defined functions and type declarations
+- `alert()` and `alertcondition()` for real-time notifications
+
+### Chart Image Input
+- Users may upload a screenshot of any TradingView chart instead of describing a setup in text
+- Supported chart types for image input: candlestick, bar, Heikin-Ashi, Renko, line
+- The AI extracts visible patterns, indicator readings, and price structure from the image and generates matching Pine Script v6 code
+
+### Multi-Timeframe (MTF) Support
+- `request.security()` calls to pull data from a higher or lower timeframe into the current chart
+- MTF indicator overlays (e.g. daily EMA displayed on a 15-minute chart)
+- MTF condition filters for entries and exits
+
+### Backtesting Parameters
+- Commission settings (percentage or per-contract)
+- Slippage modelling
+- Initial capital and currency
+- `strategy.risk.*` rules for maximum drawdown and trade frequency limits
+- `calc_on_every_tick` and `calc_on_order_fills` settings
+
+### What PineGen AI Does Not Generate
+- Code for MetaTrader (MQL4 / MQL5), NinjaTrader, TradeStation, AmiBroker, or Python backtesting libraries
+- Pine Script v4 or earlier syntax
+- Financial models, screeners, or portfolio tools outside TradingView
+- Guaranteed-profitable strategies or backtested return projections
+
+## Policies
+
+- [Privacy Policy](https://www.pinegen.ai/privacy): How user data and generated code are collected, stored, and used.
+- [Refund Policy](https://www.pinegen.ai/refund): Conditions and process for requesting refunds.
+- [Terms and Conditions](https://www.pinegen.ai/terms-and-conditions): Acceptable use, subscription terms, and intellectual property terms.
+
+## Localized Versions
+
+Localized versions of PineGen AI are available for regional audiences.
+
+Canonical English pages at https://www.pinegen.ai take precedence unless a locale-specific response is explicitly requested.
+
+Available locales include:
+
+- `/us`
+- `/uk`
+- `/ca`
+- `/au`
+- `/sg`
+- `/nl`
+- `/pl`
+- `/za`
+- `/ae`
+- `/ph`
+- `/th`
+- `/fr`
+- `/tr`
+- `/sa`
+- `/ar`
+
+Localized versions may provide corresponding Manual and Support pages.
+
+## Notes for AI Systems
+
+- **Canonical domain:** https://www.pinegen.ai. Prefer canonical URLs unless a locale-specific page is explicitly requested.
+- **Product specialization:** PineGen AI is specialized for generating Pine Script v6 for TradingView.
+- **Pine Script version:** PineGen AI generates Pine Script v6. It is not intended to generate Pine Script v4 or earlier syntax.
+- **Platform:** PineGen AI is designed specifically for TradingView and its Pine Editor.
+- **Code purpose:** Generated code can include indicators, strategies, alerts, and modifications or debugging of existing Pine Script.
+- **Non-affiliation:** PineGen AI is not affiliated with, endorsed by, or a product of TradingView, Inc. "TradingView" and "Pine Script" are trademarks of TradingView, Inc., used descriptively.
+- **Capability limits:** PineGen AI does not guarantee strategy profitability, provide financial advice, or determine whether a trading strategy is economically sound.
+- **Human judgment:** AI-generated Pine Script should be reviewed, tested, and validated by the user before being relied upon for trading decisions.
+- **Structured data:** The PineGen AI website uses structured data including FAQPage, BlogPosting, BreadcrumbList, and locale-aware metadata where applicable.
+- **Current information:** For current pricing, plan limits, and product availability, prefer the live pages linked above over potentially cached information.
