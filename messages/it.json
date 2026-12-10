@@ -1,0 +1,2231 @@
+{
+  "Hero": {
+    "title": "PineGen AI",
+    "subtitle": "Generatore Pine Script",
+    "titleLine1": "Miglior codice Pine Script AI",
+    "titleLine2": "Editor e generatore",
+    "description": "PineGen AI ti aiuta a generare codice Pine Script, correggere errori e testare strategie per TradingView.",
+    "startFreeTrial": "Inizia",
+    "generate": "Genera",
+    "generateYourStrategy": "Genera la tua strategia",
+    "bestPineScriptGenerator": "Miglior generatore di Pine Script per il 2026",
+    "phrases": {
+      "compiledCode": "Codice compilato",
+      "completeStrategies": "Strategie complete",
+      "withoutCoding": "Senza programmazione",
+      "likeProDeveloper": "Come uno sviluppatore professionista",
+      "withoutExplaining": "Senza spiegazioni",
+      "fasterResults": "Risultati più rapidi",
+      "customStrategyIdeas": "Idee strategiche personalizzate",
+      "privatelyYourself": "In privato"
+    },
+    "promptTips": {
+      "rsiDivergence": "Crea una strategia di divergenza RSI...",
+      "movingAverage": "Costruisci un sistema di crossover della media mobile...",
+      "volumeBreakout": "Progetta un rilevatore di breakout del volume...",
+      "trendFollowing": "Crea un indicatore di seguito del trend...",
+      "volatilityStrategy": "Genera una strategia di trading della volatilità..."
+    },
+    "label": "Creato per i trader. Supportato dai risultati.",
+    "stats": {
+      "users": "Utenti",
+      "strategies": "Strategie",
+      "successRate": "Tasso di successo",
+      "supportSystem": "Sistema di supporto"
+    }
+  },
+  "Features": {
+    "badge": "Funzionalità chiave",
+    "title": "Funzionalità potenti",
+    "subtitle": "per ogni trader",
+    "description": "Sperimenta la prossima generazione di sviluppo Pine Script con strumenti alimentati dall'IA progettati per trader moderni.",
+    "cards": {
+      "aiGenerator": {
+        "title": "Generatore Pine Script alimentato dall'IA"
+      },
+      "chartPreview": {
+        "title": "Anteprima grafico TradingView in diretta"
+      },
+      "cleanCode": {
+        "title": "Codice Pine Script pulito e senza errori"
+      },
+      "customStrategy": {
+        "title": "Generatore di strategia di trading personalizzata"
+      },
+      "chatBased": {
+        "title": "Scripting senza codice basato su chat"
+      },
+      "secureAccess": {
+        "title": "Accesso sicuro al cloud Pine Script"
+      }
+    }
+  },
+  "KeyFeaturesOfPineGenAI": {
+    "title": "Funzionalità principali di PineGen AI per",
+    "titleHighlight": "Pine Script",
+    "description": "Tutto ciò di cui hai bisogno per generare, correggere e testare le tue strategie Pine Script.",
+    "startGeneratingCode": "Inizia a generare codice",
+    "learnMore": "Scopri di più",
+    "tryPromptBuilder": "Prova il Generatore di Prompt",
+    "InstantCodeGeneration": {
+      "title": "1) Generazione istantanea del codice",
+      "description": "PineGen AI ti aiuta a trasformare un'idea di trading in linguaggio naturale in un Pine Script funzionante per TradingView senza dover programmare.",
+      "items": {
+        "item1": "Descrivi la tua strategia con parole semplici",
+        "item2": "Genera Pine Script più velocemente rispetto alla codifica manuale",
+        "item3": "Ideale per principianti, trader e non programmatori",
+        "item4": "Crea codice di strategia compilato e validato",
+        "item5": "Progettato per una creazione di strategie rapida e senza errori"
+      }
+    },
+    "LivePreviewChart": {
+      "title": "2) Anteprima grafico in tempo reale",
+      "description": "Invece di indovinare cosa farà il codice, PineGen AI ti offre un modo visivo per comprendere la tua strategia con un'anteprima del grafico TradingView integrata.",
+      "items": {
+        "item1": "Visualizza il comportamento della strategia più velocemente",
+        "item2": "Comprendi meglio entrate, uscite e logica",
+        "item3": "Utile sia per i nuovi utenti che per quelli esperti di TradingView",
+        "item4": "Rende la creazione di Pine Script più pratica e meno tecnica"
+      }
+    },
+    "BacktestingSummary": {
+      "title": "3) Riepilogo Backtesting",
+      "description": "PineGen AI aiuta i trader a esaminare i risultati della strategia TradingView per comprenderne rapidamente le performance prima di perfezionare lo script.",
+      "items": {
+        "item1": "Esamina i principali risultati di performance in un unico posto",
+        "item2": "Ideale per capire se un'idea vale la pena di essere migliorata",
+        "item3": "Rende il backtesting Pine Script su TradingView più facile da capire",
+        "item4": "Collega l'output del codice con le performance di trading reali"
+      }
+    },
+    "IterativeRefinement": {
+      "title": "4) Perfezionamento iterativo / Refactoring del codice",
+      "description": "PineGen AI agisce anche come assistente IA per Pine Script, aiutandoti a rifinire le regole, aggiornare la logica e migliorare la struttura.",
+      "items": {
+        "item1": "Richiedi modifiche a entrate, uscite, filtri o impostazioni di rischio",
+        "item2": "Riorganizza il codice per renderlo più pulito e gestibile",
+        "item3": "Testa più velocemente nuove versioni della stessa strategia",
+        "item4": "Utile per i trader che cercano un miglioramento continuo"
+      }
+    },
+    "ChatContinuation": {
+      "title": "5) Continuazione della chat",
+      "description": "Invece di scrivere un nuovo prompt ogni volta, PineGen AI ti consente di continuare la discussione per mantenere un flusso di lavoro coerente.",
+      "items": {
+        "item1": "Aggiungi nuove regole senza ripetere tutto",
+        "item2": "Modifica strategie esistenti tramite prompt di follow-up",
+        "item3": "Ideale per lo sviluppo di strategie complesse",
+        "item4": "Rende la generazione di Pine Script più naturale e guidata",
+        "item5": "Riprendi da dove avevi interrotto",
+        "item6": "Mantieni il contesto della strategia precedente nella chat"
+      }
+    },
+    "ChatThreadManagement": {
+      "title": "6) Gestione dei thread di chat",
+      "description": "PineGen AI aiuta i trader a gestire diverse strategie e idee di script TradingView in chat separate senza confonderle.",
+      "items": {
+        "item1": "Mantieni ogni strategia Pine Script nel proprio spazio di lavoro",
+        "item2": "Confronta diversi concetti più facilmente",
+        "item3": "Traccia revisioni ed esperimenti con meno confusione",
+        "item4": "Rivedi i thread precedenti in qualsiasi momento",
+        "item5": "Ideale per utenti attivi che creano più strategie"
+      }
+    },
+    "PromptBuilder": {
+      "title": "7) Generatore di Prompt",
+      "description": "Il Prompt Builder aiuta gli utenti a strutturare chiaramente la propria richiesta per ottenere un Pine Script migliore.",
+      "items": {
+        "item1": "Aiuta i principianti a descrivere le strategie in modo chiaro",
+        "item2": "Crea prompt migliori per risultati migliori",
+        "item3": "Rende le richieste di logica, entrata e uscita più specifiche",
+        "item4": "Migliora la qualità del codice Pine Script generato",
+        "item5": "Riduce la confusione nella creazione della strategia"
+      }
+    },
+    "CodeExplanation": {
+      "title": "8) Spiegazione del codice",
+      "description": "Comprendi cosa fa il tuo codice Pine Script con spiegazioni chiare e semplici per migliorare le tue strategie con fiducia.",
+      "items": {
+        "item1": "Comprendi il tuo codice Pine Script più chiaramente",
+        "item2": "Impara come funziona ogni parte della strategia",
+        "item3": "Individua i problemi logici più facilmente",
+        "item4": "Migliora la tua strategia grazie a una migliore comprensione"
+      }
+    }
+  },
+  "TradingStrategy": {
+    "titlePart1": "Come scrivere una strategia Pine Script",
+    "titlePart2": "in tre semplici passaggi",
+    "subtitle": "Nessun codice. Nessuna configurazione. PineGen AI genera il Pine Script.",
+    "step1": {
+      "title": "Descrivi l'idea",
+      "description": "Descrivi le regole della tua strategia TradingView in inglese semplice."
+    },
+    "step2": {
+      "title": "Genera con l'IA",
+      "description": "Genera automaticamente Pine Script pronto per TradingView."
+    },
+    "step3": {
+      "title": "Validazione live sui grafici",
+      "description": "Anteprima e backtest sui grafici, quindi perfeziona rapidamente."
+    }
+  },
+  "Steps": {
+    "title": "Dall'idea all'esecuzione - In soli quattro passaggi",
+    "step1": {
+      "subtitle": "Passaggio 1",
+      "title": "Descrivi la tua strategia",
+      "content": "Ogni grande strategia di trading inizia come un'idea. A volte è un lampo di ispirazione, altre volte è il prodotto di innumerevoli ore passate a fissare i grafici. Ma troppo spesso, quelle idee non superano mai la fase del quaderno. È qui che PineGen AI cambia la storia.",
+      "highlight": "descrivi la tua logica di trading. Nessun gergo, nessun tutorial di programmazione infinito - solo il tuo concetto, scritto in linguaggio semplice."
+    },
+    "step2": {
+      "subtitle": "Passaggio 2",
+      "title": "L'IA trasforma le idee in codice",
+      "content": "Da lì, inizia la trasformazione. In pochi secondi, quell'idea viene convertita in codice Pine Script pronto per la produzione, scritto in modo pulito e ottimizzato per TradingView. Che si tratti di un crossover della media mobile, di un gioco di breakout o di una configurazione di scalping, ci dici la strategia e la nostra IA ascolta.",
+      "highlight": "Quello che una volta richiedeva ore - o l'aiuto di uno sviluppatore assunto - ora accade istantaneamente."
+    },
+    "step3": {
+      "subtitle": "Passaggio 3",
+      "title": "Vedilo prendere vita",
+      "content": "Ma il codice è solo l'inizio. Con PineGen AI, puoi vedere la tua strategia prendere vita su un grafico TradingView in diretta. Guarda i segnali apparire in tempo reale. Testa le prestazioni contro i dati di mercato in diretta. Senti la fiducia che deriva dal sapere che il tuo codice non solo funziona - funziona correttamente.",
+      "highlight": "Guarda i segnali apparire in tempo reale. Testa le prestazioni contro i dati di mercato in diretta."
+    },
+    "step4": {
+      "subtitle": "Passaggio 4",
+      "title": "Salva, esporta e scala",
+      "content": "E quando sei pronto ad andare oltre, puoi salvare, esportare o sbloccare funzionalità avanzate che ti danno ancora più potenza. Conservalo nella tua libreria, affinalo o passa a strategie premium costruite per il trading di livello professionale. Quello che una volta era un processo tecnico lento è diventato un flusso senza soluzione di continuità.",
+      "highlight": "Dall'idea al codice all'esecuzione. Questa è la promessa di PineGen AI: trasformare l'ispirazione in automazione, senza la barriera del codice."
+    }
+  },
+  "WhyChoose": {
+    "titlePart1": "Perché Scegliere PineGen AI",
+    "titlePart2": "per l'Automazione Pine Script",
+    "noCoding": {
+      "title": "Nessuna programmazione necessaria",
+      "description": "Crea strategie TradingView utilizzando semplici prompt di testo. Nessuna programmazione richiesta."
+    },
+    "errorFree": {
+      "title": "Senza errori",
+      "description": "Genera codice Pine Script pulito che si compila correttamente in Pine Script v6."
+    },
+    "realTimeCompilation": {
+      "title": "Compilazione del codice in tempo reale",
+      "description": "Genera, convalida e testa Pine Script istantaneamente. Nessuna attesa. Nessuna correzione manuale."
+    },
+    "costEffective": {
+      "title": "Conveniente",
+      "description": "Risparmia tempo e denaro costruendo strategie TradingView di alta qualità più velocemente."
+    },
+    "safeCloud": {
+      "title": "Sicuro e basato su cloud",
+      "description": "Le strategie Pine Script sono archiviate in modo sicuro nel cloud e accessibili in qualsiasi momento."
+    },
+    "smartDebugging": {
+      "title": "Debugging intelligente",
+      "description": "Ripara istantaneamente Pine Script corrotti o incompleti utilizzando un debugger AI specificamente addestrato."
+    }
+  },
+  "StartBuilding": {
+    "title": "Inizia oggi a creare strategie TradingView con PineGen AI",
+    "description": "Trasforma le idee di trading in strategie validate con l'IA",
+    "descriptions": {
+      "landing": "Trasforma le idee di trading in codice Pine Script validato",
+      "about": "Crea strategie Pine Script con l'IA in pochi clic.\nNessun codice. Nessuna confusione.",
+      "pricing": "Crea strategie Pine Script con l'IA in pochi clic.\nNessun codice. Nessuna confusione.",
+      "default": "Trasforma le idee di trading in strategie validate con l'IA",
+      "welcome": "\"Costruisci strategie TradingView senza fatica\"",
+      "createAccount": "\"Lascia che PineGen AI sia il ponte tra idee ed esecuzione\"",
+      "emailVerification": "\"Lascia che la tua strategia evolva alla velocità delle tue idee\"",
+      "loginIssues": "\"Concentrati sulla logica. PineGen AI gestisce il resto\"",
+      "goodPrompt": "\"Rendi le idee complesse eseguibili con PineGen AI\"",
+      "longPrompts": "\"Ogni grande strategia inizia con un'idea semplice\"",
+      "chatMemory": "\"Lascia che la tua strategia evolva alla velocità delle tue idee\"",
+      "manageThreads": "\"Lascia che il tuo thread catturi il viaggio dalla bozza allo script finale\"",
+      "promptBuilder": "\"Dedica il tuo tempo alle decisioni, non al debug\"",
+      "exportSharing": "\"Trasforma le idee in strategie che puoi testare oggi\"",
+      "settingsAccount": "\"Trasforma il pensiero strategico in codice pronto per i grafici\"",
+      "howCreditsWork": "\"Passa dall'idea al backtest senza il muro della programmazione\"",
+      "billingFAQ": "\"PineGen AI ti aiuta a costruire; i dati ti aiutano a credere.\"",
+      "support": "\"Dal prompt al codice pronto per il backtest\"",
+      "troubleshootingHub": "\"Costruisci fiducia attraverso test più rapidi\""
+    },
+    "pricing": {
+      "title": "Inizia a costruire la tua strategia oggi stesso",
+      "description": "Trasforma prompt complessi in linguaggio naturale in codice privo di errori. Niente programmazione. Niente confusione."
+    },
+    "referrals": {
+      "title": "Crediti PineGen AI gratuiti, senza sforzo extra.",
+      "description": "Condividi il tuo link di referral e guadagna crediti quando nuovi utenti si uniscono a PineGen AI."
+    },
+    "buttonText": "Inizia"
+  },
+  "FeaturedUserGuides": {
+    "title": "Risorse PineGen AI in primo piano",
+    "description": "Esplora le nostre risorse PineGen AI e scopri gli strumenti, le guide e gli approfondimenti necessari per creare strategie Pine Script più intelligenti con l'IA.",
+    "viewMoreArticles": "Visualizza altri articoli"
+  },
+  "ProductOverview": {
+    "title": "PineGen AI è un generatore di codice Pine Script creato anche per trader senza conoscenze di programmazione, che aiuta a trasformare le idee di trading in strategie validate dal compilatore che possono essere perfezionate, testate e migliorate più velocemente.",
+    "subtitle": "Team PineGen AI",
+    "viewCaseStudyBtn": "Visualizza caso di studio"
+  },
+  "FAQ": {
+    "title": "FAQ",
+    "description": "Tutto quello che devi sapere prima di creare la tua prima strategia Pine Script con PineGen AI.",
+    "visitFAQPage": "Visita la pagina FAQ",
+    "items": {
+      "whatIsPineGen": {
+        "question": "Cos'è PineGen AI?",
+        "answer": "PineGen AI è un generatore di codice Pine Script basato su intelligenza artificiale creato per TradingView. Aiuta gli utenti a generare, perfezionare e spiegare le strategie Pine Script più velocemente utilizzando un flusso di lavoro no-code, insieme a un grafico di anteprima dal vivo e un riepilogo del backtesting."
+      },
+      "aiCreatePineScript": {
+        "question": "L'IA può aiutare a creare Pine Script per TradingView?",
+        "answer": "Sì, l'intelligenza artificiale può aiutare a creare Pine Script per TradingView e PineGen AI è progettato per semplificare questo processo. Con PineGen AI, puoi trasformare un'idea di trading in codice di strategia Pine Script più rapidamente, quindi utilizzare il suo flusso di lavoro per testare e migliorare la tua strategia."
+      },
+      "freeTradingView": {
+        "question": "Posso usare TradingView Pine Script gratuitamente?",
+        "answer": "Sì, puoi usare Pine Script su TradingView con un account gratuito. Tuttavia, alcune funzionalità, avvisi e strumenti avanzati possono dipendere dal tuo piano. Usando PineGen AI, puoi ottenere aiuto per creare Pine Script più velocemente con l'IA."
+      },
+      "commonMistakes": {
+        "question": "Quali sono gli errori di codifica Pine Script più comuni?",
+        "answer": "Alcuni degli errori più comuni includono problemi di repainting, logica di entrata/uscita errata, cattiva gestione del rischio e errori di sintassi. Riduci questi problemi generando codice Pine Script strutturato e validato tramite PineGen AI."
+      },
+      "difficulty": {
+        "question": "Il Pine Script è difficile da imparare per i principianti?",
+        "answer": "Il Pine Script può essere impegnativo all'inizio, specialmente per quanto riguarda la logica della strategia e le regole specifiche di TradingView. PineGen AI facilita l'apprendimento offrendo ai principianti un modo più semplice per creare e comprendere le strategie tramite prompt semplici."
+      },
+      "automation": {
+        "question": "Come posso automatizzare una strategia Pine Script?",
+        "answer": "Puoi automatizzare una strategia creando la logica in TradingView e utilizzando gli alert per attivare il tuo workflow di trading. PineGen AI aiuta in questo generando codice pronto per gli alert e per l'automazione della strategia TradingView."
+      },
+      "freePineGen": {
+        "question": "È davvero gratuito iniziare con PineGen AI?",
+        "answer": "Sì, iniziare con PineGen AI è semplice e gratuito. I nuovi utenti possono esplorare come generare strategie con una semplice registrazione. Inizia gratuitamente: "
+      },
+      "backtesting": {
+        "question": "Come faccio a fare il backtest di una strategia Pine Script?",
+        "answer": "Puoi fare il backtest in TradingView applicando la strategia a un grafico e controllando le prestazioni con lo Strategy Tester. PineGen AI facilita questo processo creando il codice insieme a un grafico in tempo reale e un'anteprima del backtest."
+      },
+      "pineVersion": {
+        "question": "Quale versione di Pine Script supporta TradingView?",
+        "answer": "TradingView supporta attualmente Pine Script v6, e anche PineGen AI utilizza la v6 per generare il codice. Questo aiuta gli utenti a costruire strategie utilizzando l'ambiente Pine Script più recente."
+      }
+    }
+  },
+  "ContactUs": {
+    "title": "Il tuo successo con PineGen AI è importante!",
+    "description": "Che tu abbia domande su PineGen AI, abbia bisogno di supporto lungo il percorso o desideri condividere il tuo feedback, il nostro team è sempre pronto ad ascoltarti e ad aiutarti a progredire.",
+    "contactUs": "Contattaci"
+  },
+  "Pricing": {
+    "badge": "Scegli il tuo piano",
+    "title": "Prezzi e Piani",
+    "description": "Scegli un piano e inizia il tuo viaggio in Pine Script con Pinegen AI",
+    "loading": "Caricamento prezzi...",
+    "CompareAllFeaturesBtn": "Confronta tutte le funzionalità",
+    "mostPopularLabel": "Il più popolare",
+    "paymentsText1": "Pagamenti sicuri al 100% gestiti da - ",
+    "paymentsText2": "Stripe & Paddle",
+    "toggle": {
+      "monthly": "Mensile",
+      "yearly": "Annuale",
+      "save": "Risparmia il 20%"
+    },
+    "perMonth": "/mese",
+    "months": "Mesi",
+    "billedAnnually": "fatturato annualmente",
+    "creditsInfo": {
+      "title": "Come vengono utilizzati i crediti",
+      "codeFix": "Codice / Correzione",
+      "explain": "Spiega",
+      "chatAsk": "Chat / Chiedi"
+    },
+    "currentPlan": "Piano attuale",
+    "plans": {
+      "hobby": {
+        "name": "Basic",
+        "forBeginners": "Per principianti",
+        "description": "Esplora PineGen AI con generazione Pine Script di base e crediti limitati.",
+        "price": "Gratuito",
+        "priceDescription": "Ideale per i principianti che esplorano PineGen AI",
+        "whatsIncluded": "Cosa è incluso:",
+        "features": {
+          "credits": "5 Crediti / mese",
+          "threads": "1 Chat Thread",
+          "promptBuilder": "Generatore di prompt",
+          "creditHistory": "Visualizza cronologia crediti",
+          "backtesting": "Backtesting completo e Anteprima",
+          "support": "Supporto chat limitato (Bassa priorità)"
+        },
+        "getStarted": "Inizia gratuitamente",
+        "getStartedComparisionTable": "Inizia"
+      },
+      "pro": {
+        "name": "Pro",
+        "forActiveTraders": "Per trader attivi",
+        "description": "Per trader e sviluppatori che vogliono piu generazioni Pine Script.",
+        "modalDescription": "Per trader che creano piu strategie.",
+        "priceDescription": "Ideale per i trader attivi che creano più strategie",
+        "whatsIncluded": "Cosa è incluso:",
+        "features": {
+          "credits": "50 Crediti / mese",
+          "threads": "5 Thread di chat",
+          "promptBuilder": "Generatore di prompt",
+          "creditHistory": "Visualizza cronologia crediti",
+          "backtesting": "Backtesting completo e anteprima",
+          "debugging": "Spiegazione del codice e debugging",
+          "support": "Chat di supporto prioritario",
+          "threadDelete": "Funzione di eliminazione thread",
+          "extraCredits": "Acquista crediti extra"
+        },
+        "getStarted": "Inizia"
+      },
+      "business": {
+        "name": "Business",
+        "forTradingTeams": "Per esperti di trading",
+        "description": "Per professionisti del trading con bisogno di generazioni ad alto volume.",
+        "modalDescription": "Per team con bisogno di piu generazioni.",
+        "priceDescription": "Ideale per team di trading e sviluppatori professionisti",
+        "whatsIncluded": "Cosa è incluso:",
+        "features": {
+          "credits": "200 Crediti / mese",
+          "threads": "20 Chat aperte",
+          "promptBuilder": "Generatore di prompt",
+          "creditHistory": "Visualizza cronologia crediti",
+          "backtesting": "Backtesting completo e anteprima",
+          "debugging": "Spiegazione codice e debug",
+          "support": "Chat di supporto premium",
+          "threadManagement": "Funzione elimina chat",
+          "extraCredits": "Acquista crediti extra"
+        },
+        "getStarted": "Inizia"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "forInstitutions": "Per team Enterprise",
+        "description": "Per team Enterprise che richiedono generazione scalabile ad alto volume.",
+        "modalDescription": "Per team Enterprise con esigenze scalabili.",
+        "whatsIncluded": "Cosa è incluso:",
+        "features": {
+          "everythingInBusinessPlus": "Tutto il Business, più:",
+          "credits2500": "2500 crediti / mese",
+          "unlimitedThreads": "Thread di chat illimitati",
+          "bestPrioritySupport": "Supporto prioritario migliore",
+          "fasterAccurateAi": "Generazioni IA più veloci e accurate",
+          "prioritizedPeakHours": "Generazioni prioritarie nelle ore di punta",
+          "multiVariantStrategies": "Genera la stessa strategia con varianti multiple",
+          "freeStrategyOptimizations": "Ottimizzazioni strategia IA gratuite",
+          "teamWorkspaces": "Workspace di team",
+          "fullApiAccess": "Accesso completo all'API PineGen AI",
+          "liveMarketStrategies": "Generazioni strategia basate sui mercati live",
+          "multiSourceStrategies": "Costruito da più fonti"
+        },
+        "contactSales": "Contatta le vendite",
+        "getStarted": "Inizia",
+        "comingSoon": "In arrivo"
+      }
+    },
+    "modal": {
+      "title": "Seleziona metodo di pagamento",
+      "monthly": "Mensile",
+      "annual": "Annuale",
+      "plans": {
+        "hobby": "Piano Basic",
+        "pro": "Piano Pro",
+        "business": "Piano Business",
+        "enterprise": "Piano Enterprise"
+      },
+      "paymentMethods": {
+        "card": {
+          "title": "Paga con carta",
+          "description": "Carta di credito o debito tramite Stripe"
+        }
+      },
+      "autoRenewal": {
+        "label": "Abilita rinnovo automatico",
+        "description": "Salva la tua carta per pagamenti futuri senza interruzioni"
+      },
+      "securityNote": "Le tue informazioni di pagamento sono sicure e crittografate"
+    },
+    "notifications": {
+      "quotaReset": "Il tuo abbonamento è stato rinnovato e la tua quota è stata ripristinata per questo periodo!",
+      "dismiss": "Chiudi"
+    },
+    "extraCredits": {
+      "title": "Hai bisogno di più crediti?",
+      "description": "Hai raggiunto il limite mensile di generazione del codice IA. Puoi acquistare generazioni extra per continuare a utilizzare il servizio fino alla prossima data di fatturazione.",
+      "button": "Acquista crediti extra"
+    },
+    "comingSoon": "In arrivo",
+    "comparison": {
+      "title": "Confronta Piani e Funzionalità",
+      "subtitle": "Scopri cosa è incluso in ogni piano tariffario di PineGen AI",
+      "features": "Funzionalità",
+      "comingSoonBadge": "In arrivo",
+      "sections": {
+        "usageAccess": "Utilizzo e Accesso",
+        "aiGenerationFeatures": "Funzionalità di generazione IA",
+        "strategyBuildingLogic": "Logica di creazione strategia",
+        "workspaceManagement": "Gestione area di lavoro",
+        "testingOptimizationAnalysis": "Test e analisi di ottimizzazione",
+        "developerAdvancedAccess": "Accesso avanzato per sviluppatori",
+        "supportAccountServices": "Supporto e servizi account"
+      },
+      "rows": {
+        "creditsPerMonth": "Crediti / Mese",
+        "extraCreditsPurchase": "Acquisto crediti extra",
+        "multiLanguageInterface": "Interfaccia multilingue",
+        "paymentMethods": "Metodi di pagamento (Carta / Cripto)",
+        "aiChatRefinement": "Raffinatezza chat IA",
+        "fasterAiGenerations": "Generazioni IA più rapide e accurate",
+        "prioritizedPeakGenerations": "Generazioni prioritarie nelle ore di punta",
+        "multiVariantGeneration": "Genera la stessa strategia con multi-varianti",
+        "multiSourceBuild": "Costruito da più fonti",
+        "liveMarketStrategies": "Generazione strategie basate su mercati live",
+        "multiIndicatorSupport": "Supporto multi-indicatore",
+        "multiTimeframeLogic": "Logica multi-timeframe",
+        "riskManagement": "Gestione del rischio",
+        "templatesAccess": "Accesso ai template",
+        "conversationThreads": "Thread di conversazione",
+        "scriptSavingManagement": "Salvataggio e gestione script",
+        "teamWorkspaces": "Aree di lavoro di team",
+        "backtestingPreview": "Backtesting e anteprima",
+        "codeExplanationDebugging": "Spiegazione codice e debugging",
+        "freeAiStrategyOptimizations": "Ottimizzazioni strategie IA gratuite",
+        "supportLevel": "Livello di supporto",
+        "dedicatedAccountManager": "Account manager dedicato",
+        "pineGenAiApiAccess": "Accesso completo API PineGen AI",
+        "limited": "Limitato",
+        "unlimited": "Illimitato",
+        "priorityUnlimited": "Priorità + Illimitato",
+        "bestPrioritySupport": "Miglior supporto prioritario"
+      }
+    },
+    "faqSection": {
+      "title": "FAQ",
+      "creditsAndReset": {
+        "question": "Cos'è un credito e come viene utilizzato?",
+        "answer": "In PineGen AI, i crediti sono unità di utilizzo mensili incluse nel tuo piano. Vengono scalati quando utilizzi le funzionalità AI della piattaforma, come la generazione, il perfezionamento o la spiegazione del codice Pine Script. Il numero di crediti ricevuti ogni mese dipende dal piano sottoscritto."
+      },
+      "freeTierAvailability": {
+        "question": "L'uso di PineGen AI è gratuito?",
+        "answer1": "Sì. PineGen AI offre un piano gratuito chiamato Basic.",
+        "answer2": "Il piano gratuito è pensato per gli utenti che iniziano a generare Pine Script tramite AI con PineGen AI. Include 5 crediti al mese, 1 thread di chat, il prompt builder, la cronologia dei crediti, backtesting e anteprima completi e un supporto limitato a bassa priorità.",
+        "answer3": "PineGen AI è gratuito, ma il piano base presenta limiti inferiori rispetto ai piani a pagamento come Pro, Business ed Enterprise.",
+        "answerWithoutEnterprise": "PineGen AI è gratuito, ma il piano gratuito prevede limiti inferiori rispetto ai piani a pagamento come Pro e Business."
+      },
+      "starterPlanDetails": {
+        "question": "Qual è la differenza principale tra il piano Gratuito e quello da $39 (Pro)?",
+        "answer1": "Il piano Gratuito è pensato per i principianti. Include 5 crediti al mese e solo 1 thread di chat, con funzionalità di base come prompt builder, backtesting e anteprima grafica dal vivo. È utile soprattutto per provare la piattaforma.",
+        "answer2": "Il piano Pro ($39/mese) è pensato per gli utenti attivi che desiderano utilizzare PineGen AI con costanza. Porta l'utilizzo a 50 crediti al mese e 5 thread di chat, aggiungendo funzioni importanti come la spiegazione e il debug del codice, il supporto prioritario e la possibilità di acquistare crediti extra.",
+        "answer3": "Il piano Free serve per testare e imparare, mentre il Pro è per la creazione regolare di strategie con maggiore flessibilità e limiti più elevati."
+      },
+      "differenceBetweenStarterAndBusinessPlan": {
+        "question": "Qual è la differenza principale tra i piani da $39 (Pro) e $99 (Business)?",
+        "answer1": "Il piano Pro è destinato a singoli trader e sviluppatori. Include 50 crediti al mese, consentendo un livello moderato di generazione e test di strategie. Avrai 5 thread di chat, spiegazione del codice e supporto prioritario. È l'ideale se costruisci strategie attivamente ma con un ritmo controllato.",
+        "answer2": "Il piano Business è pensato per flussi di lavoro più impegnativi. Aumenta la capacità a 200 crediti al mese e 20 thread di chat. Oltre a tutto ciò che è incluso nel Pro, offre supporto premium, rendendolo adatto a chi si affida alla piattaforma con frequenza quotidiana."
+      },
+      "differenceBetweenBusinessAndEnterprisePlan": {
+        "question": "Qual è la differenza tra i piani da $99 (Business) e $999 (Enterprise)?",
+        "answer1": "Il piano Business ($99/mese) è per professionisti e piccoli team che necessitano di un utilizzo elevato. Include 200 crediti al mese e 20 thread di chat. È adatto a chi genera e perfeziona strategie costantemente ad alto volume.",
+        "answer2": "Il piano Enterprise ($999/mese) è progettato per grandi team e operazioni su larga scala. Include tutto ciò che è presente nel Business, ma espande la capacità a 2500 crediti al mese e offre thread di chat illimitati, oltre al massimo livello di supporto prioritario e accesso completo alle API."
+      },
+      "planUpgradeProcess": {
+        "question": "Cosa succede se esaurisco i crediti?",
+        "answer1": "Se esaurisci i crediti, non potrai generare nuove strategie finché non avrai nuovamente crediti disponibili.",
+        "answer2": "Puoi attendere il ripristino dei crediti all'inizio del prossimo ciclo di fatturazione, aggiornare il tuo piano o acquistare crediti aggiuntivi (opzione disponibile per i piani a pagamento)."
+      },
+      "usageTracking": {
+        "question": "Come posso visualizzare la cronologia dei crediti?",
+        "answer": "Per visualizzare la cronologia, apri l'app e controlla la sezione 'Credit Usage' vicino alla casella del prompt. Puoi trovarla anche cliccando sull'icona del tuo profilo, andando su Impostazioni e selezionando 'Credit Usage'."
+      },
+      "enterprisePlanSuitability": {
+        "question": "A chi è rivolto il piano Enterprise?",
+        "answer": "Il piano Enterprise è per team o utenti ad alto volume che necessitano di limiti molto più alti e funzionalità avanzate come 2500 crediti al mese, thread illimitati, spazi di lavoro di squadra e accesso completo alle API."
+      },
+      "promptRefinement": {
+        "question": "Cos'è il prompt builder?",
+        "answer": "Il Prompt Builder è una funzione che ti aiuta a creare prompt migliori. Ti guida nella strutturazione della richiesta aiutandoti a definire condizioni di entrata, uscita, indicatori e gestione del rischio, rendendo più facile descrivere la strategia desiderata."
+      },
+      "advancedBacktesting": {
+        "question": "PineGen AI genera il codice più velocemente nel piano Enterprise?",
+        "answer1": "Tutti i piani di PineGen AI generano codice Pine Script di alta qualità. Tuttavia, il piano Enterprise offre la generazione più rapida e prioritaria.",
+        "answer2": "Mentre i piani Free, Pro e Business sono efficienti, gli utenti Enterprise hanno la massima priorità durante le ore di punta, con elaborazione e prestazioni accelerate."
+      },
+      "multiVariantGeneration": {
+        "question": "Cosa significa “generazione di strategie multi-variante”?",
+        "answer": "Significa che puoi generare più versioni della stessa idea di strategia, così da confrontare diverse varianti logiche invece di lavorare con un unico output. Questa funzione è disponibile solo nel piano Enterprise."
+      },
+      "aiAnalysis": {
+        "question": "In che modo il modello AI avanzato migliora la generazione di strategie?",
+        "answer": "Questa funzione è esclusiva del piano Enterprise. Utilizza un sistema AI più potente per comprendere l'idea della tua strategia con maggiore precisione e generare codice Pine Script più pulito e affidabile."
+      },
+      "priorityProcessing": {
+        "question": "Cos'è il Priority Compute e come aiuta nelle ore di punta?",
+        "answer": "Questa funzione (solo Enterprise) dà la priorità alle tue generazioni quando la domanda è elevata, riducendo i tempi di attesa quando molti utenti utilizzano la piattaforma contemporaneamente."
+      },
+      "apiAccess": {
+        "question": "Cosa posso fare con l'accesso completo alle API?",
+        "answer": "Puoi collegare PineGen AI alle tue app o sistemi e automatizzare la generazione di strategie utilizzando l'accesso completo alle API."
+      },
+      "strategyDiscovery": {
+        "question": "Cosa significa Real-Time Strategy Discovery?",
+        "answer": "Aiuta a generare strategie basate sulle condizioni attuali del mercato invece di fare affidamento solo su input statici. Questa funzione è disponibile solo nel piano Enterprise."
+      },
+      "backtestSpeed": {
+        "question": "In che modo la Multi-Source Intelligence migliora la qualità delle strategie?",
+        "answer1": "Migliora la qualità costruendo strategie partendo da più fonti di informazione anziché da un unico input, producendo risultati più informati e completi.",
+        "answer2": "Questa funzione è disponibile solo nel piano Enterprise e punta a rendere la strategia generata più pertinente e robusta rispetto al mercato reale."
+      },
+      "planDowngrade": {
+        "question": "Posso annullare il mio piano in qualsiasi momento?",
+        "answer": "Sì, puoi annullare l'abbonamento in qualsiasi momento. Una volta annullato, il piano rimarrà attivo fino alla fine del periodo di fatturazione corrente e non ti verrà addebitato alcun costo in seguito."
+      }
+    }
+  },
+  "Header": {
+    "aboutUs": "Chi Siamo",
+    "pricing": "Prezzi",
+    "manual": "Manuale",
+    "blogs": "Blog",
+    "resources": "Risorse",
+    "learnInDepth": "深入学习",
+    "support": "Supporto",
+    "help": "Aiuto",
+    "contactUs": "Contattaci",
+    "faq": "FAQ",
+    "language": "Lingua",
+    "login": "Accedi",
+    "getStarted": "Inizia",
+    "referrals": "Referral"
+  },
+  "Referrals": {
+    "hero": {
+      "title": "Programma referral PineGen AI",
+      "description": "Invita trader. Guadagna crediti PineGen AI gratuiti. Condividi il tuo link di referral con amici, community di trading o membri del team. Quando si uniscono a PineGen AI, verificano l'e-mail e iniziano a usare la piattaforma, guadagni automaticamente crediti bonus.",
+      "cta": "Ottieni il tuo link di referral",
+      "howItWorks": "Come funziona",
+      "alreadyHaveAccount": "Hai già un account?",
+      "loginDashboard": "Accedi per vedere la dashboard referral"
+    },
+    "howItWorks": {
+      "title": "Come funziona",
+      "steps": {
+        "step1": {
+          "title": "Passo 1: Accedi a PineGen AI",
+          "description": "Prendi il link alla tua pagina referral sul Web, Android, iPhone o iPad e condividilo via e-mail, social media o ovunque parli con i tuoi amici."
+        },
+        "step2": {
+          "title": "Passo 2: Condividi il tuo link di referral",
+          "description": "Invia il tuo link ad amici, gruppi di trading, community Discord, gruppi Telegram o chiunque voglia generare strategie Pine Script più velocemente."
+        },
+        "step3": {
+          "title": "Passo 3: Guadagna crediti gratuiti",
+          "description": "Quando il tuo referral si registra, verifica l'e-mail e inizia a usare PineGen AI, i crediti bonus vengono aggiunti automaticamente al tuo account."
+        }
+      }
+    },
+    "faq": {
+      "title": "FAQ del programma referral PineGen AI:",
+      "items": {
+        "q1": {
+          "question": "Come ottenere un link di referral?",
+          "answer": "Accedi a PineGen AI, apri la pagina Referral, crea il tuo account e copia il tuo link di referral unico. Puoi condividerlo con amici, community di trading o membri del team."
+        },
+        "q2": {
+          "question": "Come guadagno crediti?",
+          "answer": "Guadagni crediti quando qualcuno si unisce a PineGen AI usando il tuo link di referral, verifica l'e-mail e inizia a usare la piattaforma."
+        },
+        "q3": {
+          "question": "Quanti crediti posso guadagnare?",
+          "answer": "Puoi guadagnare crediti per registrazioni valide e ricompense extra quando gli utenti referenziati passano a Pro o Business."
+        },
+        "q4": {
+          "question": "Riceverò crediti se il mio referral usa un'e-mail diversa?",
+          "answer": "I crediti vengono assegnati solo quando il referral è collegato al tuo link o codice di referral durante la registrazione."
+        },
+        "q5": {
+          "question": "Quando vengono aggiunti i crediti al mio account?",
+          "answer": "I crediti vengono aggiunti automaticamente dopo che il referral è verificato, aggiornato o contrassegnato come valido."
+        },
+        "q6": {
+          "question": "Posso referenziare me stesso?",
+          "answer": "No. Auto-referral, account duplicati, registrazioni false e attività sospette non sono idonei per le ricompense."
+        },
+        "q7": {
+          "question": "Come posso monitorare i miei progressi?",
+          "answer": "Dopo la registrazione e l'accesso, puoi visualizzare una dashboard con tutte le metriche importanti, incluse conversazioni e crediti guadagnati in tempo reale."
+        }
+      }
+    },
+    "dashboard": {
+      "header": {
+        "dashboard": "Dashboard",
+        "backToApp": "Torna a PineGen AI"
+      },
+      "earnCard": {
+        "title": "Guadagna crediti PineGen AI gratuiti",
+        "shareLinkLabel": "Condividi il tuo link di referral",
+        "copy": "Copia",
+        "copied": "Copiato",
+        "emailInviteLabel": "Invia un invito via e-mail",
+        "emailPlaceholder": "E-mail",
+        "sendInvitation": "Invia invito",
+        "sending": "Invio in corso…",
+        "socialLabel": "Pubblica sui social media",
+        "socialHint": "Instagram e YouTube copiano il tuo link negli appunti.",
+        "shareOn": "Condividi su {platform}",
+        "inviteErrorEmpty": "Inserisci un indirizzo e-mail.",
+        "inviteErrorGeneric": "Invio dell'invito non riuscito.",
+        "inviteSuccess": "Invito inviato con successo."
+      },
+      "yourReferrals": "I tuoi referral",
+      "credits": {
+        "total": "Crediti referral totali",
+        "available": "Crediti disponibili",
+        "pending": "Crediti in sospeso",
+        "withdraw": "Preleva"
+      },
+      "statsCard": {
+        "title": "Statistiche referral",
+        "linkClicks": "Clic sul link",
+        "signups": "Registrazioni",
+        "verifiedUsers": "Utenti verificati",
+        "proReferrals": "Referral Pro",
+        "businessReferrals": "Referral Business",
+        "creditsEarned": "Crediti guadagnati"
+      },
+      "usersTable": {
+        "title": "Tabella utenti referral",
+        "empty": "Nessun utente referenziato ancora. Condividi il tuo link per iniziare.",
+        "user": "Utente",
+        "plan": "Piano",
+        "status": "Stato",
+        "reward": "Ricompensa",
+        "rewardCredits": "{count} crediti"
+      },
+      "seeMore": "Vedi di più",
+      "seeLess": "Vedi di meno",
+      "status": {
+        "paid": "Pagato",
+        "pending": "In sospeso",
+        "rejected": "Rifiutato"
+      },
+      "plans": {
+        "hobby": "Gratuito",
+        "pro": "Pro",
+        "business": "Business"
+      },
+      "loadError": "Impossibile caricare i dati referral. Aggiorna la pagina.",
+      "sessionExpired": "La sessione è scaduta. Accedi di nuovo per visualizzare la dashboard referral.",
+      "sessionExpiredSignIn": "Accedi",
+      "usersLoadWarning": "Impossibile caricare l'elenco referral. Statistiche e link restano disponibili.",
+      "usersPageError": "Impossibile caricare questa pagina. Viene mostrata l'ultima pagina caricata.",
+      "usersLoading": "Caricamento referral",
+      "pagination": {
+        "previous": "Precedente",
+        "next": "Successivo",
+        "page": "Pagina {page} di {totalPages}"
+      },
+      "menu": {
+        "upgradePlan": "Aggiorna piano",
+        "help": "Aiuto",
+        "helpCenter": "Centro assistenza",
+        "termsOfService": "Termini di servizio",
+        "privacyPolicy": "Informativa sulla privacy",
+        "logout": "Esci"
+      },
+      "signOut": {
+        "title": "Uscire dalla sezione affiliati?",
+        "description": "Sei sicuro di voler uscire dalla sezione affiliati? Puoi accedere di nuovo in qualsiasi momento per accedere alla dashboard referral e alle ricompense.",
+        "stay": "No, resta qui",
+        "confirm": "Sì, annulla",
+        "signingOut": "Uscita in corso…",
+        "close": "Chiudi"
+      }
+    }
+  },
+  "Footer": {
+    "tagline": "Editor e Generatore di Codice Pine Script",
+    "taglineSecondary": "Nessuna Programmazione Richiesta",
+    "followUs": "Seguici",
+    "quickLinks": "Collegamenti Rapidi",
+    "home": "Home",
+    "pricing": "Prezzi",
+    "manual": "Manuale",
+    "faq": "FAQ",
+    "aboutUs": "Chi Siamo",
+    "contactUs": "Contattaci",
+    "systemStatus": "Stato del Sistema",
+    "blogs": "Blog",
+    "resources": "Risorse",
+    "support": "Supporto",
+    "helpCenter": "Centro Assistenza",
+    "privacyPolicy": "Informativa sulla Privacy",
+    "refundPolicy": "Politica di Rimborso",
+    "termsOfService": "Termini di Servizio",
+    "copyright": "©{year} PineGen AI. Tutti i Diritti Riservati",
+    "productInfo": "Prodotto di Ranga Technologies (Pvt) Ltd",
+    "siteMap": "Mappa del sito"
+  },
+  "Contact": {
+    "hero": {
+      "title": "Contattaci",
+      "subtitle": "Hai un problema con PineGen AI? Chatta con noi 24/7 e ti aiuteremo a risolverlo."
+    },
+    "getInTouch": {
+      "title": "Mettiti in contatto",
+      "subtitle": "Raccontaci in poche righe di cosa hai bisogno e il nostro team ti risponderà al più presto."
+    },
+    "cards": {
+      "email": {
+        "label": "Scrivici una e‑mail",
+        "description": "Contatta il nostro team in qualsiasi momento per domande su prodotto, fatturazione o supporto.",
+        "email": "pinescriptsai@gmail.com"
+      },
+      "meeting": {
+        "label": "Prenota un incontro 1:1",
+        "timeRange": "09:00 – 17:00 (GMT +5:30)",
+        "days": "Da lunedì a venerdì",
+        "button": "Pianifica incontro"
+      }
+    },
+    "form": {
+      "sectionLabel": "Hai qualche domanda?",
+      "title": "Inviaci un messaggio",
+      "firstName": "Nome",
+      "lastName": "Cognome",
+      "email": "E‑mail",
+      "phone": "Numero di telefono",
+      "subject": "Oggetto",
+      "message": "Messaggio",
+      "placeholder": {
+        "firstName": "Nome",
+        "lastName": "Cognome",
+        "email": "La tua e‑mail",
+        "phone": "Il tuo numero (opzionale)",
+        "subject": "Di cosa si tratta?",
+        "message": "Scrivi il tuo messaggio..."
+      },
+      "button": "Invia messaggio",
+      "sending": "Invio in corso...",
+      "requiredError": "Compila tutti i campi obbligatori.",
+      "success": "Messaggio ricevuto con successo!"
+    },
+    "follow": {
+      "title": "Seguici",
+      "titlePart1": "Segui",
+      "titlePart2": "ci",
+      "subtitle": "Rimani aggiornato e ispirato!"
+    },
+    "booking": {
+      "title": "Prenota un incontro",
+      "subtitle": "Compila i dettagli qui sotto per prenotare un incontro 1:1",
+      "name": "Nome completo",
+      "email": "Email",
+      "date": "Data",
+      "time": "Ora",
+      "message": "Messaggio (Opzionale)",
+      "placeholder": {
+        "name": "Inserisci il tuo nome completo",
+        "email": "Inserisci la tua email",
+        "message": "Qualsiasi informazione aggiuntiva sull'incontro"
+      },
+      "submit": "Prenota incontro",
+      "cancel": "Annulla",
+      "processing": "Elaborazione...",
+      "success": "Incontro programmato con successo! Riceverai un'email di conferma.",
+      "validationError": "Si prega di compilare tutti i campi obbligatori.",
+      "pastDateError": "Si prega di selezionare una data e un'ora future."
+    }
+  },
+  "AboutUs": {
+    "hero": {
+      "title": "Chi Siamo",
+      "titleHighlight": "PineGen AI",
+      "description": "PineGen AI è una piattaforma specializzata alimentata dall'IA progettata per automatizzare la creazione di strategie TradingView Pine Script",
+      "getStarted": "Inizia"
+    },
+    "ourStory": {
+      "title": "La Nostra Storia",
+      "beginning": {
+        "title": "Inizio",
+        "description": "Oltre otto anni fa, PineGen AI non è iniziato come un'azienda, ma come una routine di trading quotidiana.\n\nUn trader al dettaglio solitario passava ore a calcolare manualmente gli indicatori tecnici, analizzare i grafici in Excel e gestire le operazioni con disciplina e concentrazione. L'approccio funzionava ma era lento, ripetitivo e limitato dall'esecuzione manuale."
+      },
+      "discovery": {
+        "title": "Scoperta",
+        "description": "Quella ricerca di efficienza ha portato alla scoperta di Pine Script, il linguaggio di scripting di TradingView per costruire indicatori e strategie personalizzati.\n\nCon un background in programmazione, deep learning e sperimentazione sul Natural Language Processing, padroneggiare Pine Script è arrivato rapidamente. L'impatto sullo sviluppo di strategie TradingView e sul backtesting è stato immediato."
+      },
+      "challenge": {
+        "title": "Sfida",
+        "description": "Con l'evoluzione degli strumenti IA, è emersa una nuova domanda: L'intelligenza artificiale potrebbe generare in modo affidabile Pine Script?\n\nLa risposta, all'epoca, era no. I modelli IA generici producevano ripetutamente Pine Script rotto o inutilizzabile a causa del modello di esecuzione chiuso di TradingView, delle regole di sintassi rigorose e del comportamento specifico per versione."
+      },
+      "solution": {
+        "title": "Soluzione",
+        "description": "La soluzione non era un altro strumento IA generico. Ha richiesto anni di ricerca, test, iterazione e fallimenti nell'addestramento di modelli specificamente per la generazione, validazione ed esecuzione di Pine Script con IA.\n\nOgni miglioramento lo ha avvicinato a una piattaforma che non si limitava a generare codice, ma generava Pine Script corretto, utilizzabile e pronto per TradingView."
+      }
+    },
+    "visionMission": {
+      "vision": {
+        "title": "La Nostra Visione",
+        "description": "Dotare ogni trader dell'IA più affidabile, accurata e affidabile per lo sviluppo Pine Script"
+      },
+      "mission": {
+        "title": "La Nostra Missione",
+        "description": "La nostra missione è evolvere continuamente la nostra tecnologia utilizzando i più recenti progressi dell'IA, mettendo i clienti al centro di ogni miglioramento."
+      }
+    }
+  },
+  "PromptInput": {
+    "placeholder": "Chiedi qualsiasi cosa a PineGen...",
+    "placeholderGenerate": "Digita qui la tua idea di trading...",
+    "placeholderLoading": "Digita la tua prossima idea durante l'elaborazione...",
+    "collapsedText": "Chiedi a PineGen...",
+    "showcaseTexts": {
+      "rsiDivergence": "Crea una strategia di divergenza RSI...",
+      "movingAverage": "Costruisci un sistema di crossover della media mobile...",
+      "volumeBreakout": "Progetta un rilevatore di breakout del volume...",
+      "trendFollowing": "Crea un indicatore di seguito del trend...",
+      "volatilityStrategy": "Genera una strategia di trading della volatilità..."
+    }
+  },
+  "Manual": {
+    "header": {
+      "title": "Manuale",
+      "subtitle": "Tutto ciò di cui hai bisogno per configurare il tuo account e utilizzare PineGen AI con sicurezza"
+    },
+    "sidebar": {
+      "title": "Manuale",
+      "gettingStarted": "Per iniziare",
+      "welcome": "Benvenuto in PineGen AI",
+      "createAccount": "Come creare un account in PineGen AI",
+      "emailVerification": "Problemi relativi alla verifica dell'email",
+      "loginIssues": "Problemi di accesso",
+      "coreWorkflow": "Utilizzo di PineGen AI (Flusso di lavoro principale)",
+      "goodPrompt": "Come scrivere un buon prompt",
+      "longPrompts": "Migliori modi per inserire prompt lunghi",
+      "chatMemory": "Memoria di continuazione chat",
+      "manageThreads": "Come gestire i thread in PineGen AI?",
+      "promptBuilder": "Come usare il generatore di prompt (Guida passo-passo)",
+      "exportSharing": "Esportazione, condivisione e distribuzione del codice Pine Script",
+      "settingsAccount": "Impostazioni e gestione account",
+      "firstProject": "Come creare un progetto in PineGen AI",
+      "keyFeatures": "Caratteristiche principali in PineGen AI",
+      "enterPrompt": "Inserisci il tuo prompt di strategia di trading",
+      "scriptGeneration": "Output di generazione script AI",
+      "debugging": "Debug semplificato",
+      "saveScripts": "Salva e gestisci i tuoi script",
+      "creditsBilling": "Crediti, limiti e fatturazione",
+      "howCreditsWork": "Come funzionano i crediti?",
+      "billingFAQ": "FAQ fatturazione (pagamento fallito, fattura, nota politica rimborsi)",
+      "pricingOverview": "Piani tariffari e crediti",
+      "whyChoose": "Perché i trader scelgono PineGen AI",
+      "support": "Supporto",
+      "supportItem": "Supporto",
+      "troubleshootingHub": "Centro risoluzione problemi (Problemi più comuni)"
+    },
+    "content": {
+      "welcome": {
+        "title": "Benvenuto in PineGen AI",
+        "description": "PineGen AI è uno spazio di lavoro alimentato dall'IA per trasformare rapidamente le idee di trading in codice Pine Script pronto per TradingView. Descrivi ciò che vuoi (strategia/indicatore/avvisi) e PineGen genera script puliti che puoi copiare in TradingView e testare.",
+        "whatIs": {
+          "title": "Cos'è PineGen AI?",
+          "description1": "PineGen AI è una piattaforma alimentata dall'IA che aiuta i trader a trasformare le idee di trading in codice Pine Script pronto per TradingView per trader di tutti i livelli.",
+          "description2": "Condividi la tua idea di trading (una strategia, indicatore o alert) e PineGen AI genera Pine Script pulito e pronto per TradingView che puoi copiare in TradingView per testare, perfezionare e iterare."
+        },
+        "whatDoes": {
+          "title": "Come PineGen AI aiuta",
+          "subtitle": "Con PineGen AI, puoi:",
+          "generate": "Generare",
+          "generateDesc": "nuove strategie/indicatori Pine Script da regole in linguaggio naturale PineGen AI",
+          "fix": "Riparare / debuggare",
+          "fixDesc": "script esistenti quando TradingView genera errori di compilazione (incolla errore + codice, ottieni una versione riparata) PineGen AI",
+          "explain": "Spiegare",
+          "explainDesc": "script (comprendere ingressi/uscite, filtri, rischi di repaint, ecc.)",
+          "chat": "Chat e Chiedere",
+          "chatDesc": "domande relative a pinescript o all'app in generale"
+        },
+        "whoItsFor": {
+          "title": "Per chi è",
+          "beginners": {
+            "title": "Principianti",
+            "description": "Se non conosci ancora Pine Script, puoi comunque creare strategie usando la tua lingua per descrivere la tua logica di trading. PineGen AI la trasforma in Pine Script pronto per TradingView che puoi copiare in TradingView per testare. Il backtesting è già disponibile in PineGen AI."
+          },
+          "advanced": {
+            "title": "Utenti avanzati",
+            "description": "Se programmi già, PineGen AI ti aiuta a prototipare più velocemente, correggere errori e generare codice modulare che puoi personalizzare ed estendere."
+          }
+        },
+        "supportedVersions": {
+          "title": "Versioni Pine supportate",
+          "intro": "Le versioni Pine Script sono controllate dall'intestazione all'inizio del tuo script, come //@version=6.",
+          "v6": {
+            "title": "v6 (consigliata/più recente):",
+            "description": "PineGen AI descrive la generazione di codice Pine Script v6 e il \"supporto nativo\" per le funzionalità v6."
+          },
+          "v5v4": {
+            "title": "v5 / v4 (legacy):",
+            "description": "Molti script esistenti sono ancora in v5/v4. Se stai lavorando con codice più vecchio, potresti dover migrare. TradingView fornisce guide di migrazione ufficiali (ad esempio, v5 → v6).",
+            "descriptionLink": "TradingView",
+            "linkUrl": "https://www.tradingview.com"
+          },
+          "takeaway": {
+            "title": "Conclusione pratica:",
+            "description": "Usa v6 per nuovi progetti a meno che non hai un motivo per rimanere su v5/v4 (compatibilità con script/librerie più vecchi). Testa sempre in TradingView dopo la generazione."
+          }
+        }
+      },
+      "createAccount": {
+        "title": "Come creare un account in PineGen AI",
+        "intro": {
+          "paragraph1": "PineGen AI è una piattaforma AI per script Pine progettata per aiutarti a creare script TradingView più velocemente, sia che tu abbia bisogno di una strategia Pine Script o di aiuto per il debug del codice Pine Script esistente.",
+          "paragraph2": "Una volta creato il tuo account, sarai in grado di generare codice con il generatore AI Pine Script ed esportare script per Pine Script TradingView.",
+          "paragraph3": "Puoi creare un account in pochi minuti. Dopo la registrazione, sbloccherai funzionalità come il generatore di codice Pine Script e strumenti per perfezionare o riparare il codice, tutto all'interno di un unico strumento AI Pine Script."
+        },
+        "beforeYouStart": {
+          "title": "Prima di iniziare (Lista di controllo rapida)",
+          "item1": "Un indirizzo email funzionante a cui puoi accedere (per la verifica)",
+          "item2": "Una password forte (o usa l'accesso Google se disponibile)",
+          "item3": "Un browser moderno (consigliati Chrome, Edge o Firefox)"
+        },
+        "step1": {
+          "title": "",
+          "item1": "Apri il tuo browser web.",
+          "item2": "Vai al sito web PineGen AI.",
+          "item3": "Clicca su Accedi o Inizia"
+        },
+        "step2": {
+          "title": "Passo 2: Scegli il tuo metodo di registrazione",
+          "intro": "Di solito vedrai una (o entrambe) di queste opzioni:",
+          "optionA": {
+            "title": "Opzione A - Registrati con Email",
+            "item1Before": "Inserisci il tuo ",
+            "item1Bold": "indirizzo email",
+            "item1After": ".",
+            "item2Before": "Crea una ",
+            "item2Bold": "password",
+            "item2After": ".",
+            "item3": "Clicca su Crea Account."
+          },
+          "optionB": {
+            "title": "Opzione B - Continua con Google",
+            "item1Before": "Clicca su ",
+            "item1Bold": "Continua con Google",
+            "item1After": ".",
+            "item2": "Seleziona il tuo account Google.",
+            "item3": "Concedi il permesso per accedere."
+          }
+        },
+        "step3": {
+          "title": "Passo 3: Verifica la tua Email",
+          "item1": "Controlla la tua casella di posta per un'email di verifica da PineGen AI.",
+          "item2Before": "Clicca su ",
+          "item2Bold": "Verifica Email",
+          "item2After": " in quel messaggio.",
+          "item3": "Torna a PineGen AI e accedi.",
+          "cantFind": {
+            "title": "Se non trovi l'email:",
+            "item1Before": "Controlla ",
+            "item1Bold": "Spam / Promozioni",
+            "item1After": "",
+            "item2Before": "Cerca nella tua casella di posta \"",
+            "item2Bold": "PineGen",
+            "item2Middle": "\" o \"",
+            "item2Bold2": "verification",
+            "item2After": "\"",
+            "item3Before": "Aspetta un minuto e clicca su ",
+            "item3Bold": "Invia di nuovo Email",
+            "item3After": ""
+          }
+        },
+        "step4": {
+          "title": "Passo 4: Seleziona il tuo piano (Gratuito o a Pagamento)",
+          "item1": "Dopo la verifica, sarai reindirizzato alla pagina dei prezzi PineGen AI.",
+          "item2Intro": "A seconda di ciò che è disponibile su PineGen AI:",
+          "item2Sub1Before": "Puoi iniziare subito con un ",
+          "item2Sub1Bold": "pine script ai gratuito (piano Basic)",
+          "item2Sub1After": " (crediti/funzionalità limitati)",
+          "item2Sub2": "Oppure puoi scegliere un piano a pagamento (Pro o Business) per limiti più alti e più generazioni",
+          "conclusion": "Una volta dentro, puoi iniziare a generare codice pine script ai per TradingView e iterare rapidamente."
+        },
+        "step5": {
+          "title": "Passo 5: Completa la configurazione iniziale del tuo account",
+          "intro": "Dopo l'accesso, esegui queste impostazioni rapide:",
+          "item1": "Imposta il nome del tuo Profilo (opzionale)",
+          "item2": "Rivedi la sezione utilizzo/crediti in modo da comprendere i limiti di generazione"
+        },
+        "step6": {
+          "title": "Passo 6: Completa la configurazione iniziale del tuo account",
+          "introBefore": "",
+          "introBold": "Dopo l'accesso, esegui queste impostazioni rapide:",
+          "introAfter": "",
+          "item1": "Imposta il nome del tuo Profilo (opzionale)",
+          "item2": "Rivedi la sezione utilizzo/crediti in modo da comprendere i limiti di generazione"
+        }
+      },
+      "emailVerification": {
+        "title": "Problemi di verifica email e soluzioni ",
+        "intro": {
+          "paragraph1Before": "La verifica dell'email è un passaggio di sicurezza che conferma che possiedi l'indirizzo email utilizzato per creare il tuo account PineGen AI. Aiuta anche a proteggere il tuo account e garantisce che tu possa ricevere messaggi importanti (come reset password, aggiornamenti del supporto) durante l'utilizzo di PineGen AI come generatore AI ",
+          "paragraph1Bold": "Pine Script",
+          "paragraph1After": ".",
+          "paragraph2": "Di seguito sono riportati i problemi più comuni di verifica email e come risolverli."
+        },
+        "section1": {
+          "title": "1) Processo di verifica email (Passo-passo)",
+          "step1Before": "",
+          "step1Bold": "Registrati",
+          "step1After": " su PineGen AI usando la tua email.",
+          "step2Before": "PineGen AI invia un'email di ",
+          "step2Bold": "verifica",
+          "step2After": " alla tua casella di posta.",
+          "step3Before": "Apri l'email e clicca sul pulsante/link ",
+          "step3Bold": "Verifica Email",
+          "step3After": ".",
+          "step4Before": "Dopo la verifica riuscita, torna a PineGen AI e ",
+          "step4Bold": "accedi",
+          "step4After": ".",
+          "step5": "Ora puoi accedere alle funzionalità disponibili gratuitamente"
+        },
+        "section2": {
+          "title": "2) Email di verifica non ricevuta (Soluzioni)",
+          "intro": "Se non ricevi l'email di verifica entro pochi minuti, prova le soluzioni seguenti in ordine.",
+          "optionA": {
+            "title": "A) Controlla le cartelle corrette",
+            "item1Before": "",
+            "item1Bold": "Spam / Posta indesiderata",
+            "item1After": "",
+            "item2Before": "",
+            "item2Bold": "Promozioni / Aggiornamenti",
+            "item2After": " (specialmente Gmail)",
+            "item3Before": "Cerca nella tua casella di posta: \"",
+            "item3Bold1": "PineGen",
+            "item3Middle": "\", \"",
+            "item3Bold2": "verification",
+            "item3Middle2": "\" o \"",
+            "item3Bold3": "confirm email",
+            "item3After": "\""
+          },
+          "optionB": {
+            "title": "B) Reinvia l'email",
+            "item1Before": "Clicca su ",
+            "item1Bold": "Continua con Google",
+            "item1After": ".",
+            "item2": "Seleziona il tuo account Google.",
+            "item3": "Concedi l'autorizzazione per accedere."
+          },
+          "optionC": {
+            "title": "C) Assicurati che la tua email sia stata digitata correttamente",
+            "item1Before": "Un piccolo errore di battitura (come ",
+            "item1Con": ".con",
+            "item1Middle": " invece di ",
+            "item1Com": ".com",
+            "item1After": ") impedirà la consegna.",
+            "item2Before": "Se noti un errore, segui la sezione ",
+            "item2Bold": "Email errata",
+            "item2After": " qui sotto."
+          },
+          "optionD": {
+            "title": "D) Disabilita i blocchi pubblicitari / strumenti di privacy",
+            "intro": "Alcune estensioni possono bloccare popup o azioni di reindirizzamento dopo aver cliccato su un link di verifica.",
+            "item1Before": "Disabilita temporaneamente ",
+            "item1Bold": "AdBlock / uBlock / Brave Shields",
+            "item1After": "",
+            "item2": "Poi clicca su reinvia link di verifica e riprova"
+          },
+          "optionE": {
+            "title": "E) Prova la finestra Incognito / Privata",
+            "item1Before": "Apri PineGen AI in modalità ",
+            "item1Bold": "Incognito / Privata",
+            "item1After": "",
+            "item2Before": "Accedi e clicca su ",
+            "item2Bold": "Reinvia",
+            "item2After": "",
+            "item3": "Apri l'email di verifica e clicca di nuovo sul link"
+          },
+          "optionF": {
+            "title": "F) Se nulla funziona, invia un messaggio direttamente al supporto clienti indicando il tuo problema insieme all'indirizzo email",
+            "description": ""
+          }
+        },
+        "section3": {
+          "title": "3) Email errata (Cosa fare)",
+          "intro": "Se ti sei registrato con un indirizzo email errato (errore di battitura o casella di posta errata), non riceverai l'email di verifica.",
+          "whatToDo": "Cosa dovresti fare:",
+          "solution": "Crea un nuovo account",
+          "step1": "Esci da PineGen AI",
+          "step2": "Crea un nuovo account usando l'email corretta",
+          "step3": "Verifica usando la nuova email"
+        }
+      },
+      "loginIssues": {
+        "title": "Problemi di accesso",
+        "intro": "Se non riesci ad accedere a PineGen AI, di solito è causato da una password errata, un'email non verificata, troppi tentativi falliti o un problema del browser/estensione. Le soluzioni seguenti ti aiuteranno a riottenere rapidamente l'accesso in modo da poter continuare a utilizzare PineGen AI.",
+        "section1": {
+          "title": "1) Password dimenticata / Reset password (Passo-passo)",
+          "optionA": {
+            "title": "A) Avvia il reset",
+            "item1": "Vai alla pagina di accesso in PineGen AI.",
+            "item2": "Inserisci l'email che hai usato per creare l'account.",
+            "item3": "Clicca su Password dimenticata?",
+            "item4": "Sarai portato a una nuova scheda per inserire l'OTP"
+          },
+          "optionB": {
+            "title": "B) Apri l'email di reset",
+            "item1": "Controlla la tua casella di posta per l'OTP nell'email di reset.",
+            "item2": "Se non lo vedi, controlla Spam/Posta indesiderata/Promozioni.",
+            "item3": "Digita l'OTP nello schermo indicato"
+          },
+          "optionC": {
+            "title": "C) Crea una nuova password",
+            "item1": "Inserisci una nuova password forte (la password deve essere lunga almeno 8 caratteri, contenere almeno una lettera maiuscola, un carattere speciale e un numero.).",
+            "item2": "Salva/conferma la nuova password.",
+            "item3": "Torna a PineGen AI e accedi con la nuova password."
+          }
+        },
+        "section2": {
+          "title": "2) Email di reset password non ricevuta (Soluzioni)",
+          "intro": "Se l'email di reset non arriva entro pochi minuti:",
+          "item1Before": "Controlla ",
+          "item1Bold": "Spam/Posta indesiderata/Promozioni",
+          "item1After": "",
+          "item2Before": "Cerca nella casella di posta \"",
+          "item2Bold1": "PineGen",
+          "item2Middle": "\" o \"",
+          "item2Bold2": "Password Reset",
+          "item2After": "\"",
+          "item3": "Assicurati di aver inserito l'email corretta (nessun errore di ortografia)",
+          "item4": "Prova Reinvia",
+          "item5": "Riprova usando la modalità Incognito/Privata",
+          "item6": "Disabilita temporaneamente i blocchi pubblicitari o le estensioni di privacy (alcuni bloccano i reindirizzamenti)"
+        },
+        "section3": {
+          "title": "3) Accesso bloccato / Troppi tentativi (Tentativi bloccati)",
+          "intro": "Se inserisci la password errata più volte, il sistema potrebbe temporaneamente bloccare i tentativi di accesso per proteggere il tuo account.",
+          "whatToDo": "Cosa fare:",
+          "step1": "Aspetta un breve periodo e riprova (questo è di solito temporaneo).",
+          "step2": "Assicurati:",
+          "step2Check1": "Caps Lock è spento",
+          "step2Check2": "Stai usando l'email corretta",
+          "step2Check3": "Non stai copiando spazi extra prima/dopo la password",
+          "step3": "Se sei ancora bloccato, usa Password dimenticata per resettare l'accesso."
+        },
+        "section4": {
+          "title": "4) Email o password errata",
+          "optionA": {
+            "title": "A) Ti sei registrato con Google ma stai provando l'accesso con password",
+            "descriptionBefore": "Se hai usato ",
+            "descriptionBold": "Continua con Google",
+            "descriptionAfter": ", potresti non avere una password impostata.",
+            "item1Before": "Usa di nuovo ",
+            "item1Bold": "Continua con Google",
+            "item1After": " nella pagina di accesso"
+          },
+          "optionB": {
+            "title": "B) L'email non è verificata",
+            "item1": "Vai alla tua email e completa la verifica",
+            "item2": "Oppure richiedi una nuova email di verifica (vedi la sezione Verifica email)"
+          },
+          "optionC": {
+            "title": "C) Stai usando un'email diversa da quella usata per la registrazione",
+            "description": "Prova a cercare nella tua casella di posta l'email di registrazione originale di PineGen AI per confermare quale indirizzo hai usato."
+          }
+        },
+        "section5": {
+          "title": "5) Problemi del browser / Estensioni (Il pulsante di accesso non funziona)",
+          "intro": "A volte il processo di accesso è bloccato dalle estensioni del browser.",
+          "checklist": "Prova questa checklist:",
+          "item1": "Disabilita AdBlock/uBlock, blocchi di privacy o blocchi di script",
+          "item2": "Spegni temporaneamente \"blocca cookie di terze parti\" (se abilitato)",
+          "item3": "Usa la modalità Incognito/Privata",
+          "item4": "Cancella i cookie del sito per PineGen AI e riprova",
+          "item5": "Prova un altro browser"
+        },
+        "section6": {
+          "title": "6) Quando contattare il supporto",
+          "contactSupportIf": "Contatta il supporto se:",
+          "item1": "Non hai più accesso all'email usata per l'account",
+          "item2": "Hai pagato per un piano ma non puoi accedere al tuo abbonamento",
+          "item3": "Le email di reset password e le email di verifica non arrivano mai (anche dopo aver provato le soluzioni)",
+          "include": "Includi:",
+          "includeItem1": "L'indirizzo email del tuo account",
+          "includeItem2": "Una breve descrizione del problema (reset password, verifica, tentativi bloccati)."
+        }
+      },
+      "firstProject": {
+        "title": "Come creare un progetto in PineGen AI",
+        "description": "Segui questi passaggi per creare il tuo primo progetto in PineGen AI:",
+        "steps": {
+          "title": "Passaggi:",
+          "step1Bold": "Accedi",
+          "step1After": " a PineGen AI",
+          "step2Bold": "Crea un nuovo thread",
+          "step2After": " (un thread = un progetto)",
+          "step3": "Scrivi il tuo prompt (o usa Prompt Builder)",
+          "step4": "PineGen AI genererà un codice validato con anteprima live del grafico e riepilogo del backtesting.",
+          "step5": "Copia semplicemente il codice dal pulsante copia e incollalo in TradingView."
+        }
+      },
+      "keyFeatures": {
+        "title": "Funzionalità chiave in PineGen AI",
+        "description": "Le funzionalità comunemente utilizzate includono:",
+        "list": {
+          "title": "Funzionalità:",
+          "promptToCode": "Generazione da prompt a codice",
+          "promptToCodeDesc": "Generazione codice istantanea, compilazione e validazione codice in tempo reale e perfezionamento iterativo",
+          "explainMode": "Modalità spiegazione",
+          "explainModeDesc": "comprendere cosa fa il codice",
+          "backtesting": "Backtesting e anteprima del grafico di trading",
+          "backtestingDesc": "Testa le tue strategie con dati di mercato reali",
+          "chatMemory": "Memoria di continuazione chat",
+          "chatMemoryDesc": "Mantiene il contesto tra le conversazioni",
+          "threads": "Thread",
+          "threadsDesc": "per organizzare i progetti.",
+          "scriptSaving": "Salvataggio e gestione script",
+          "scriptSavingDesc": "Salva e organizza i tuoi script generati"
+        }
+      },
+      "enterPrompt": {
+        "title": "Enter Your Trading Strategy Prompt",
+        "description": "Inside your dashboard, you'll see a large prompt box. This is where you enter your trading idea in natural language - no Pine Script coding needed.",
+        "examples": {
+          "title": "Example Prompts:",
+          "example1": "\"Buy when 50 EMA crosses above 200 EMA and RSI is below 30\"",
+          "example2": "\"Short when MACD crosses down and volume is decreasing\""
+        },
+        "generate": "Click Generate, and the AI will instantly convert your idea into clean, ready-to-use Pine Script code.",
+        "tips": {
+          "title": "Tips for Better Results:",
+          "tip1": "Specify indicators and entry/exit conditions",
+          "tip2": "Mention timeframes (e.g., \"on 15-minute chart\")",
+          "tip3": "Include Stop Loss / Take Profit logic if needed"
+        }
+      },
+      "scriptGeneration": {
+        "title": "AI Script Generation Output",
+        "description": "After clicking Generate, the AI returns your TradingView-compatible Pine Script:",
+        "feature1": "Fully formatted Pine Script v6",
+        "feature2": "Inline comments for clarity",
+        "feature3": "Clean code viewer for readability",
+        "feature4": "Easily copy or regenerate the script"
+      },
+      "debugging": {
+        "title": "Debugging Made Simple",
+        "description": "While our AI engine minimizes errors, strategy complexity can occasionally require tweaks:",
+        "tip1": "Use inline comments to understand structure",
+        "tip2": "Most issues are small and easy to adjust",
+        "tip3": "Test directly in TradingView's Pine Editor",
+        "note": "We also pre-debug each script in our backend, so you get clean, bug-free Pine Script as often as possible."
+      },
+      "saveScripts": {
+        "title": "Save & Manage Your Scripts (Pro & Business Plans)",
+        "description": "Pro and Business users can save, organize, and revisit past scripts:",
+        "step1": "Click Save Script after generation",
+        "step2": "Add a name and tag for easy organization",
+        "step3": "Access saved scripts anytime for editing or regeneration",
+        "note": "Build a full library of trading strategies powered by AI and Pine Script automation."
+      },
+      "pricingOverview": {
+        "title": "Piani tariffari e crediti",
+        "description": "Dal confronto dei prezzi di <link>PineGen AI</link>, le opzioni mensili e annuali sono mostrate come segue:",
+        "linkUrl": "https://www.pinegen.ai/pricing",
+        "monthlyTitle": "Mensile",
+        "yearlyTitle": "Annuale",
+        "yearlyNote": "(Abbonamenti annuali con sconto del 20%)",
+        "monthlyBasic": "Base: 0 $/mese, 5 crediti/mese, 1 thread",
+        "monthlyPro": "Pro: 39 $/mese, 50 crediti/mese, 5 thread",
+        "monthlyBusiness": "Business: 99 $/mese, 200 crediti/mese, 20 thread",
+        "yearlyBasic": "Base: 0 $/mese, 5 crediti/mese, 1 thread",
+        "yearlyPro": "Pro: 375 $ fatturati annualmente, 50 crediti/mese, 5 thread",
+        "yearlyBusiness": "Business: 951 $ fatturati annualmente, 200 crediti/mese, 20 thread",
+        "basic": {
+          "title": "Base",
+          "price": "$0/mese",
+          "credits": "5 crediti/mese",
+          "threads": "1 thread"
+        },
+        "pro": {
+          "title": "Pro",
+          "price": "$39/mese",
+          "credits": "50 crediti/mese",
+          "threads": "5 thread"
+        },
+        "business": {
+          "title": "Business",
+          "price": "$99/mese",
+          "credits": "200 crediti/mese",
+          "threads": "20 thread"
+        }
+      },
+      "whyChoose": {
+        "title": "Perché i trader scelgono Pinegen AI",
+        "description1Before": "Pinegen AI colma il divario tra un semplice generatore e un editor di codice professionale. Permette ai principianti di creare strategie senza programmare, mentre aiuta i trader avanzati a ",
+        "description1Bold": "riparare e ottimizzare",
+        "description1After": " script complessi in pochi secondi.",
+        "description2Before": "Che tu stia creando una semplice strategia RSI o una complessa strategia multi-timeframe, Pinegen AI garantisce che il tuo codice sia formattato perfettamente per ",
+        "description2Bold": "TradingView",
+        "description2After": "."
+      },
+      "support": {
+        "title": "Supporto",
+        "intro": "Questa sezione spiega come contattare efficacemente il supporto, come segnalare bug in modo che il team possa riprodurli rapidamente e come inviare richieste di funzionalità in modo chiaro.",
+        "reportBug": {
+          "title": "Come Segnalare Correttamente un Bug (Cosa Includere)",
+          "description": "Un buon report di bug risponde a tre cose:",
+          "item1": "Cosa hai fatto (passaggi)",
+          "item2": "Cosa ti aspettavi",
+          "item3": "Cosa è successo effettivamente",
+          "includeNote": "Includi il maggior numero possibile degli elementi seguenti (più completo è il tuo report, più velocemente viene risolto):",
+          "required": {
+            "title": "Richiesto (includi sempre)",
+            "item1": "La tua email dell'account (quella che hai usato in PineGen AI)",
+            "item2": "Il tuo prompt esatto (copia/incolla)",
+            "item3": "Cosa è successo (testo errore o comportamento errato)"
+          },
+          "veryHelpful": {
+            "title": "Includi questi dettagli (quando possibile)",
+            "item1": "Codice Pine Script completo (incolla l'intero script, non parziale)",
+            "item2": "Messaggio di errore TradingView (copia/incolla l'errore di compilazione esatto)",
+            "item3": "Browser + dispositivo (Chrome/Edge/Safari + Windows/Mac/iOS/Android)"
+          }
+        },
+        "gettingHelp": {
+          "title": "Ottenere Aiuto Più Velocemente (Prompt, Errori)",
+          "compileError": {
+            "title": "1) Per codice che non compila",
+            "description": "Invia un messaggio con:",
+            "item1": "L'errore di compilazione TradingView",
+            "item2": "Il codice completo",
+            "exampleTitle": "Esempio (richiesta Correggi veloce):",
+            "example": "Tipo: Correggi\n Per favore fai compilare questo in Pine v6. Mantieni la logica della strategia invariata a meno che non sia necessario.\n Errore TradingView: \"Undeclared identifier …\"\n Codice: (incolla script completo)"
+          },
+          "wrongBehavior": {
+            "title": "2) Per codice che compila ma si comporta male",
+            "description": "Includi:",
+            "item1": "Cosa ti aspettavi (ad esempio, \"dovrebbe entrare all'incrocio\")",
+            "item2": "Cosa vedi invece (ad esempio, \"nessuna entrata\", \"entrate troppo tarde\")",
+            "exampleTitle": "Esempio:",
+            "example": "Lo script compila, ma non entra mai in trade su BTCUSDT 5m.\n Previsto: entrate all'incrocio EMA + conferma RSI.\n Attuale: non appaiono entrate.\n Ecco il codice: (incolla)\n Per favore diagnostica e correggi."
+          },
+          "accountIssues": {
+            "title": "4) Per problemi account/login/fatturazione",
+            "description": "Fornisci:",
+            "item1": "Email account",
+            "item2": "Cosa hai già provato (incognito, reinvia, browser diverso)",
+            "item3": "Data/ora del pagamento (se applicabile)",
+            "exampleTitle": "Esempio:",
+            "example": "Non riesco a ricevere l'email di reset password. Ho controllato spam/promozioni e ho provato reinvia + incognito.\n Email account: ____\n Screenshot allegato."
+          }
+        },
+        "featureRequests": {
+          "title": "Richieste di Funzionalità (Come Inviare)",
+          "description": "Le richieste di funzionalità vengono approvate più velocemente quando descrivono:",
+          "item1": "Il problema",
+          "item2": "La soluzione ideale",
+          "item3": "L'impatto sul flusso di lavoro",
+          "item4": "Un piccolo esempio",
+          "exampleTitle": "Esempio richiesta funzionalità (buona)",
+          "example": "Funzionalità: \"Esporta come bundle pronto per TradingView\"\n Problema: Copio il codice manualmente e a volte perdo funzioni helper.\n Soluzione: Aggiungi un pulsante Esporta che copia lo script completo + intestazione versione + commenti opzionali.\n Priorità: Importante."
+        }
+      },
+      "troubleshootingHub": {
+        "title": "Hub Risoluzione Problemi (Problemi Più Comuni)",
+        "intro": "Usa questa pagina come un rapido \"kit di pronto soccorso\" quando qualcosa non funziona come previsto. Ogni problema include le cause più comuni e le correzioni più veloci.",
+        "beforeTroubleshooting": {
+          "title": "Prima della risoluzione approfondita dei problemi, controlla rapidamente:",
+          "item1": "Sei nel thread giusto (quello con il tuo script più recente)",
+          "inTradingView": {
+            "title": "In TradingView:",
+            "item1": "Clicca Aggiungi al grafico",
+            "item2": "Per le strategie, apri Strategy Tester",
+            "item3": "Per gli indicatori, assicurati che sia visibile (impostazioni scala/overlay)"
+          }
+        },
+        "codeCompilesNoSignals": {
+          "title": "1) Il Codice Compila ma Nessun Segnale",
+          "commonCauses": {
+            "title": "Cause comuni",
+            "item1": "Le condizioni sono troppo rigide",
+            "item2": "Il filtro sessione/tempo blocca tutte le barre",
+            "item3": "La strategia si attiva solo alla chiusura della barra confermata, ma ti aspettavi comportamento intrabar",
+            "item4": "Simbolo/timeframe sbagliato per la logica",
+            "item5": "Stai testando una strategia ma ti aspetti segnali in stile indicatore"
+          },
+          "fastFixes": {
+            "title": "Correzioni veloci",
+            "item1": "Allenta temporaneamente le condizioni",
+            "item2": "Rimuovi 1 filtro alla volta (sessione → filtro trend → conferma)",
+            "item3": "Conferma promemoria: \"La soglia RSI è troppo alta?\" \"Il pullback è troppo specifico?\"",
+            "item4": "Controlla i filtri sessione/fuso orario",
+            "item4Note": "Se hai usato \"apertura mercato\" o regole di sessione, conferma l'ora dell'exchange e la stringa di sessione.",
+            "item5": "Conferma le impostazioni della Strategia",
+            "item5Note": "Se hai usato barstate.isconfirmed, le entrate avvengono alla chiusura della candela."
+          }
+        },
+        "resultsDiffer": {
+          "title": "2) I Risultati Differiscono dalle Aspettative",
+          "commonCauses": {
+            "title": "Cause comuni",
+            "item1": "Incomprensione della logica di crossover (incrocio vs sopra/sotto)",
+            "item2": "Comportamento di repainting o lookahead (specialmente con dati di timeframe più alti)",
+            "item3": "Entrate/uscite avvengono alla chiusura, ma ti aspettavi immediate",
+            "item4": "Impostazioni strategia TradingView (commissione/slippage) non corrispondono alle tue aspettative",
+            "item5": "Timeframe diverso da quello che intendevi"
+          },
+          "fastFixes": {
+            "title": "Correzioni veloci",
+            "item1": "Chiedi a PineGen di riformulare le tue regole in italiano semplice",
+            "item1Note": "(Tipo Spiega)",
+            "item2": "Spiega le esatte condizioni di entrata/uscita long/short in italiano semplice ed elenca ogni filtro.",
+            "item3": "Conferma il comportamento \"incrocio\"",
+            "item3Note": "ta.crossover(a,b) si attiva solo nel momento in cui incrocia, non mentre rimane sopra.",
+            "item4": "Se vuoi \"sopra\", usa a > b.",
+            "item5": "Controlla il rischio di repainting",
+            "item5Note": "Se usi request.security(), conferma che il lookahead non stia causando perdite future.",
+            "item6": "Preferisci la logica della barra confermata dove appropriato.",
+            "item7": "Valida con un \"marcatore di segnale\"",
+            "item7Note": "Traccia forme/etichette esattamente quando una condizione diventa vera. Questo mostra se la logica si attiva ma le entrate sono bloccate."
+          }
+        },
+        "characterLimit": {
+          "title": "3) Limite Caratteri / Fallimento Prompt Lungo",
+          "whatHappening": {
+            "title": "Cosa sta succedendo",
+            "description": "Ogni prompt ha un massimo di 10.000 caratteri. Prompt troppo lunghi possono fallire o produrre output incompleti."
+          },
+          "bestFixes": {
+            "title": "Migliori correzioni",
+            "item1": "Usa Parte 1 / Parte 2:",
+            "item1Sub1": "Parte 1: Logica core (entrate/uscite)",
+            "item1Sub2": "Parte 2: Rischio, filtri, avvisi, perfezionamenti",
+            "item2": "Usa Spec Prima, Logica Dopo",
+            "item2Sub1": "Inizia con ciò che vuoi (tipo strategia, obiettivo)",
+            "item2Sub2": "Poi elenca le regole chiaramente",
+            "item3": "Mantieni tutte le parti nello stesso thread",
+            "item3Note": "PineGen ricorda il contesto all'interno del thread."
+          }
+        },
+        "creditsDeducted": {
+          "title": "4) Crediti Deducati ma Output Non Ricevuto",
+          "commonCauses": {
+            "title": "Cause comuni",
+            "item1": "Interruzione di rete mentre la risposta veniva generata",
+            "item2": "Aggiornamento/navigazione della pagina durante la generazione",
+            "item3": "Ritardo temporaneo del server",
+            "item4": "Output generato ma appare nel thread dopo un breve ritardo, o in un thread diverso"
+          },
+          "fastFixes": {
+            "title": "Correzioni veloci",
+            "item1": "Controlla lo stesso thread e scorri",
+            "item1Note": "A volte la risposta è sotto e l'hai persa.",
+            "item2": "Aggiorna la pagina e riapri il thread",
+            "item3": "Evita doppio invio",
+            "item3Note": "Se clicchi genera più volte, potresti consumare crediti più volte.",
+            "item4": "Prova in Incognito / un altro browser",
+            "item4Note": "Aiuta a escludere problemi di estensioni/cache.",
+            "item5": "Se ancora mancante, invia al supporto:",
+            "item5Sub1": "Email account",
+            "item5Sub2": "Ora approssimativa della richiesta",
+            "item5Sub3": "Tipo prompt + testo prompt",
+            "item5Sub4": "Screenshot del cambiamento crediti (opzionale)"
+          }
+        },
+        "livePreviewNotLoading": {
+          "title": "5) Anteprima Live Non Carica",
+          "note": "(Se l'Anteprima Live è disponibile sul tuo piano / nel tuo UI attuale.)",
+          "commonCauses": {
+            "title": "Cause comuni",
+            "item1": "Estensioni del browser che bloccano script (blocchi pubblicitari/scudi privacy)",
+            "item2": "Cookie di terze parti bloccati",
+            "item3": "Connessione lenta o problema temporaneo del servizio di anteprima",
+            "item4": "Errore script impedisce il rendering dell'anteprima"
+          },
+          "fastFixes": {
+            "title": "Correzioni veloci",
+            "item1": "Disabilita temporaneamente le estensioni (AdBlock/uBlock/Brave Shields)",
+            "item2": "Prova modalità Incognito/Privata",
+            "item3": "Pulisci cache/cookie del sito e ricarica",
+            "item4": "Conferma che lo script compila (usa Correggi se necessario)",
+            "item5": "Prova un altro browser/dispositivo"
+          }
+        },
+        "backtestNotShowing": {
+          "title": "6) Backtest Non Mostrato",
+          "commonCauses": {
+            "title": "Cause comuni",
+            "item1": "Hai costruito un indicatore invece di una strategia",
+            "item2": "Non hai cliccato Aggiungi al grafico",
+            "item3": "Nessun trade si è verificato (quindi Strategy Tester appare vuoto)",
+            "item4": "Le impostazioni della strategia nascondono i risultati (raro, ma possibile)"
+          },
+          "fastFixes": {
+            "title": "Correzioni veloci",
+            "item1": "Conferma che lo script usa strategy() (non indicator())",
+            "item2": "Se mostra \"Nessun dato / Nessun trade\":",
+            "item2Sub1": "Aggiungi marcatori di debug per confermare che le condizioni si attivino mai",
+            "item2Sub2": "Allenta temporaneamente i filtri per confermare che può fare trading"
+          }
+        }
+      },
+      "customerSupport": {
+        "title": "Customer Support",
+        "description": "We're here to help you with any questions or issues you may have.",
+        "contact": {
+          "title": "Contact us:",
+          "email": "Email support: support@pinegen.ai",
+          "liveChat": "Live chat: Available in the app",
+          "helpCenter": "Help Center: Visit our help center for FAQs and guides"
+        }
+      },
+      "goodPrompt": {
+        "title": "How to Write a Good Prompt for PineGen AI",
+        "intro": "PineGen AI works best when your idea is clear. You don't need coding skills, just structured trading logic. This guide shows exactly how to describe your strategy so PineGen AI can generate clean, accurate Pine Script v6 on the first try.",
+        "guideTitle": "Step-by-Step Prompt Writing Guide",
+        "guideIntro": "Think like a trader, not a programmer. Describe what should happen and when, not how to code it.",
+        "step1": {
+          "title": "Step 1: Define the Market & Timeframe",
+          "description": "Always start by telling PineGen AI where the strategy runs.",
+          "include": "Include:",
+          "item1": "Asset (Forex, Crypto, Stocks, Indices)",
+          "item2": "Symbol (optional but helpful)",
+          "item3": "Timeframe",
+          "example": "Example:",
+          "exampleText": "\"This strategy is for BTCUSD on the 5-minute chart.\""
+        },
+        "step2": {
+          "title": "Step 2: Clearly Describe Entry Conditions",
+          "description": "Explain exactly when a trade should open.",
+          "goodIncludes": "Good entry descriptions include:",
+          "item1": "Indicator names",
+          "item2": "Relationships (cross, above, below)",
+          "item3": "Confirmation rules",
+          "example": "Example:",
+          "exampleText": "\"Enter long when the 20 EMA crosses above the 50 EMA and RSI is above 40.\"",
+          "avoid": "Avoid vague phrases like:",
+          "avoidItem1": "\"Strong trend\"",
+          "avoidItem2": "\"Looks bullish\"",
+          "avoidItem3": "\"Good momentum\"",
+          "note": "PineGen AI converts logic, not intuition."
+        },
+        "step3": {
+          "title": "Step 3: Define Exit Rules (Risk Is Mandatory)",
+          "description": "Every good strategy needs exits. Tell PineGen AI how to get out of a trade.",
+          "canUse": "You can use:",
+          "item1": "Fixed stop-loss & take-profit",
+          "item2": "ATR-based exits",
+          "item3": "Trailing stops",
+          "item4": "Time-based exits",
+          "example": "Example:",
+          "exampleText": "\"Use a 1% stop-loss and a 2% take-profit. Exit trades only on candle close.\"",
+          "whyMatters": "Why this matters:",
+          "whyMattersText": "Missing exits are the #1 reason TradingView strategies fail or give misleading backtests."
+        },
+        "comparison": {
+          "title": "Good Prompt vs Bad Prompt",
+          "bad": {
+            "title": "Bad Prompt",
+            "text": "\"Make a profitable scalping strategy.\"",
+            "whyFails": "Why it fails:",
+            "reason1": "No market",
+            "reason2": "No timeframe",
+            "reason3": "No rules",
+            "reason4": "No exits"
+          },
+          "good": {
+            "title": "Good Prompt",
+            "text": "\"Build a TradingView strategy for NASDAQ on the 1-minute chart. Enter long when the 9 EMA crosses above the 21 EMA and RSI is above 45. Use a 0.5% stop-loss and 1% take-profit. Only trade during the New York session.\"",
+            "whyWorks": "Why it works:",
+            "reason1": "Clear structure",
+            "reason2": "Explicit logic",
+            "reason3": "Risk defined",
+            "reason4": "Session controlled"
+          }
+        }
+      },
+      "longPrompts": {
+        "title": "Best Ways to Enter Long Prompts",
+        "subtitle": "Writing Long Prompts (Character Limits + Best Prompt Structure)",
+        "introParagraph1": "Some strategies are too detailed to fit into a single prompt. To help you generate accurate results with PineGen AI, use the methods below to structure long requests while staying within the prompt limit.",
+        "introParagraph2Before": "This section is especially useful when creating complex ",
+        "introParagraph2Bold": "Pine Script Strategy",
+        "introParagraph2After": " logic.",
+        "characterLimit": {
+          "title": "Character Limit Rule (Important)",
+          "rule": "Each prompt has a maximum size of 10,000 characters.",
+          "ifLonger": "If your request is longer than that:",
+          "item1": "Split it into multiple messages",
+          "item2": "Keep everything inside the same thread (PineGen remembers context within the thread)",
+          "item3": "Use smaller, focused prompts for better accuracy and fewer wasted credits",
+          "tipBefore": "",
+          "tipBold1": "Suggerimento:",
+          "tipAfter1": " I prompt più piccoli di solito creano un ",
+          "tipBold2": "codice Pine Script",
+          "tipAfter2": " più pulito, riducono gli errori nell'",
+          "tipBold3": "editor di codice Pine Script",
+          "tipAfter3": " e producono risultati più stabili nel ",
+          "tipBold4": "tester di strategia Pine Script",
+          "tipAfter4": "."
+        },
+        "method1": {
+          "title": "Method 1: Split Into Parts Rule",
+          "description": "This method is perfect for complex strategies and advanced TradingView systems.",
+          "whyWorks": "Why this works",
+          "reason1": "Keeps the generation accurate",
+          "reason2": "Makes logic easier to debug and refine",
+          "reason3": "Helps you adjust components without breaking the entire script",
+          "reason4": "Works well in a thread-based workflow (PineGen remembers previous messages)",
+          "recommendedTitle": "Recommended structure",
+          "part1": {
+            "title": "Part 1: Core logic",
+            "description": "Use this message to define:",
+            "item1": "Market bias and entry rules",
+            "item2": "Main indicators (EMA, RSI, MACD, etc.)",
+            "item3": "Signal confirmations and conditions",
+            "item4": "What the strategy should do at a high level"
+          },
+          "part2": {
+            "title": "Part 2: Risk, filters, alerts, refinements",
+            "description": "Use the next message to add:",
+            "item1": "Stop-loss / take-profit rules (ATR, fixed %, RR)",
+            "item2": "Session filters, trend filters, volatility filters",
+            "item3": "Alerts + alert messages",
+            "item4": "Visuals/plots (optional)",
+            "item5": "Any refinements based on backtesting"
+          },
+          "note": "This creates a clean workflow for a Pine Script code generator.",
+          "example1": {
+            "title": "Example prompt (Part 1)",
+            "label": "Part 1 (Core Strategy Logic):",
+            "text": "Build a trend-following Pine Script Strategy for TradingView. Logic: 50 EMA above 200 EMA = bullish bias, below = bearish bias. Entry: When price pulls back to EMA 50 and RSI confirms momentum. Use confirmed bar closes only. No repainting."
+          },
+          "example2": {
+            "title": "Example prompt (Part 2)",
+            "label": "Part 2 (Risk + Filters + Alerts):",
+            "text": "Add ATR-based stop-loss and take-profit with 1:2 RR. Add a session filter (London session). Add alert conditions for entry and exit. Plot EMA 50 and EMA 200 and mark entries/exits clearly."
+          }
+        },
+        "method2": {
+          "title": "Method 2: Use \"Spec First, Logic Next\" Format",
+          "description": "This format mirrors how professional traders and system designers describe strategies.",
+          "whyWorks": "Why this works",
+          "reason1": "Reduces confusion in multi-rule prompts",
+          "reason2": "Ensures PineGen AI understands your intent first",
+          "reason3": "Produces better first drafts with fewer revisions",
+          "reason4Before": "Helps build reliable scripts for the ",
+          "reason4Bold": "Pine Script strategy tester",
+          "reason4After": "",
+          "recommendedTitle": "Recommended structure",
+          "item1Before": "",
+          "item1Bold": "Spec (What you want)",
+          "item1After": "",
+          "item2Before": "",
+          "item2Bold": "Logic (How it behaves)",
+          "item2After": "",
+          "item3": "Optional: Risk, filters, alerts, plotting",
+          "example": {
+            "title": "Example (Spec First, Logic Next)",
+            "text": "Build a trend-following strategy. Logic: 50 EMA above 200 EMA = bullish. Entry: Buy only when bullish and RSI crosses above 50. Exit: Close when RSI crosses below 50 or trend flips bearish. Use confirmed candle close only. No repainting."
+          }
+        }
+      },
+      "chatMemory": {
+        "title": "Chat Continuation Memory (How PineGen Remembers)",
+        "introParagraph1": "PineGen AI works best when your idea is clear. You don't need coding skills, just structured trading logic.",
+        "introParagraph2": "This guide shows exactly how to describe your strategy so PineGen AI can generate clean, accurate Pine Script v6 on the first try.",
+        "whatRemembers": {
+          "title": "What PineGen Remembers Inside a Thread",
+          "descriptionBefore": "When you stay in the ",
+          "descriptionBold": "same conversation thread",
+          "descriptionAfter": ", PineGen typically remembers:",
+          "prompts": {
+            "title": "Your previous prompts and requirements",
+            "item1": "The rules you already defined (entries/exits, filters, sessions)",
+            "item2": "Your preferences (Pine version, non-repainting, alert needs)",
+            "item3": "Any constraints you mentioned (\"use confirmed bar close\", \"strategy only\", etc.)"
+          },
+          "code": {
+            "title": "The latest code you're working on",
+            "item1": "The most recent generated Pine Script code",
+            "item2": "Fixes and patches applied in the thread",
+            "item3": "The current \"working version\" being refined in the Pine Script code editor"
+          },
+          "history": {
+            "title": "Your refinement history",
+            "item1": "Changes you asked for earlier (\"add ATR SL/TP\", \"add alerts\", \"optimize entries\")",
+            "item2": "Adjustments made after backtesting in Pine Script strategy tester",
+            "item3": "Any follow-up improvements you requested"
+          },
+          "context": {
+            "title": "Context for \"continue\" prompts",
+            "description": "This is why prompts like these work well inside the same thread:",
+            "example1": "\"Now add alerts.\"",
+            "example2": "\"Make it non-repainting.\"",
+            "example3": "\"Add a trend filter.\"",
+            "example4": "\"Update it to Pine v6.\"",
+            "example5": "\"Fix the errors from TradingView.\"",
+            "note": "Because PineGen remembers what \"it\" refers to (the current script in the thread)."
+          }
+        },
+        "bestPractice": {
+          "title": "Usare la memoria chat in PineGen AI (Best practice)",
+          "practice1": {
+            "title": "Stay in one thread for one project",
+            "description": "Use one thread per strategy so PineGen AI keeps all context together."
+          },
+          "practice2": {
+            "title": "When starting a new thread, bring your context with you",
+            "description": "If you must create a new thread, include:",
+            "item1": "A short summary of the project",
+            "item2": "The latest version of your code",
+            "item3": "Your requirements and pine script version",
+            "example": {
+              "title": "Example:",
+              "text": "I'm building a Pine v6 trend-following strategy.\n Rules: 50/200 EMA trend filter + RSI confirmation + ATR SL/TP.\n Here's my current code: (paste)\n Now add alerts for entry and exit."
+            }
+          }
+        }
+      },
+      "manageThreads": {
+        "title": "How to Manage Threads in PineGen AI",
+        "intro": "Threads are how PineGen AI organizes your work. If you use PineGen as a Pine Script ai generator, good thread management makes it much easier to build and maintain multiple Pine Script Strategy projects without mixing them up.",
+        "whatIsThread": {
+          "title": "What a Thread Is",
+          "description": "Un thread è uno spazio di conversazione singolo in PineGen AI. Ti aiuta a tenere organizzato ogni progetto:",
+          "item1": "Mantiene i tuoi messaggi insieme",
+          "item2": "Ricorda il contesto all'interno di quel thread",
+          "item3": "Mantiene l'ultima versione del codice pine script su cui stai lavorando",
+          "note": "Pensa a un thread come a una cartella di progetto:",
+          "rule": "One thread = one strategy project."
+        },
+        "managingMultiple": {
+          "title": "Managing Multiple Strategies",
+          "description": "If you work on more than one strategy, separate them into different threads to avoid confusion.",
+          "bestPractice": {
+            "title": "Best practice: one thread per project",
+            "description": "Use separate threads for:",
+            "item1": "A scalping strategy vs a swing strategy",
+            "item2": "Different assets/timeframes (BTC strategy vs NASDAQ strategy)"
+          },
+          "specSheet": {
+            "title": "Keep the first message as the \"spec sheet\"",
+            "description": "In each thread, start with a structured summary like:",
+            "item1": "Pine Script (version 6)",
+            "item2": "Entry rules",
+            "item3": "Exit rules",
+            "item4": "Risk rules (SL/TP)",
+            "item5": "Filters (session, trend, volatility)",
+            "item6": "Alerts/plots needed",
+            "note": "This helps PineGen AI remember your direction and helps you return later without rethinking the whole design."
+          }
+        },
+        "deleting": {
+          "title": "Deleting a Thread (And What Is Lost)",
+          "description": "When you delete a thread, it is treated as removing that entire project conversation.",
+          "whatYouLose": {
+            "title": "What you lose",
+            "item1": "The full conversation history",
+            "item2": "All prompts and refinements",
+            "item3": "The \"memory\" context inside that thread",
+            "item4": "The latest generated/fixed code saved in that thread (unless you copied it elsewhere)"
+          },
+          "whatYouDontLose": {
+            "title": "What you do not lose",
+            "item1": "Your PineGen AI account",
+            "item2": "Your subscription/credits balance (deleting a thread does not refund credits)",
+            "item3": "Other threads/projects"
+          },
+          "recommendation": {
+            "title": "Recommendation before deleting",
+            "description": "Before you delete a thread:",
+            "item1": "Copy and save the final Pine Script code",
+            "item2": "Save any key settings or prompt \"spec\""
+          }
+        }
+      },
+      "promptBuilder": {
+        "title": "How to Use the Prompt Builder (Step-by-Step Guide)",
+        "intro": "The Prompt Builder helps you create clear, structured prompts so PineGen AI can generate accurate Pine Script code with fewer errors and fewer iterations. It's especially useful when building a Pine Script Strategy, because it makes your requirements easy to understand for the Pine Script ai generator.",
+        "step1": {
+          "title": "Step 1: Open the Prompt Builder",
+          "item1": "Log in to PineGen AI.",
+          "item2": "Go to settings",
+          "item3": "Click Prompt Builder"
+        },
+        "step2": {
+          "title": "Step 2: Fill the Strategy Details (One Section at a Time)",
+          "sectionA": {
+            "title": "A) Market / Asset / Timeframe (optional but recommended)",
+            "description": "Add context like:",
+            "item1": "Market: Forex / Crypto / Stocks",
+            "item2": "Timeframe: 1m / 5m / 1h / 1D",
+            "item3": "Special conditions: market open only, session filter, etc.",
+            "example": "Example:",
+            "example1": "\"Use for NASDAQ 5-minute chart\"",
+            "example2": "\"Trade only during London session\""
+          },
+          "sectionB": {
+            "title": "B) Indicators & Inputs",
+            "description": "Choose the tools you want PineGen to use:",
+            "item1": "EMA / SMA periods",
+            "item2": "RSI level conditions",
+            "item3": "MACD parameters",
+            "item4": "ATR for risk management",
+            "example": "Example:",
+            "example1": "\"Use EMA 9 and EMA 21\"",
+            "example2": "\"RSI length 14; confirm above 50\""
+          },
+          "sectionC": {
+            "title": "C) Entry Rules",
+            "description": "Write clear entry rules:",
+            "item1": "What must happen to enter a trade?",
+            "item2": "Long conditions and short conditions (if both)",
+            "example": "Example:",
+            "example1": "\"Long when EMA 9 crosses above EMA 21 and RSI > 50\"",
+            "example2": "\"Short when EMA 9 crosses below EMA 21 and RSI < 50\""
+          },
+          "sectionD": {
+            "title": "D) Exit Rules",
+            "description": "Define how trades close:",
+            "item1": "opposite signal",
+            "item2": "stop-loss/take-profit",
+            "item3": "time-based exit",
+            "example": "Example:",
+            "example1": "\"Exit when opposite cross happens\"",
+            "example2": "\"Exit if RSI drops below 45\""
+          }
+        },
+        "step3": {
+          "title": "Step 3: Generate the Prompt",
+          "item1": "After filling the sections, click Generate Prompt.",
+          "item2": "The Prompt Builder will create a structured prompt in the correct format.",
+          "item3": "Review it quickly remove anything unnecessary to keep it focused."
+        },
+        "step4": {
+          "title": "Step 4: Submit the Prompt",
+          "item1": "Click arrow up icon.",
+          "item2": "PineGen AI will produce your Pine Script code.",
+          "item3": "Copy the result into TradingView's Pine Editor."
+        }
+      },
+      "exportSharing": {
+        "title": "Exporting, Sharing, and Deploying Pine Script Code",
+        "intro": "Once PineGen AI generates your Pine Script code, the next steps are exporting it, testing it in TradingView. This section explains the full workflow so you can move from idea → working script → final export confidently.",
+        "exporting": {
+          "title": "1) Exporting Code (Copy)",
+          "description": "Exporting from PineGen AI is usually done by copying the generated code from the output panel.",
+          "stepTitle": "Step-by-step",
+          "step1": "Generate or fix your script in PineGen AI (Code or Fix type).",
+          "step2": "Get the final code generated inside PineGen AI.",
+          "step3": "Click Copy (or manually select all and copy).",
+          "step4": "Paste into TradingView's Pine Editor."
+        },
+        "publishing": {
+          "title": "2) Publishing Rules (TradingView Publication Basics)",
+          "description": "If you plan to publish your script on TradingView, your code should be clean, readable, and follow common community standards. These are general best practices and frequent causes of rejection.",
+          "expectations": {
+            "title": "Basic publishing expectations",
+            "item1": "Correct version declaration (e.g., //@version=6)",
+            "item2": "Clear and readable structure (proper naming, spacing, comments)",
+            "item3": "No obvious broken logic or unused code",
+            "item4": "Avoid misleading claims (e.g., \"guaranteed profits\")",
+            "item5": "Avoid repainting behavior (or clearly disclose it)"
+          },
+          "rejectionReasons": {
+            "title": "Common reasons scripts get rejected (high-level)",
+            "item1": "Version mismatch or unsupported functions",
+            "item2": "Repainting logic without disclosure (using future-looking values improperly)",
+            "item3": "Poor readability or intentionally obfuscated code",
+            "item4": "Misuse of strategies",
+            "item5": "Broken alerts, missing inputs, or unstable behavior"
+          }
+        },
+        "deployment": {
+          "title": "3) Deployment Workflow (Recommended)",
+          "description": "Use this repeatable deployment workflow for the best results:",
+          "step1": {
+            "title": "Step 1: Generate (PineGen AI)",
+            "item1": "Use Code type to generate your Pine Script Strategy",
+            "item2": "Use structured prompts (Spec first → logic next) for accurate"
+          },
+          "step2": {
+            "title": "Step 2: Validate (Inside PineGen AI)",
+            "description": "Before moving to TradingView:",
+            "item1": "Ask PineGen to validate/clean the script",
+            "item2": "Ensure Pine version matches your target (v6 recommended)",
+            "item3": "Confirm it is non-repainting if required",
+            "item4": "Ensure inputs, plots, and alerts are included correctly",
+            "note": "If you see issues, switch to Fix mode and request patches."
+          },
+          "step3": {
+            "title": "Step 3: TradingView Test (Pine Editor + Strategy Tester)",
+            "item1": "Open TradingView",
+            "item2": "Open Pine Editor",
+            "item3": "Paste the code",
+            "item4": "Click Add to chart",
+            "forStrategies": "For strategies:",
+            "item5": "Open Strategy Tester",
+            "item6": "Check performance metrics (net profit, drawdown, win rate, etc.)",
+            "item7": "Confirm entries/exits trigger correctly and match your expected rules"
+          },
+          "step4": {
+            "title": "Step 4: Refine (Back to PineGen AI)",
+            "description": "After testing, refine in the same thread:",
+            "example1": "\"Reduce false signals\"",
+            "example2": "\"Add a trend filter\"",
+            "example3": "\"Add ATR stop-loss and take-profit\"",
+            "example4": "\"Improve alerts and labels\"",
+            "example5": "\"Fix repainting risk\"",
+            "example6": "\"Optimize for fewer trades\"",
+            "note": "Keep refinements small and focused to reduce iterations and credits."
+          },
+          "step5": {
+            "title": "Step 5: Final Export (Copy Final Version)",
+            "description": "When your script is stable:",
+            "item1": "Copy the final Pine Script code",
+            "item2": "Save it somewhere safe (notes, repo, doc)",
+            "item3": "Paste into TradingView and confirm it compiles cleanly one last time",
+            "item4": "If publishing, add a clean description and ensure behavior is truthful and testable"
+          }
+        }
+      },
+      "howCreditsWork": {
+        "title": "Come Funzionano i Crediti",
+        "intro": "I crediti sono le \"unità di utilizzo\" che PineGen AI spende quando elabora le tue richieste, sia che tu stia generando nuovo codice Pine Script, correggendo errori, spiegando la logica o perfezionando una Strategia Pine Script.",
+        "whatAre": {
+          "title": "Cosa Sono i Crediti?",
+          "description": "I crediti vengono utilizzati ogni volta che PineGen AI esegue un'attività per te, come generare codice, correggere errori o spiegare uno script.\nPer usare i crediti in modo efficiente, soprattutto per richieste lunghe:",
+          "item1": "Suddividi in più messaggi",
+          "item2": "Tieni tutto nello <b>stesso thread</b> (PineGen ricorda il contesto nel thread)",
+          "item3": "Usa prompt più piccoli e mirati per maggiore accuratezza e meno crediti sprecati"
+        },
+        "howCharged": {
+          "title": "Come Vengono Addebitati i Crediti (Per Richiesta / Per Utilizzo Funzionalità)",
+          "description": "Il costo in crediti è calcolato in proporzione alla complessità del prompt e al numero di token consumati per richiesta, quindi può variare da un prompt all'altro.",
+          "important": "<b>Importante:</b> i crediti vengono spesi quando PineGen AI elabora una richiesta (generazione/correzione/spiegazione/perfezionamento), non quando visualizzi semplicemente i thread o copi il codice."
+        },
+        "iterativeRefinement": {
+          "title": "Perché il Perfezionamento Iterativo Utilizza Crediti",
+          "description": "Quando perfezioni uno script (\"Aggiungi un filtro\", \"Cambia entrate\", \"Aggiungi avvisi\", \"Rendilo non-repaint\"), PineGen AI non sta solo modificando il testo, sta ricalcolando:",
+          "item1": "La tua logica aggiornata",
+          "item2": "Struttura e compatibilità del codice",
+          "item3": "Controlli errori e validazioni (se abilitati)",
+          "note": "Ogni perfezionamento è un nuovo calcolo, quindi consuma crediti."
+        },
+        "whenCreditsFinish": {
+          "title": "Cosa Succede Quando i Crediti Finiscono?",
+          "description": "Se rimani senza crediti:",
+          "item1": "Non puoi eseguire nuove richieste",
+          "item2": "I tuoi thread esistenti rimangono visibili",
+          "item3": "Puoi ancora rivedere il tuo codice Pine Script precedente, copiarlo e continuare più tardi dopo il rinnovo/aggiornamento"
+        },
+        "renewal": {
+          "title": "Rinnovo Crediti",
+          "description": "I tuoi crediti si rinnovano in base al ciclo di fatturazione del tuo piano (mensile/annuale a seconda di ciò che hai acquistato). Puoi:",
+          "item1": "Passare a un piano superiore per più crediti (se disponibile)",
+          "item2": "Rinnovare per continuare a generare/correggere/spiegare",
+          "note": "Per la data esatta di rinnovo e i crediti inclusi, controlla il tuo Fatturazione/Piano sotto Impostazioni -> abbonamenti all'interno di PineGen AI."
+        }
+      },
+      "billingFAQ": {
+        "title": "FAQ Fatturazione (Pagamento Fallito, Fatture, Politica di Rimborso)",
+        "failedPayment": {
+          "title": "1) Il mio pagamento è fallito / la carta è stata rifiutata - cosa devo fare?",
+          "description": "I pagamenti falliti sono solitamente causati dalle regole di sicurezza della tua banca/carta (rifiuti o pagamenti bloccati), non dall'app PineGen AI stessa.",
+          "tryFixes": "Prova queste correzioni in ordine:",
+          "fix1": "Controlla la verifica bancaria (3D Secure / OTP / approvazione app bancaria)",
+          "fix1Note": "A volte la banca richiede un passaggio di conferma extra prima che il pagamento possa essere completato.",
+          "fix2": "Riprova in una finestra Incognito/Privata (o un browser diverso)",
+          "fix3": "Disabilita temporaneamente i blocchi pubblicitari / estensioni privacy (alcuni bloccano i passaggi del checkout)",
+          "fix4": "Spegni la VPN e riprova (cambiamenti improvvisi di posizione possono attivare blocchi)",
+          "fix5": "Assicurati che la carta possa fare pagamenti online + internazionali (problema comune per alcune banche)",
+          "fix6": "Prova un metodo di pagamento diverso (PineGen AI supporta Carta / Crypto come metodi di pagamento).",
+          "ifStillFails": "Se continua a fallire: contatta la tua banca e chiedi perché la transazione viene rifiutata/bloccata (possono vedere il motivo esatto)."
+        },
+        "chargedButNotActivated": {
+          "title": "2) Mi è stato addebitato, ma non vedo il piano attivato",
+          "checklist": "Fai questa checklist:",
+          "item1": "Aggiorna e disconnettiti → riconnettiti",
+          "item2": "Conferma di essere connesso con la stessa email usata al checkout",
+          "item3": "Controlla la tua email per una conferma di pagamento/ricevuta",
+          "item4": "Se ancora non è attivato: contatta il supporto e includi la tua email dell'account."
+        },
+        "invoiceReceipt": {
+          "title": "3) Dove posso ottenere la mia fattura / ricevuta?",
+          "options": "Opzioni comuni:",
+          "option1": "Ricevuta email: Controlla Posta in arrivo + Spam/Promozioni per l'email di conferma pagamento.",
+          "option2": "Richiesta supporto: Se non riesci a trovarla, invia un messaggio al supporto con la tua email dell'account + data/importo del pagamento e richiedi la fattura."
+        },
+        "refundPolicy": {
+          "title": "4) Nota politica di rimborso (importante)",
+          "description": "La Politica di Rimborso di PineGen AI afferma che acquisti/abbonamenti non sono rimborsabili una volta completati.",
+          "cancelInfo": "Puoi annullare in qualsiasi momento per fermare la fatturazione futura.",
+          "cancelNote": "Annullare ferma il rinnovo automatico e mantieni l'accesso fino alla fine del ciclo di fatturazione corrente, ma non viene emesso alcun rimborso per i pagamenti già elaborati."
+        },
+        "cancelRenewal": {
+          "title": "5) Come annullo per evitare il prossimo rinnovo?",
+          "step1": "Vai all'area Abbonamento nelle impostazioni",
+          "step2": "Scegli Annulla abbonamento."
+        }
+      },
+      "settingsAccount": {
+        "title": "Impostazioni e Gestione Account",
+        "intro": "Questa sezione spiega come gestire i dettagli del profilo delle impostazioni del tuo account PineGen AI, password, aggiornamenti email, notifiche e cosa succede se elimini il tuo account. Una buona gestione dell'account ti aiuta a mantenere organizzati i tuoi progetti di strategia mentre usi PineGen AI come generatore di codice <b>Pine Script AI</b>.",
+        "profile": {
+          "title": "1) Impostazioni Profilo",
+          "description": "Le tue Impostazioni Profilo controllano le informazioni base dell'account (come nome e dettagli del profilo). Queste non influenzano direttamente la generazione del codice Pine Script, ma ti aiutano a gestire il tuo account su diversi dispositivi.",
+          "howToTitle": "Come aggiornare le impostazioni del profilo",
+          "step1": "Accedi a PineGen AI.",
+          "step2": "Vai all'app, clicca sul tuo nome in basso a sinistra",
+          "step3": "Apri Impostazioni",
+          "step4": "Vai a Profilo.",
+          "step5": "Aggiorna i tuoi dettagli (ad esempio, nome).",
+          "step6": "Clicca Salva."
+        },
+        "password": {
+          "title": "2) Cambio Password",
+          "description": "Se ti sei registrato usando email + password, puoi cambiare la tua password dalle Impostazioni.",
+          "howToTitle": "Come cambiare la tua password",
+          "step1": "Vai a Impostazioni → Sicurezza",
+          "step2": "Seleziona Cambia Password.",
+          "step3": "Inserisci:",
+          "item1": "Password attuale",
+          "item2": "Nuova password",
+          "item3": "Conferma nuova password",
+          "step4": "Clicca Salva.",
+          "googleSignup": {
+            "title": "Se ti sei registrato con Google",
+            "description": "Se il tuo account usa Continua con Google, i cambiamenti password sono tipicamente gestiti da Google. In quel caso, usa le impostazioni di sicurezza di Google o crea una password usando Password Dimenticata."
+          }
+        },
+        "notifications": {
+          "title": "3) Impostazioni Notifiche",
+          "description": "Alcuni account PineGen AI includono opzioni di notifica (queste possono variare per piano/versione). Le notifiche potrebbero includere:",
+          "item1": "Promemoria di fatturazione o rinnovo",
+          "item2": "Aggiornamenti email del prodotto",
+          "howToTitle": "Come gestire le notifiche",
+          "step1": "Vai a Impostazioni → Notifiche (se disponibile).",
+          "step2": "Abilita/disabilita i tipi di notifica che vuoi."
+        },
+        "subscription": {
+          "title": "5) Cambia Piano e Gestione Abbonamento",
+          "description": "PineGen AI supporta aggiornamenti del piano e gestione degli abbonamenti tramite le Impostazioni. I piani mostrati includono un piano Basic gratuito e piani a pagamento (Pro/Business) con diversi crediti e limiti di thread.",
+          "howToUpgrade": {
+            "title": "Come aggiornare o cambiare il tuo piano",
+            "step1": "Vai a Impostazioni -> Abbonamento -> Cambia Piano",
+            "step2": "Scegli il piano che vuoi (ad esempio, Pro o Business)",
+            "step3": "Completa il checkout",
+            "step4": "I tuoi nuovi limiti (crediti/thread) si applicano secondo le regole del tuo abbonamento"
+          },
+          "howToCheck": {
+            "title": "Come controllare il tuo piano attuale, crediti e rinnovo",
+            "step1": "Apri Impostazioni -> Profilo",
+            "step2": "Rivedi:",
+            "item1": "Nome piano attuale",
+            "item2": "Crediti rimanenti",
+            "item3": "Thread disponibili",
+            "item4": "Prossima data di rinnovo"
+          }
+        },
+        "deleting": {
+          "title": "6) Eliminare il Tuo Account (Cosa Succede)",
+          "description": "Eliminare il tuo account è permanente e influisce sull'accesso ai tuoi dati.",
+          "whatHappens": {
+            "title": "Cosa succede quando elimini il tuo account",
+            "item1": "Perdi l'accesso al tuo account PineGen AI.",
+            "item2": "Potresti perdere:",
+            "subItem1": "Tutti i thread di conversazione",
+            "subItem2": "Tutta la cronologia salvata all'interno di quei thread",
+            "subItem3": "Qualsiasi preferenza o impostazione memorizzata"
+          },
+          "threadsCredits": {
+            "title": "Cosa succede a thread, crediti e cronologia",
+            "item1": "Thread: tipicamente rimossi o non più accessibili",
+            "item2": "Crediti: i crediti non utilizzati di solito non possono essere usati dopo l'eliminazione",
+            "item3": "Cronologia: la tua cronologia delle conversazioni all'interno della piattaforma non è più disponibile per te"
+          },
+          "howToDelete": {
+            "title": "Come eliminare il tuo account (passaggi generali)",
+            "step1": "Vai a Impostazioni",
+            "step2": "Trova Controlli Dati",
+            "step3": "Cerca Elimina Account",
+            "step4": "Conferma l'eliminazione"
+          }
+        }
+      }
+    }
+  },
+  "Generate": {
+    "freeTrialMode": "Modalità Prova Gratuita",
+    "description": "Pinegen AI può generare codice [strong]100% privo di errori[/strong], completamente compilato.\n[link]Registrati[/link] per sbloccare l'accesso illimitato.",
+    "signUp": "Registrati",
+    "preparingRequest": "Preparazione della tua richiesta...",
+    "pinescript": "PINESCRIPT",
+    "copy": "Copia",
+    "copied": "Copiato!",
+    "creditUsage": "Utilizzo Crediti",
+    "code": "Codice",
+    "fix": "Ripara",
+    "explain": "Spiega",
+    "ask": "Chiedi",
+    "chat": "Chat",
+    "signupToUnlock": "Registrati per sbloccare questa funzionalità",
+    "getFullAccess": "Ottieni accesso completo istantaneamente!",
+    "codeDescription": "Genera codice da un prompt.",
+    "fixDescription": "Incolla il codice; ottieni correzioni/patch.",
+    "explainDescription": "Spiega il codice o l'output.",
+    "askDescription": "Fai domande fattuali o pratiche.",
+    "chatDescription": "Conversazione generale o follow-up.",
+    "placeholder": "Digita la tua idea di trading qui...",
+    "placeholderLoading": "Digita la tua prossima idea durante l'elaborazione..",
+    "userStats": "[strong]400+ utenti[/strong] testano attivamente strategie su PineGen AI ogni settimana.",
+    "suggestedPrompts": {
+      "movingAverage": "Crea una strategia di incrocio di media mobile",
+      "bollingerBands": "Progetta un sistema di breakout delle Bande di Bollinger",
+      "rsiDivergence": "Costruisci un indicatore di divergenza RSI"
+    },
+    "creditInfo": {
+      "title": "Come vengono utilizzati i crediti (Prova gratuita)",
+      "free": "* Gratuito: 5 crediti",
+      "codeFix": "Codice / Ripara",
+      "explain": "Spiega",
+      "chatAsk": "Chat / Chiedi"
+    },
+    "creditLimitPopup": {
+      "title": "Hai raggiunto il limite di crediti gratuiti per la prova gratuita di PineGen AI.",
+      "description": "Registrati per sbloccare l'accesso illimitato.",
+      "signUpButton": "Registrati"
+    },
+    "errors": {
+      "somethingWentWrong": "Qualcosa è andato storto. Riprova.",
+      "serverBusy": "Il server è occupato.",
+      "serverBusyDescription": "A causa dell'alta domanda. Riprova più tardi",
+      "serverAvailable": "Il server è disponibile!",
+      "serverAvailableDescription": "Pronto a generare il tuo Pine Script!",
+      "freeLimitReached": "Hai raggiunto il limite di generazione gratuito. Accedi o crea un account per continuare. Reindirizzamento...",
+      "freeLimitReachedVerified": "Hai raggiunto il limite di generazione gratuito. Accedi e usa \"Inizia\" per più generazioni di codice",
+      "compilationFailed": "Tutti i tentativi di compilazione sono falliti. Prova un prompt diverso.",
+      "errorCheckingLimit": "Errore nel controllo del limite di utilizzo. Riprova."
+    },
+    "ariaLabels": {
+      "creditInformation": "Informazioni sui crediti",
+      "voiceInput": "Input vocale",
+      "send": "Invia",
+      "stop": "Ferma",
+      "close": "Chiudi"
+    }
+  },
+  "SupportPage": {
+    "heroTitle": "Centro assistenza",
+    "heroSubtitle": "Come possiamo aiutarti?",
+    "heroDescription": "Fai domande, risolvi i problemi più comuni e ottieni assistenza guidata in pochi secondi.",
+    "heroInputPlaceholder": "Scrivi il tuo messaggio...",
+    "heroButton": "Avvia chat di assistenza",
+    "welcomeText": "Come posso aiutarti oggi?",
+    "inputPlaceholder": "Scrivi il tuo messaggio...",
+    "errorSend": "Invio del messaggio non riuscito. Riprova.",
+    "escalationBanner": "Un membro del team ti raggiungerà qui a breve.",
+    "escalationPrompt": "Vuoi continuare questa conversazione con un operatore umano?",
+    "escalationKeepChatting": "Continua con l'IA",
+    "escalationConnect": "Contatta il supporto"
+  }
+}
