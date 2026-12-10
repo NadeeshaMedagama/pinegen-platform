@@ -1,0 +1,364 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #191919;
+}
+
+/* Global Scrollbar Styles - Matching Landing Page Theme */
+/* Webkit browsers (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #191919;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0a0a0b;
+  border-radius: 10px;
+  border: 2px solid #191919;
+  transition: background 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0a0a0b;
+}
+
+::-webkit-scrollbar-corner {
+  background: #191919;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #0a0a0b #191919;
+}
+
+/* Utility class to hide scrollbars while maintaining scroll functionality */
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* Range Slider Styles - Circular white thumb */
+.range-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  border: none;
+  box-shadow: none;
+}
+
+.range-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  border: none;
+  box-shadow: none;
+}
+
+/* Smooth scrolling for all browsers */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mobile-first viewport: 100dvh = dynamic viewport height (excludes mobile browser chrome).
+   Use these so full-height layouts don't overflow or double-scroll on real mobile devices. */
+.h-dvh {
+  height: 100dvh;
+}
+.min-h-dvh {
+  min-height: 100dvh;
+}
+.max-h-dvh {
+  max-height: 100dvh;
+}
+
+/* Prevent iOS Safari / Chrome from auto-zooming on inputs and distorting mobile layout */
+@media screen and (max-width: 768px) {
+  input[type="text"],
+  input[type="number"],
+  input[type="email"],
+  input[type="search"],
+  input[type="password"],
+  textarea {
+    font-size: 16px !important;
+  }
+}
+/* Toast animations */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+/* Dot spinner animation */
+@keyframes pulse0112 {
+  0%,
+  100% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Blob animation keyframes */
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* Prompt Builder Modal Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Smooth, GPU-friendly fade-up animation for cards/sections */
+@keyframes softFadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+/* Streaming cursor blink animation for real-time code generation */
+@keyframes blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-blink {
+  animation: blink 1s infinite;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.3s ease-out forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.4s ease-out forwards;
+}
+
+/* Prevent autofill and paste from changing input colors */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active,
+input:-webkit-autofill:focus-visible {
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+  background-color: #212121 !important;
+  color: #ffffff !important;
+  transition: background-color 5000s ease-in-out 0s !important;
+}
+
+/* Firefox autofill */
+input:-moz-autofill,
+input:-moz-autofill-preview {
+  background-color: #212121 !important;
+  color: #ffffff !important;
+}
+
+/* Ensure input colors remain consistent on paste and selection */
+input::selection,
+input::-moz-selection {
+  background-color: rgba(118, 126, 246, 0.3) !important;
+  color: #ffffff !important;
+}
+
+/* Ensure all input fields maintain consistent styling */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="search"] {
+  background-color: #212121 !important;
+  color: #ffffff !important;
+}
+
+input[type="text"]:-webkit-autofill,
+input[type="email"]:-webkit-autofill,
+input[type="password"]:-webkit-autofill,
+input[type="tel"]:-webkit-autofill,
+input[type="search"]:-webkit-autofill {
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+  background-color: #212121 !important;
+  color: #ffffff !important;
+  transition: background-color 5000s ease-in-out 0s !important;
+}
+
+/* Onboarding - scoped override; does not affect other app inputs */
+input.onboarding-input[type="text"] {
+  background-color: #323339 !important;
+  color: #d1d5db !important;
+}
+
+input.onboarding-input[type="text"]:-webkit-autofill,
+input.onboarding-input[type="text"]:-webkit-autofill:hover,
+input.onboarding-input[type="text"]:-webkit-autofill:focus,
+input.onboarding-input[type="text"]:-webkit-autofill:active,
+input.onboarding-input[type="text"]:-webkit-autofill:focus-visible {
+  -webkit-text-fill-color: #d1d5db !important;
+  caret-color: #d1d5db !important;
+  background-color: #323339 !important;
+  color: #d1d5db !important;
+  transition: background-color 5000s ease-in-out 0s !important;
+}
+
+input.onboarding-input:-moz-autofill,
+input.onboarding-input:-moz-autofill-preview {
+  background-color: #323339 !important;
+  color: #d1d5db !important;
+}
+
+input.onboarding-input::selection,
+input.onboarding-input::-moz-selection {
+  background-color: rgba(53, 65, 237, 0.35) !important;
+  color: #f5f5f5 !important;
+}
+
+@layer utilities {
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .code-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(128, 128, 128, 0.3) transparent;
+  }
+  
+  .code-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  .code-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .code-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(128, 128, 128, 0.3);
+    border-radius: 4px;
+  }
+  
+  .code-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(128, 128, 128, 0.5);
+  }
+}
+
+/* Edit prompt textarea — custom scrollbar (migrated from PromptActions.tsx inline style) */
+.edit-scrollbar::-webkit-scrollbar {
+  width: 8px !important;
+  display: block !important;
+  background-color: transparent !important;
+}
+
+.edit-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #555 transparent;
+}
+
+.edit-scrollbar::-webkit-scrollbar-track {
+  background-color: transparent !important;
+}
+
+.edit-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #555 !important;
+  border-radius: 4px !important;
+}
+
+.edit-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #666 !important;
+}
