@@ -1,0 +1,5 @@
+@import "./cms-editor-space/cms-theme-colors.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
