@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-08-05T06:48:17.949Z",
+  "source": "Supabase cms_pages (env_key=prod, page_key=resources)",
+  "locales": [
+    "en"
+  ],
+  "data": {
+    "en": {
+      "pageKey": "resources",
+      "locale": "en",
+      "revision": 2,
+      "updatedAt": "2026-07-03T10:51:33.051+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "h1": "Resources",
+        "metaTitle": "PineGen AI | TradingView Pine Script Resources, Guides & Blog",
+        "heroHeadline": "Featured PineGen AI Resources",
+        "heroSubheadline": "Explore our PineGen AI resources and discover the tools, guides, and insights you need to build smarter Pine Script strategies with AI.",
+        "metaDescription": "Unlock the power of Pine Script AI with PineGen AI resources. Explore guides on Pine Script code generator, TradingView strategy generator workflows, Pine Script backtesting, strategy optimization, and risk management to build and improve smarter TradingView strategies."
+      }
+    }
+  }
+}

@@ -1,0 +1,203 @@
+/* Unified Checkout Styles */
+input[type="radio"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  margin-right: 8px;
+  position: relative;
+  cursor: pointer;
+}
+
+input[type="radio"]:checked {
+  border-color: #B517F5;
+}
+
+input[type="radio"]:checked::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #B517F5;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Stripe Elements Custom Styling - Match Image Design */
+.StripeElement {
+  padding: 12px !important;
+  background-color: #1f1f1f !important;
+  border: 1px solid #565869 !important;
+  border-radius: 8px !important;
+  color: #ffffff !important;
+  transition: all 0.2s ease;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 16px !important;
+  font-family: system-ui, sans-serif !important;
+}
+
+.StripeElement--focus {
+  border-color: #ffffff !important;
+  outline: none;
+}
+
+.StripeElement--invalid {
+  border-color: #ff4444 !important;
+}
+
+.StripeElement--complete {
+  border-color: #10b981 !important;
+}
+
+.StripeElement:hover {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.StripeElement input::placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
+
+/* Card Input Wrapper for icons */
+.card-input-wrapper {
+  position: relative;
+}
+
+.card-input-wrapper .StripeElement {
+  padding-right: 40px !important;
+}
+
+.card-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  opacity: 0.4;
+  z-index: 1;
+}
+
+/* Address Element Styling - ChatGPT Style */
+.address-element-wrapper {
+  margin-bottom: 1rem;
+}
+
+/* Target all Stripe AddressElement internal elements */
+.address-element-wrapper [data-testid],
+.address-element-wrapper .Input,
+.address-element-wrapper input,
+.address-element-wrapper select {
+  background-color: #1f1f1f !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+  color: #ffffff !important;
+  padding: 12px 16px !important;
+  font-size: 15px !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  transition: all 0.2s ease !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  outline: none !important;
+}
+
+.address-element-wrapper input::placeholder,
+.address-element-wrapper select::placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+  opacity: 1 !important;
+}
+
+.address-element-wrapper input:hover,
+.address-element-wrapper select:hover {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.address-element-wrapper input:focus,
+.address-element-wrapper select:focus,
+.address-element-wrapper .Input:focus,
+.address-element-wrapper [data-testid]:focus-within {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  outline: none !important;
+}
+
+.address-element-wrapper .Label,
+.address-element-wrapper label {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  margin-bottom: 8px !important;
+  display: block !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+
+/* Field container spacing */
+.address-element-wrapper .Field {
+  margin-bottom: 16px !important;
+}
+
+.address-element-wrapper .Field:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* Error messages */
+.address-element-wrapper .Error,
+.address-element-wrapper .ErrorMessage {
+  color: #ff4444 !important;
+  font-size: 13px !important;
+  margin-top: 6px !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+
+/* Select dropdown styling */
+.address-element-wrapper select {
+  cursor: pointer !important;
+  appearance: none !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23ffffff' fill-opacity='0.6' d='M6 9L1 4h10z'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 12px center !important;
+  padding-right: 40px !important;
+}
+
+.address-element-wrapper select option {
+  background-color: #1f1f1f !important;
+  color: #ffffff !important;
+}
+
+/* Grid layout for address fields */
+.address-element-wrapper .Row {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+  gap: 16px !important;
+  margin-bottom: 16px !important;
+}
+
+/* Phone field styling */
+.address-element-wrapper [data-testid="phone-input"] {
+  background-color: #1f1f1f !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Invalid state */
+.address-element-wrapper input:invalid:not(:placeholder-shown),
+.address-element-wrapper select:invalid:not(:placeholder-shown) {
+  border-color: #ff4444 !important;
+}
+
+/* Complete/valid state */
+.address-element-wrapper input:valid:not(:placeholder-shown),
+.address-element-wrapper select:valid:not(:placeholder-shown) {
+  border-color: rgba(16, 185, 129, 0.5) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card-input-wrapper .StripeElement {
+    padding-right: 12px !important;
+  }
+  
+  .card-icon {
+    display: none;
+  }
+}

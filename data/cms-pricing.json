@@ -1,0 +1,606 @@
+{
+  "generatedAt": "2026-08-05T06:48:17.946Z",
+  "source": "Supabase cms_pages (env_key=prod, page_key=pricing)",
+  "locales": [
+    "au",
+    "en",
+    "sg",
+    "uk",
+    "us"
+  ],
+  "data": {
+    "au": {
+      "pageKey": "pricing",
+      "locale": "au",
+      "revision": 2,
+      "updatedAt": "2026-06-19T07:31:09.321+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "metaTitle": "PineGen AI Pricing Australia | Pine Script AI Plans",
+        "pricingFaqs": [
+          {
+            "answer": "Yes. PineGen AI has a free plan. You get 5 credits per month to generate, test, and refine Pine Script strategies on TradingView at zero cost. Paid plans unlock more credits, more threads, and advanced features like code explanation and debugging support.",
+            "question": "Is there a free plan or trial for PineGen AI?"
+          },
+          {
+            "answer": "Credits are the usage units in PineGen AI. Each time you generate a new strategy, fix a broken script, or refactor existing Pine Script code, credits are used based on the complexity. Credits reset monthly based on your plan. Pro and Business users can also purchase extra credits without waiting for the monthly reset.",
+            "question": "What is a credit and how is it used?"
+          },
+          {
+            "answer": "The free Basic plan gives you 5 monthly credits and 1 chat thread enough to explore Pine Script AI generation and test your first TradingView strategy. The Pro plan gives you 50 credits, 5 chat threads, code explanation, Pine Script debugging AI support, and priority chat. Both plans include tradingview preview chart and backtesting summary.",
+            "question": "What is the difference between the Free and Pro plan?"
+          },
+          {
+            "answer": "Pro suits individual traders building and testing strategies regularly. Business is for high-volume Pine Script users prop traders, trading educators, or professionals managing multiple TradingView strategy projects simultaneously. Business gives you 200 monthly credits, 20 chat threads, and premium dedicated support including all features in pro plan.",
+            "question": "What is the difference between the Pro and Business plan?"
+          },
+          {
+            "answer": "Hiring a freelance Pine Script developer typically costs hundreds to thousands of dollars per strategy plus turnaround time, revision rounds, and timezone friction. PineGen AI generates compiler-validated Pine Script strategies fast, lets you refine through plain-English prompts, and costs less per month than a single hour of freelance development. For Australian traders building and iterating strategies for TradingView, it is significantly faster and more cost-effective.",
+            "question": "How does PineGen AI compare to hiring a Pine Script developer?"
+          },
+          {
+            "answer": "PineGen AI is purpose-built specifically for Pine Script generation unlike general AI tools such as ChatGPT, which are not trained on TradingView's execution environment or Pine Script v6 syntax rules. PineGen AI compiles and validates output before delivery, prevents common errors like repainting, lookahead bias, and missing exits, and supports Pine Script v6 by default. For traders who want error-free, TradingView-ready Pine Script AI, PineGen AI is the purpose-built choice.",
+            "question": "Is PineGen AI the best AI Pine Script generator for TradingView?"
+          },
+          {
+            "answer": "Pro and Business users can purchase extra credits directly from their account without waiting for the monthly reset. This is particularly useful during active strategy development periods when you are iterating quickly on a TradingView Pine Script setup.",
+            "question": "What happens if I run out of credits?"
+          },
+          {
+            "answer": "Yes. One of PineGen AI's most used features is its Pine Script debugging AI capability. Paste your broken script, describe what it should do, and PineGen AI identifies the error, explains it in plain English, and returns a working version. This covers compilation errors, runtime issues, v5 to v6 migration problems, and logic errors in existing TradingView strategies.",
+            "question": "Can I use PineGen AI to fix broken Pine Script code?"
+          },
+          {
+            "answer": "Yes. There are no lock-in contracts on any PineGen AI plan. You can cancel at any time and your access continues until the end of your current billing period.",
+            "question": "Can I cancel my plan anytime?"
+          },
+          {
+            "answer": "No. PineGen AI pricing is straightforward, the free plan is completely free, and paid plans are billed monthly or yearly with a 20% discount on annual billing. There are no setup fees, no hidden charges, and no lock-in contracts. Extra credits can be purchased on demand on Pro and Business plans.",
+            "question": "Are there any hidden fees or setup costs?"
+          }
+        ],
+        "planOverrides": [
+          {
+            "id": "hobby",
+            "displayName": "Basic",
+            "featureLines": [
+              "5 Credits / month",
+              "1 Chat Thread",
+              "Prompt Builder",
+              "View Credit History",
+              "Full Backtesting & Preview",
+              "Limited Support Chat (Low priority)"
+            ],
+            "subtitleLabel": "For Beginners",
+            "descriptionLabel": "Try the best free AI Pine Script generator for TradingView."
+          },
+          {
+            "id": "pro",
+            "displayName": "Pro",
+            "featureLines": [
+              "50 Credits / month",
+              "5 Chat Threads",
+              "Prompt Builder",
+              "View Credit History",
+              "Full Backtesting & Preview",
+              "Code Explanation & Debugging",
+              "Priority Support Chat",
+              "Thread Delete Feature",
+              "Buy Extra Credits"
+            ],
+            "subtitleLabel": "For Active Traders",
+            "descriptionLabel": "For traders focused on building and backtesting Pine Script strategies with confidence."
+          },
+          {
+            "id": "business",
+            "displayName": "Business",
+            "featureLines": [
+              "200 Credits / month",
+              "20 Chat Threads",
+              "Prompt Builder",
+              "View Credit History",
+              "Full Backtesting & Preview",
+              "Code Explanation & Debugging",
+              "Premium Support Chat",
+              "Thread Delete Feature",
+              "Buy Extra Credits"
+            ],
+            "subtitleLabel": "For Trading Professionals",
+            "descriptionLabel": "For professionals using maximum Pine Script productivity and priority assistance."
+          },
+          {
+            "id": "enterprise",
+            "displayName": "Enterprise",
+            "featureLines": [
+              "Everything in Business, plus:",
+              "2500 Credits / Month",
+              "Unlimited Chat Threads",
+              "Best Priority Support",
+              "Faster, accurate AI Generations",
+              "Prioritized Generations in Peak Hours",
+              "Generate same strategy with multi-variants",
+              "Free AI Strategy Optimizations",
+              "Team Workspaces",
+              "Full PineGen AI API Access",
+              "Strategy Generations Based on Live Markets",
+              "Built from multiple sources"
+            ],
+            "subtitleLabel": "For Enterprise Teams",
+            "descriptionLabel": "For enterprise teams needing scalable, high-volume generation."
+          }
+        ],
+        "metaDescription": "Affordable Pine Script AI plans for Australian traders. Less than your TradingView subscription. Build validated, v6-ready Pine Script code.",
+        "startBuildingSectionTitle": "Turn your trading ideas into TradingView Pine Script",
+        "startBuildingSectionCtaText": "Get Started Free",
+        "startBuildingSectionDescription": "Join thousands of traders who've stopped debugging broken AI code and started building strategies that actually work."
+      }
+    },
+    "en": {
+      "pageKey": "pricing",
+      "locale": "en",
+      "revision": 3,
+      "updatedAt": "2026-07-08T05:24:07.458+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "metaTitle": "PineGen AI | Pricing & Plans",
+        "pricingFaqs": [
+          {
+            "answer": "In PineGen AI, credits are monthly usage units in your plan that are used when you work with the platform’s AI features, such as generating, refining, explaining Pine Script code. The number of credits you get each month depends on your plan.",
+            "question": "What is a credit and how is it used?"
+          },
+          {
+            "answer": "PineGen AI is free to use, but the free plan comes with lower limits compared to paid plans like Pro, and Business. PineGen AI has a free plan called Basic. The free plan is meant for users getting started with AI Pine Script generation using PineGen AI. It includes 5 credits per month, 1 chat thread, prompt builder, credit history, full backtesting and preview, and limited low-priority support.\n\nPineGen AI is free to use, but the free plan comes with lower limits compared to paid plans like Pro, Business, and Enterprise.",
+            "question": "Is PineGen AI free to use?"
+          },
+          {
+            "answer": "The Free plan is designed for beginners who are just getting started. It includes 5 credits per month and only 1 chat thread, with basic features like prompt builder, backtesting, live preview chart and limited support. It’s mainly useful for trying out the platform.\n\nThe Pro plan ($39/month) is built for active users who want to use PineGen AI more consistently. It increases usage to 50 credits per month and 5 chat threads, and adds important features like code explanation and debugging, priority support, thread management, and the ability to buy extra credits.\n\nFree is for testing and learning, while Pro is for regular strategy building with more flexibility, higher limits, and better support.",
+            "question": "What is the main difference between the Free and $39 (Pro) plan?"
+          },
+          {
+            "answer": "The Pro plan is designed for individual traders and developers who want to go beyond the free tier. It includes 50 credits per month, allowing for a moderate level of strategy generation and testing. You also get 5 chat threads, along with features like full backtesting and preview, code explanation and debugging, thread delete feature, buy extra credits and priority support. This plan is ideal if you are actively building strategies but at a controlled pace and mainly working on your own.\n\nThe Business plan is built for higher usage and more demanding workflows. It increases capacity to 200 credits per month and expands to 20 chat threads, allowing you to run more strategies and manage more conversations at once. In addition to everything in Pro, it offers premium support, making it more suitable for users who rely on the platform more frequently. This plan is best for traders who need more volume, more threads, and smoother ongoing usage compared to Pro.",
+            "question": "What is the main difference between the $39 (Pro) and $99 (Business) plans?"
+          },
+          {
+            "answer": "The Business plan ($99/month) is designed for professionals and small teams who need higher usage. It includes 200 credits per month, 20 chat threads, full backtesting, code explanation, thread delete feature, ability to buy extra credits and premium support. It’s suitable for users who are actively generating and refining strategies at a higher volume.\n\nThe Enterprise plan ($999/month) is built for large teams and high-scale operations. It includes everything in Business, but significantly expands capacity to 2500 credits per month and provides unlimited chat threads. It also offers the highest level of priority support, along with faster and more accurate AI generations, full API access, prioritized processing during peak times, multi-variant strategy generation, team access and advanced optimization features.",
+            "question": "What is the difference between the $99 (Business) and $999 (Enterprise) plans?"
+          },
+          {
+            "answer": "If you run out of credits, you won’t be able to generate new strategies until you have credits available again.\n\nYou can either wait for your credits to reset at the start of your next billing cycle, upgrade your plan if you using the free plan with limited generations or purchase additional credits (available on paid plans) to continue using the platform without interruption.",
+            "question": "What happens if I run out of credits?"
+          },
+          {
+            "answer": "To view your credit history, open the app and check the Credit Usage section near the prompt box. You can also view it by going to the app, clicking your profile icon, open Settings, and then select Credit Usage.",
+            "question": "How to view credit history?"
+          },
+          {
+            "answer": "The Enterprise plan is for teams or high-volume users who need much higher limits and advanced capabilities. It is best suited for businesses that need 2500 credits per month, unlimited chat threads, team workspaces, full API access, faster AI generations, and advanced features built for larger-scale use.",
+            "question": "Who is the Enterprise plan for?"
+          },
+          {
+            "answer": "Prompt Builder is a feature that helps you create better prompts for strategy generation. Instead of writing everything manually, it guides you in structuring your request more clearly by helping you define things like entry conditions, exit conditions, indicators, filters, and risk management. This makes it easier to describe the strategy you want, especially if you are not sure how to phrase it properly.",
+            "question": "What is prompt builder?"
+          },
+          {
+            "answer": "All PineGen AI plans are capable of generating high-quality Pine Script code. However, the Enterprise plan offers the fastest and most prioritized generation.\n\nWhile Free, Pro, and Business plans also generate code efficiently, Enterprise users get top priority during peak times, along with faster processing and more advanced generation performance.",
+            "question": "Does PineGen AI generate fastest code in Enterprise Plan?"
+          },
+          {
+            "answer": "It means you can generate multiple versions of the same strategy idea, so you can compare different variations of the logic instead of working with just one output. This feature is only available on the Enterprise plan, and it can make it easier to test alternatives and choose the version that fits your goal better.",
+            "question": "What does “multi-variant strategy generation” mean?"
+          },
+          {
+            "answer": "This feature is only available on the Enterprise plan. It uses a stronger AI system to understand your strategy idea more accurately and generate cleaner, more reliable Pine Script code, which can help reduce fixes and improve output quality.",
+            "question": "How does the Advanced AI Model improve strategy generation?"
+          },
+          {
+            "answer": "This feature is only available on the Enterprise plan. It gives your strategy generations priority when demand is high, so your requests can be processed faster during peak times. It helps reduce waiting time when many users are generating at the same time.",
+            "question": "What is Priority Compute and how does it help during peak hours?"
+          },
+          {
+            "answer": "You can connect PineGen AI to your own apps or systems and automate strategy generation using the full access API.",
+            "question": "What can I do with Full API Access?"
+          },
+          {
+            "answer": "It helps generate strategies using current market conditions instead of relying only on static inputs. This feature is only available on the Enterprise plan, and it is designed to make strategy generation more relevant to what is happening in the market right now.",
+            "question": "What does Real-Time Strategy Discovery mean?"
+          },
+          {
+            "answer": "It improves strategy quality by building strategy generations from multiple sources instead of relying on just one input, which can help produce more informed and better-rounded outputs.\n\nThis feature is only available on the Enterprise plan and It also sits alongside Enterprise features like strategy generations based on live markets, so the goal is to make the generated strategy more relevant and stronger overall.",
+            "question": "How does Multi-Source Intelligence improve strategy quality?"
+          },
+          {
+            "answer": "Yes, you can cancel your subscription at any time. Once you cancel, your plan will remain active until the end of your current billing period, and you won’t be charged again after that.",
+            "question": "Can I cancel my plan anytime?"
+          }
+        ],
+        "planOverrides": [
+          {
+            "id": "hobby",
+            "displayName": "Basic",
+            "featureLines": [
+              "5 Credits / month",
+              "1 Chat Thread",
+              "Prompt builder",
+              "View credit history",
+              "Full Backtesting & Preview",
+              "Limited Support Chat (Low priority)"
+            ],
+            "subtitleLabel": "For Beginners"
+          },
+          {
+            "id": "pro",
+            "displayName": "Pro",
+            "featureLines": [
+              "50 Credits / month",
+              "5 Chat Threads",
+              "Prompt builder",
+              "View credit history",
+              "Full Backtesting & Preview",
+              "Code Explanation & Debugging",
+              "Priority Support Chat",
+              "Thread Delete Feature",
+              "Buy Extra Credits"
+            ],
+            "subtitleLabel": "For Active Traders"
+          },
+          {
+            "id": "business",
+            "displayName": "Business",
+            "featureLines": [
+              "200 Credits / month",
+              "20 Chat Threads",
+              "Prompt builder",
+              "View credit history",
+              "Full Backtesting & Preview",
+              "Code Explanation & Debugging",
+              "Premium Support Chat",
+              "Thread Delete Feature",
+              "Buy Extra Credits"
+            ],
+            "subtitleLabel": "For Trading Experts"
+          },
+          {
+            "id": "enterprise",
+            "displayName": "Enterprise",
+            "featureLines": [
+              "Everything in Business, plus:",
+              "2500 Credits / Month",
+              "Unlimited Chat Threads",
+              "Best Priority Support",
+              "Faster, accurate AI Generations",
+              "Prioritized Generations in Peak Hours",
+              "Generate same strategy with multi-variants",
+              "Free AI Strategy Optimizations",
+              "Team Workspaces",
+              "Full PineGen AI API Access",
+              "Strategy Generations Based on Live Markets",
+              "Built from multiple sources"
+            ],
+            "subtitleLabel": "For Enterprise Teams"
+          }
+        ],
+        "metaDescription": "Explore PineGen AI pricing plans for Pine Script AI generation. Compare plans, features, and subscriptions to build and backtest Pine Script code.",
+        "pricingSectionDescription": "Choose a plan and start your Pine Script journey with PineGen AI"
+      }
+    },
+    "sg": {
+      "pageKey": "pricing",
+      "locale": "sg",
+      "revision": 3,
+      "updatedAt": "2026-07-03T03:36:33.817+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "metaTitle": "PineGen AI Pricing & Plans | Pine Script AI Generator",
+        "pricingFaqs": [
+          {
+            "answer": "Credits are the monthly usage units included in your PineGen AI plan. They are used when you access AI features such as generating Pine Script strategy code, refining logic, explaining code, debugging scripts, or improving an existing TradingView strategy. The number of credits you receive each month depends on your selected plan, so beginners can start small while active traders, developers, and teams can choose higher limits when they need more Pine Script AI usage.",
+            "question": "How do PineGen AI credits work?"
+          },
+          {
+            "answer": "Yes. PineGen AI offers a free Basic plan for users who want to try AI Pine Script generation before choosing a paid plan. The Basic plan includes 5 credits per month, 1 chat thread, Prompt Builder, credit history, full backtesting and preview, and limited low-priority support. It is a practical starting point for beginners who want to create Pine Script with AI, test simple TradingView strategy ideas, and understand how PineGen AI works. Paid plans such as Pro, Business, and Enterprise provide higher limits, more chat threads, stronger support, and additional features for regular strategy building.",
+            "question": "Is PineGen AI free to start using?"
+          },
+          {
+            "answer": "The Basic Free plan is designed for beginners who want to explore PineGen AI with a lower monthly limit. It gives you 5 credits per month and 1 chat thread, along with core features such as Prompt Builder, credit history, full backtesting, and live preview. It is mainly useful for learning the platform, testing small Pine Script strategy ideas, and understanding how AI can help generate TradingView-ready Pine Script.\n\n\nThe Pro plan, priced at S$49.83/month, is built for active traders and developers who want to use PineGen AI more consistently. It includes 50 credits per month, 5 chat threads, code explanation and debugging, priority support, thread delete options, and the ability to buy extra credits. Basic is best for trying and learning, while Pro is better for regular strategy creation, refinement, and Pine Script testing with more flexibility.",
+            "question": "What is the difference between the Basic Free plan and the S$49.83 Pro plan?"
+          },
+          {
+            "answer": "The Pro plan is suitable for individual traders, developers, and serious learners who want more room than the free plan provides. It includes 50 credits per month, 5 chat threads, full backtesting and preview, Pine Script code explanation, debugging support, thread delete options, extra credit purchases, and priority support. It is a strong option if you are building TradingView strategies regularly but still working at a controlled pace.\n\n\nThe Business plan, priced at S$126.50/month, is made for users who need higher-volume Pine Script AI generation. It increases your monthly allowance to 200 credits and expands your account to 20 chat threads, making it easier to manage more strategy ideas, compare variations, and work on multiple TradingView scripts without mixing everything together. It also includes premium support, which is useful for traders and professionals who rely on PineGen AI more frequently.",
+            "question": "How is the S$49.83 Pro plan different from the S$126.50 Business plan?"
+          },
+          {
+            "answer": "When you run out of credits, you will not be able to generate new Pine Script strategies or use credit-based AI actions until more credits are available. You can wait for your credits to reset at the start of your next billing cycle, upgrade to a plan with higher monthly limits, or buy extra credits if your plan supports it. This helps active users continue generating, refining, and testing TradingView-ready Pine Script without waiting for the next monthly reset.",
+            "question": "What happens when I use all my credits?"
+          },
+          {
+            "answer": "You can view your credit usage inside the PineGen AI app. The quickest way is to check the Credit Usage area near the prompt box. You can also open the app, click your profile icon, go to Settings, and select Credit Usage. This helps you track how your credits are being used across Pine Script generation, refinements, debugging, code explanations, and other AI-powered actions.",
+            "question": "Where can I check my credit usage history?"
+          },
+          {
+            "answer": "The Enterprise plan is designed for teams, businesses, and high-volume users who need much higher limits and advanced capabilities. It is best suited for users who need 2500 credits per month, unlimited chat threads, team access, full API access, faster AI generation, priority compute, multi-variant strategy generation, and advanced features for larger-scale Pine Script strategy creation. Enterprise is also useful for teams that want to connect PineGen AI with internal tools or build a more structured system for generating and managing TradingView strategy ideas.",
+            "question": "Who should choose the Enterprise plan?"
+          },
+          {
+            "answer": "Prompt Builder helps you create clearer prompts for Pine Script strategy generation. Instead of writing a full request manually, it guides you to define important strategy details such as entry conditions, exit conditions, indicators, filters, alerts, and risk management rules. This is especially useful for beginners who know their trading idea but are unsure how to explain it clearly. Better prompts can lead to better Pine Script output, clearer strategy logic, and fewer confusing revisions.",
+            "question": "What does Prompt Builder do?"
+          },
+          {
+            "answer": "Yes, the Enterprise plan receives the fastest and most prioritized generation experience available in PineGen AI. All plans can generate Pine Script strategy code, but Enterprise users receive higher priority during busy periods, faster processing, and access to more advanced generation capabilities. This is useful for teams and high-volume users who need to create, compare, refine, and test multiple TradingView strategy ideas with less waiting time.",
+            "question": "Does the Enterprise plan generate Pine Script code faster?"
+          },
+          {
+            "answer": "Multi-variant strategy generation means creating multiple versions of the same trading idea so you can compare different approaches instead of relying on a single output. For example, you may want one version with stricter entries, another with different exit rules, and another with alternative risk settings. This Enterprise feature helps users test strategy logic from different angles and choose the version that best matches their goal before further refinement or backtesting.",
+            "question": "What is multi-variant strategy generation?"
+          },
+          {
+            "answer": "The Advanced AI Model is available on the Enterprise plan and is designed to understand more complex strategy requests with greater accuracy. It can help generate cleaner Pine Script strategy code, improve logic structure, and reduce the amount of manual fixing needed after generation. While no AI tool should be treated as a guarantee of perfect trading logic, this feature helps improve the quality, clarity, and usefulness of generated Pine Script code for advanced users.",
+            "question": "How does the Advanced AI Model improve Pine Script generation?"
+          },
+          {
+            "answer": "Priority Compute is an Enterprise feature that gives your AI generation requests higher priority when platform demand is high. During peak times, many users may be generating Pine Script strategies, testing ideas, or refining TradingView scripts at the same time. Priority Compute helps Enterprise users reduce waiting time and maintain faster access, which is important for teams and high-volume users who depend on consistent generation speed.",
+            "question": "What is Priority Compute and why does it matter?"
+          },
+          {
+            "answer": "Full API Access lets Enterprise users connect PineGen AI with their own apps, internal systems, or automation tools. This can help teams generate Pine Script strategy code programmatically, connect PineGen AI to custom dashboards, or build internal tools around strategy creation and testing. It is most useful for businesses, developers, and advanced users who want more control than the standard app interface provides.",
+            "question": "What can I do with Full API Access?"
+          },
+          {
+            "answer": "Real-Time Strategy Discovery is an Enterprise feature designed to help generate strategy ideas with stronger awareness of current market conditions rather than relying only on static inputs. It supports users who want more relevant strategy discovery for active markets. This can be useful for traders who monitor changing conditions across markets such as crypto, forex, indices, or equities and want PineGen AI to help shape TradingView strategy ideas around more timely context.",
+            "question": "What does Real-Time Strategy Discovery mean?"
+          },
+          {
+            "answer": "Multi-Source Intelligence helps improve strategy generation by using broader context instead of depending on only one input. The goal is to produce more informed, better-rounded strategy outputs that can be refined, tested, and compared more effectively. This Enterprise feature works alongside other advanced capabilities such as real-time strategy discovery and multi-variant generation, helping teams explore stronger Pine Script strategy ideas with more context behind the output.",
+            "question": "How does Multi-Source Intelligence support better strategy quality?"
+          },
+          {
+            "answer": "Yes. You can cancel your PineGen AI subscription at any time. After cancellation, your plan remains active until the end of your current billing period, and you will not be charged again after that period ends. This gives you flexibility to start with a plan, test whether it fits your Pine Script AI needs, and change or cancel based on how much strategy generation, debugging, backtesting, and refinement you actually use.",
+            "question": "Can I cancel my PineGen AI plan anytime?"
+          }
+        ],
+        "planOverrides": [
+          {
+            "id": "hobby",
+            "displayName": "Basic",
+            "featureLines": [
+              "5 Credits / month",
+              "1 Chat Thread",
+              "Prompt Builder",
+              "View credit history",
+              "Full Backtesting & Preview",
+              "Limited Support Chat (Low priority)"
+            ],
+            "subtitleLabel": "For Beginners"
+          },
+          {
+            "id": "pro",
+            "displayName": "Pro",
+            "featureLines": [
+              "50 Credits / month",
+              "5 Chat Threads",
+              "Prompt Builder",
+              "View credit history",
+              "Full Backtesting & Preview",
+              "Code Explanation & Debugging",
+              "Priority Support Chat",
+              "Thread Delete Feature",
+              "Buy Extra Credits"
+            ],
+            "subtitleLabel": "For Active Traders"
+          },
+          {
+            "id": "business",
+            "displayName": "Business",
+            "featureLines": [
+              "200 Credits / month",
+              "20 Chat Threads",
+              "Prompt Builder",
+              "View credit history",
+              "Full Backtesting & Preview",
+              "Code Explanation & Debugging",
+              "Premium Support Chat",
+              "Thread Delete Feature",
+              "Buy Extra Credits",
+              "Compare All Features"
+            ],
+            "subtitleLabel": "For Trading Experts"
+          }
+        ],
+        "metaDescription": "See PineGen AI pricing - Free, Pro and Business plans for generating, fixing,  backtesting Pine Script on TradingView. No coding needed. Start free today.",
+        "startBuildingSectionDescription": "Convert complex natural language prompts into error-free code, built for traders navigating both local and global markets. No coding. No confusion."
+      }
+    },
+    "uk": {
+      "pageKey": "pricing",
+      "locale": "uk",
+      "revision": 3,
+      "updatedAt": "2026-06-26T11:11:33.893+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "metaTitle": "PineGen AI Pricing | Plans for Every Pine Script Need",
+        "pricingFaqs": [
+          {
+            "answer": "The Basic plan is a good starting point if you want to try PineGen AI and create your first Pine Script strategy. It gives you enough access to understand how the platform works before choosing a paid plan.",
+            "question": "Which PineGen AI plan should I choose first?"
+          },
+          {
+            "answer": "Credits are used when generating Pine Script strategies with PineGen AI. The number of credits you receive depends on your plan, so users who build more often may prefer Pro or Business.",
+            "question": "What are credits used for in PineGen AI?"
+          },
+          {
+            "answer": "Yes. Basic, Pro, and Business all include the Prompt Builder. It helps you describe your strategy idea more clearly before generating Pine Script code.",
+            "question": "Does every plan include the Prompt Builder?"
+          },
+          {
+            "answer": "Yes. Basic includes limited access, while Pro and Business include full access. This helps you review generated strategies visually and check performance before making further improvements.",
+            "question": "Is Backtesting and Live Preview included in all plans?"
+          },
+          {
+            "answer": "Yes. Pro and Business give you more strategy threads, so you can keep different ideas separate. Basic includes 1 strategy thread, Pro includes 5, and Business includes 20.",
+            "question": "Can I manage more than one strategy idea?"
+          },
+          {
+            "answer": "Yes. Business is better for users who need higher usage, more saved threads, premium support, and more space to organise multiple Pine Script strategy ideas.",
+            "question": "Is the Business plan suitable for teams or regular strategy creation?"
+          }
+        ],
+        "planOverrides": [
+          {
+            "id": "hobby",
+            "displayName": "Basic",
+            "featureLines": [
+              "5 credits per month",
+              "1 strategy thread",
+              "Prompt Builder",
+              "Credit usage history",
+              "Backtesting and Live Preview chart access",
+              "Limited support chat"
+            ],
+            "subtitleLabel": "For New Strategy Builders",
+            "descriptionLabel": "Best for users who are getting started with AI-assisted Pine Script generation and want to test PineGen AI before upgrading."
+          },
+          {
+            "id": "pro",
+            "displayName": "Pro",
+            "featureLines": [
+              "50 credits per month",
+              "5 strategy threads",
+              "Prompt Builder",
+              "Credit usage history",
+              "Full Backtesting and Live Preview chart",
+              "Code Explanation and Debugging",
+              "Priority Support Chat",
+              "Thread Delete Feature",
+              "Buy Extra Credits"
+            ],
+            "subtitleLabel": "For Active Strategy Builders",
+            "descriptionLabel": "Best for traders and strategy builders who want more Pine Script generations, more saved threads, and access to advanced support features."
+          },
+          {
+            "id": "business",
+            "displayName": "Business",
+            "featureLines": [
+              "200 credits per month",
+              "20 strategy threads",
+              "Prompt Builder",
+              "Credit usage history",
+              "Full Backtesting and Live Preview chart",
+              "Code Explanation and Debugging",
+              "Premium Support Chat",
+              "Thread Delete Feature",
+              "Buy Extra Credits"
+            ],
+            "subtitleLabel": "For High-Volume Strategy Builders",
+            "descriptionLabel": "Best for high-volume users who need more credits, more strategy threads, and premium support for regular Pine Script strategy creation."
+          },
+          {
+            "id": "enterprise",
+            "displayName": "Enterprise",
+            "featureLines": [
+              "Everything in Business, plus:",
+              "2500 Credits / Month",
+              "Unlimited Chat Threads",
+              "Best Priority Support",
+              "Faster, accurate AI Generations",
+              "Prioritized Generations in Peak Hours",
+              "Generate same strategy with multi-variants",
+              "Free AI Strategy Optimizations",
+              "Team Workspaces",
+              "Full PineGen AI API Access",
+              "Strategy Generations Based on Live Markets",
+              "Built from multiple sources"
+            ],
+            "subtitleLabel": "For Enterprise Teams",
+            "descriptionLabel": "For enterprise teams needing scalable, high-volume generation."
+          }
+        ],
+        "metaDescription": "See what each PineGen AI plan offers. Start free, then move up to Pro or Business when you need more Pine Script generations and debugging.",
+        "startBuildingSectionDescription": "Convert complex prompts into Error-free code. No coding. No confusion."
+      }
+    },
+    "us": {
+      "pageKey": "pricing",
+      "locale": "us",
+      "revision": 5,
+      "updatedAt": "2026-07-02T05:14:45.802+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "metaTitle": "PineGen AI Pricing | Simple Plans, Powerful Features",
+        "pricingFaqs": [
+          {
+            "answer": "Extra credit purchase is available on Pro and Business. It is not included with the Basic plan.",
+            "question": "Can I buy extra credits on every plan?"
+          },
+          {
+            "answer": "You can wait until your credits reset in the next billing cycle. Pro and Business users can also buy extra credits if they need more usage before the next reset.",
+            "question": "What happens if I run out of credits?"
+          },
+          {
+            "answer": "Pro is best for active individual users. Business is better for higher-volume users who need 200 monthly credits, 20 chat threads, premium support, and more space to manage multiple strategy ideas.",
+            "question": "What is the difference between Pro and Business?"
+          },
+          {
+            "answer": "Many traders start with Basic to test PineGen AI, then move to Pro when they want more room to build and improve strategies. Pro gives more credits, more strategy threads, full Backtesting and Preview, Code Explanation and Debugging, and priority support.",
+            "question": "Why do traders upgrade from Basic to Pro?"
+          },
+          {
+            "answer": "PineGen AI supports monthly and yearly billing. Monthly billing gives flexibility, while yearly billing is better for users who plan to build Pine Script strategies with PineGen AI long term.",
+            "question": "Is PineGen AI pricing monthly or yearly?"
+          }
+        ],
+        "planOverrides": [
+          {
+            "id": "hobby",
+            "displayName": "Basic",
+            "featureLines": [
+              "5 credits per month",
+              "1 strategy thread (chat thread)",
+              "Prompt Builder",
+              "Credit usage history",
+              "Backtesting & Live Preview chart access",
+              "Limited support chat"
+            ],
+            "subtitleLabel": "For Beginners",
+            "descriptionLabel": "Try PineGen AI free plan! understand how it works, generate a first strategy, and decide whether to upgrade."
+          },
+          {
+            "id": "pro",
+            "displayName": "Pro",
+            "featureLines": [
+              "50 credits per month",
+              "5 strategy threads (chat threads)",
+              "Prompt Builder",
+              "Credit usage history",
+              "Full Backtesting & Live Preview chart",
+              "Code Explanation & Debugging",
+              "Priority Support Chat",
+              "Thread Delete Feature",
+              "Buy Extra Credits"
+            ],
+            "subtitleLabel": "For Active Traders",
+            "descriptionLabel": "Move beyond the free plan with more room to create, test, refine, and understand your Pine Script strategies."
+          },
+          {
+            "id": "business",
+            "displayName": "Business",
+            "featureLines": [
+              "200 credits per month",
+              "20 strategy threads (Chat threads)",
+              "Prompt Builder",
+              "Credit usage history",
+              "Full Backtesting & Live Preview chart",
+              "Code Explanation & Debugging",
+              "Premium Support Chat",
+              "Thread Delete Feature",
+              "Buy Extra Credits"
+            ],
+            "subtitleLabel": "For Trading Professionals",
+            "descriptionLabel": "Scale your Pine Script strategy building with more credits, more saved threads, debugging tools, and premium support."
+          }
+        ],
+        "metaDescription": "Explore PineGen AI flexible pricing plans. Get AI-powered Pine Script code generation at a price point that fits your goals. Plans starting at 39$.",
+        "startBuildingSectionTitle": "Build Your Next TradingView Strategy with PineGen AI",
+        "startBuildingSectionDescription": "Create Pine Script strategy code faster with PineGen AI for US TradingView users."
+      }
+    }
+  }
+}

@@ -1,0 +1,1169 @@
+{
+  "generatedAt": "2026-08-05T06:48:17.932Z",
+  "source": "Supabase cms_pages (env_key=prod, page_key=home)",
+  "locales": [
+    "ar",
+    "au",
+    "en",
+    "sg",
+    "uk",
+    "us"
+  ],
+  "data": {
+    "ar": {
+      "pageKey": "home",
+      "locale": "ar",
+      "revision": 2,
+      "updatedAt": "2026-06-23T06:28:15.374+00:00",
+      "updatedBy": "gcc-home-pricing-seed@pinegen.ai",
+      "payload": {
+        "faqs": [
+          {
+            "answer": "PineGen AI هو مولد أكواد Pine Script مدعوم بالذكاء الاصطناعي مصمم لـ TradingView. يساعد المستخدمين على إنشاء وتحسين وشرح استراتيجيات Pine Script بشكل أسرع باستخدام سير عمل بدون أكواد، مع مخطط معاينة مباشر وملخص لاختبار الاستراتيجية (backtesting).",
+            "question": "ما هو PineGen AI؟"
+          },
+          {
+            "answer": "نعم، يمكن للذكاء الاصطناعي المساعدة في ذلك، وقد تم تصميم PineGen AI لجعل هذه العملية أسهل. معه، يمكنك تحويل فكرة تداول إلى كود استراتيجية Pine Script بسرعة، ثم استخدام أدواته لتحسين واختبار استراتيجيتك.",
+            "question": "هل يمكن للذكاء الاصطناعي المساعدة في إنشاء Pine Script لـ TradingView؟"
+          },
+          {
+            "answer": "نعم، يمكنك استخدامه مع حساب TradingView مجاني. ومع ذلك، قد تعتمد بعض الميزات المتقدمة والتنبيهات على خطتك. يساعدك PineGen AI في إنشاء الأكواد بشكل أسرع باستخدام الذكاء الاصطناعي.",
+            "question": "هل يمكنني استخدام Pine Script على TradingView مجانًا؟"
+          },
+          {
+            "answer": "تشمل الأخطاء الشائعة مشاكل إعادة الرسم (repainting)، ومنطق الدخول والخروج الخاطئ، وسوء إدارة المخاطر، وأخطاء بناء الجملة البرمجية. يمكنك تقليل هذه المشاكل من خلال إنشاء أكواد منظمة وموثقة باستخدام PineGen AI.",
+            "question": "ما هي أخطاء البرمجة الشائعة في Pine Script؟"
+          },
+          {
+            "answer": "يمكن أن يكون Pine Script تحديًا في البداية، خاصة عند تعلم منطق الاستراتيجيات والقواعد الخاصة بـ TradingView. يسهل PineGen AI ذلك من خلال توفير طريقة بسيطة للمبتدئين لإنشاء وفهم الاستراتيجيات باستخدام أوامر بسيطة.",
+            "question": "هل تعلم Pine Script صعب للمبتدئين؟"
+          },
+          {
+            "answer": "يمكنك أتمتة الاستراتيجية من خلال إنشاء المنطق في TradingView واستخدام التنبيهات لتشغيل سير عمل التداول الخاص بك. يساعد PineGen AI في ذلك من خلال إنشاء أكواد جاهزة للتنبيهات والأتمتة.",
+            "question": "كيف يمكنني أتمتة استراتيجية Pine Script؟"
+          },
+          {
+            "answer": "نعم، البدء مع PineGen AI بسيط ومجاني. يمكن للمستخدمين الجدد استكشاف كيفية إنشاء استراتيجيات بمجرد التسجيل. ابدأ مجانًا:",
+            "question": "هل البدء مع PineGen AI مجاني حقًا؟"
+          },
+          {
+            "answer": "يمكنك اختبار الاستراتيجية في TradingView من خلال تطبيقها على الرسم البياني والتحقق من أدائها عبر 'Strategy Tester'. يسهل PineGen AI هذه العملية من خلال توفير الكود مع مخطط معاينة مباشر.",
+            "question": "كيف أقوم باختبار (backtest) استراتيجية Pine Script؟"
+          },
+          {
+            "answer": "يدعم TradingView حاليًا Pine Script v6، ويستخدم PineGen AI أيضًا v6 لإنشاء الأكواد، مما يضمن استخدام أحدث بيئة برمجية متاحة.",
+            "question": "ما هو إصدار Pine Script الذي يدعمه TradingView؟"
+          }
+        ],
+        "features": [
+          {
+            "title": "1) توليد كود فوري",
+            "bullets": [
+              "صف استراتيجيتك بكلمات بسيطة",
+              "أنشئ أكواد Pine Script أسرع من البرمجة اليدوية",
+              "رائع للمبتدئين والمتداولين وغير المبرمجين",
+              "بناء كود استراتيجية معتمد وقابل للتنفيذ",
+              "مصمم لبناء استراتيجيات أسرع وخالية من الأخطاء"
+            ],
+            "description": "يساعدك PineGen AI على الانتقال من فكرة تداول باللغة العادية إلى Pine Script جاهز لـ TradingView دون الحاجة لتعلم البرمجة."
+          },
+          {
+            "title": "2) مخطط معاينة مباشر",
+            "bullets": [
+              "معاينة سلوك الاستراتيجية بشكل أسرع",
+              "فهم نقاط الدخول والخروج والمنطق بشكل أكثر وضوحاً",
+              "مفيد لمستخدمي TradingView الجدد وذوي الخبرة",
+              "يجعل إنشاء Pine Script يبدو أكثر عملية وأقل تقنية"
+            ],
+            "description": "بدلاً من تخمين ما سيفعله الكود، يمنحك PineGen AI طريقة مرئية لفهم استراتيجيتك من خلال معاينة مخطط TradingView المدمج."
+          },
+          {
+            "title": "3) ملخص الاختبار الخلفي",
+            "bullets": [
+              "مراجعة نتائج الأداء الرئيسية في مكان واحد",
+              "أفضل لتحديد ما إذا كانت الفكرة تستحق التحسين",
+              "يجعل فهم الاختبار الخلفي لـ Pine Script أسهل",
+              "يساعد في ربط مخرجات الكود بأداء التداول الفعلي"
+            ],
+            "description": "يساعد PineGen AI المتداولين على مراجعة نتائج استراتيجياتهم، ليفهموا الأداء بسرعة قبل تحسين الكود."
+          },
+          {
+            "title": "4) تحسين متكرر / إعادة هيكلة الكود",
+            "bullets": [
+              "طلب تغييرات في الدخول، الخروج، الفلاتر، أو إعدادات المخاطر",
+              "إعادة هيكلة الكود لجعله أكثر نظافة وسهولة في الإدارة",
+              "اختبار نسخ جديدة من نفس الاستراتيجية بشكل أسرع",
+              "مفيد للمتداولين الذين يسعون للتحسين المستمر"
+            ],
+            "description": "يعمل PineGen AI أيضاً كمساعد ذكاء اصطناعي لـ Pine Script، مما يساعدك على تحسين القواعد وتحديث المنطق."
+          },
+          {
+            "title": "5) متابعة المحادثة",
+            "bullets": [
+              "إضافة قواعد جديدة دون تكرار كل شيء",
+              "تعديل الاستراتيجيات الحالية من خلال أوامر المتابعة",
+              "أفضل لتطوير الاستراتيجيات المعقدة",
+              "يجعل توليد Pine Script يبدو أكثر طبيعية وإرشاداً",
+              "أكمل من حيث توقفت",
+              "حافظ على سياق استراتيجيتك السابقة في الدردشة"
+            ],
+            "description": "بدلاً من كتابة أمر جديد في كل مرة، يتيح لك PineGen AI مواصلة نفس النقاش للحفاظ على تدفق عمل ثابت."
+          },
+          {
+            "title": "6) إدارة سلاسل الدردشة",
+            "bullets": [
+              "احتفظ بكل استراتيجية Pine Script في مساحة عمل خاصة بها",
+              "مقارنة المفاهيم المختلفة بسهولة أكبر",
+              "تتبع المراجعات والتجارب مع ارتباك أقل",
+              "العودة إلى المحادثات السابقة في أي وقت",
+              "أفضل للمستخدمين النشطين الذين يبنون أكثر من استراتيجية تداول"
+            ],
+            "description": "يساعد PineGen AI المتداولين على إدارة استراتيجيات تداول وأفكار مختلفة في دردشات منفصلة دون خلطها."
+          },
+          {
+            "title": "7) منشئ الأوامر",
+            "bullets": [
+              "يساعد المبتدئين على وصف استراتيجياتهم بوضوح أكبر",
+              "إنشاء أوامر أفضل للحصول على نتائج أفضل",
+              "يجعل طلبات الدخول والخروج والمنطق أكثر تحديداً واكتمالاً",
+              "يحسن جودة كود Pine Script المولد",
+              "يقلل من الارتباك في عملية إنشاء الاستراتيجية"
+            ],
+            "description": "يساعد منشئ الأوامر المستخدمين على هيكلة طلباتهم بوضوح، لإنتاج Pine Script أفضل."
+          },
+          {
+            "title": "8) شرح الكود",
+            "bullets": [
+              "فهم كود Pine Script الخاص بك بشكل أكثر وضوحاً",
+              "تعلم كيف يعمل كل جزء من الاستراتيجية",
+              "اكتشاف مشاكل المنطق بسهولة أكبر",
+              "تحسين استراتيجيتك من خلال فهم أفضل"
+            ],
+            "description": "افهم ما يفعله كود Pine Script الخاص بك من خلال شروحات واضحة وسهلة المتابعة لتحسين استراتيجياتك بثقة."
+          }
+        ],
+        "metaTitle": "Pine Script AI Generator for TradingView | PineGen AI",
+        "planOverrides": [
+          {
+            "id": "hobby",
+            "displayName": "أساسي",
+            "featureLines": [
+              "5 رصيد / شهر",
+              "محادثة واحدة",
+              "منشئ الأوامر",
+              "عرض سجل الرصيد",
+              "اختبار خلفي كامل ومعاينة",
+              "دعم محدود عبر الدردشة (أولوية منخفضة)"
+            ],
+            "subtitleLabel": "للمبتدئين",
+            "descriptionLabel": "استكشف PineGen AI بتوليد أساسي لـ Pine Script ورصيد محدود."
+          },
+          {
+            "id": "pro",
+            "displayName": "احترافي",
+            "featureLines": [
+              "50 رصيد / شهر",
+              "5 سلاسل محادثات",
+              "منشئ الأوامر",
+              "عرض سجل الرصيد",
+              "اختبار عكسي كامل ومعاينة",
+              "شرح الكود وتصحيح الأخطاء",
+              "دردشة دعم فني ذات أولوية",
+              "ميزة حذف سلسلة المحادثات",
+              "شراء رصيد إضافي"
+            ],
+            "subtitleLabel": "للمتداولين النشطين",
+            "descriptionLabel": "للمتداولين والمطورين الذين يحتاجون توليدات Pine Script أكثر."
+          },
+          {
+            "id": "business",
+            "displayName": "أعمال",
+            "featureLines": [
+              "200 رصيد / شهر",
+              "20 سلسلة محادثات",
+              "منشئ الأوامر",
+              "عرض سجل الرصيد",
+              "اختبار خلفي كامل ومعاينة",
+              "شرح الكود واستكشاف الأخطاء وإصلاحها",
+              "دردشة دعم مميزة",
+              "ميزة حذف المحادثات",
+              "شراء رصيد إضافي"
+            ],
+            "subtitleLabel": "لخبراء التداول",
+            "descriptionLabel": "لمحترفي التداول الذين يحتاجون توليدًا عالي الحجم."
+          },
+          {
+            "id": "enterprise",
+            "displayName": "المؤسسات",
+            "featureLines": [
+              "كل ما في خطة الأعمال، بالإضافة إلى:",
+              "2500 رصيدًا / شهر",
+              "محادثات غير محدودة",
+              "أفضل دعم ذي أولوية",
+              "توليدات ذكاء اصطناعي أسرع وأدق",
+              "توليدات بأولوية في أوقات الذروة",
+              "توليد الاستراتيجية نفسها بعدة متغيرات",
+              "تحسينات استراتيجية مجانية بالذكاء الاصطناعي",
+              "مساحات عمل جماعية",
+              "وصول كامل إلى واجهة PineGen AI البرمجية",
+              "توليد استراتيجيات من الأسواق المباشرة",
+              "إنشاء من مصادر متعددة"
+            ],
+            "subtitleLabel": "لفرق المؤسسات",
+            "descriptionLabel": "لفرق المؤسسات التي تحتاج توليدًا قابلًا للتوسع وبحجم عالٍ."
+          }
+        ],
+        "heroTitleLine1": "أفضل كود Pine Script بالذكاء الاصطناعي",
+        "heroTitleLine2": "محرر ومولد",
+        "heroDescription": "يساعدك PineGen AI على إنشاء أكواد Pine Script، وإصلاح الأخطاء، واختبار الاستراتيجيات لمنصة TradingView.",
+        "metaDescription": "Build, refine, and backtest TradingView strategies with Pine Script AI Code Generator by PineGen. Real-time validation, live preview chart, and faster iteration. No coding needed.",
+        "primaryCtaLabel": "أنشئ استراتيجيتك",
+        "statsUsersLabel": "المستخدمون",
+        "statsUsersValue": "200K+",
+        "statsSupportLabel": "نظام الدعم",
+        "statsSupportValue": "24/7",
+        "statsStrategiesLabel": "الاستراتيجيات",
+        "statsStrategiesValue": "80K+",
+        "statsSuccessRateLabel": "معدل النجاح",
+        "statsSuccessRateValue": "98%"
+      }
+    },
+    "au": {
+      "pageKey": "home",
+      "locale": "au",
+      "revision": 5,
+      "updatedAt": "2026-06-26T11:54:01.255+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "faqs": [
+          {
+            "answer": "PineGen AI is an AI-powered Pine Script code generator built for TradingView. It helps generate, fix, refine, and understand Pine Script strategies using plain-English prompts with no coding knowledge required. Every script is compiler-validated and Pine Script v6-ready before you receive it. Australian traders use PineGen AI to build strategies for AUD/USD, ASX 200, Gold, and crypto without writing a single line of Pine Script manually.",
+            "question": "What is PineGen AI?"
+          },
+          {
+            "answer": "Yes. PineGen AI is free to start and no credit card required. The free plan gives you 5 credits per month to generate and test Pine Script strategies on TradingView. Paid plans unlock more generations, more chat threads, code explanation, and priority support.",
+            "question": "Is PineGen AI free?"
+          },
+          {
+            "answer": "Yes, but not all AI Pine Script generators do it reliably. Generic tools like ChatGPT frequently produce Pine Script with hallucinated functions, version mismatches, and missing exit logic. PineGen AI is purpose-built as a Pine Script AI coder, it validates output, checks compilation, and fixes errors before delivery. The result is TradingView-ready code.",
+            "question": "Can AI really generate working Pine Script for TradingView?"
+          },
+          {
+            "answer": "PineGen AI is purpose-built for Pine Script making it the best AI tool for Pine Script coding on TradingView. Unlike general-purpose AI tools, PineGen AI understands Pine Script v6 syntax, TradingView's execution environment, session logic, and backtesting rules. It gives error-free output that works directly in TradingView without manual fixes.",
+            "question": "What is the best AI for Pine Script coding?"
+          },
+          {
+            "answer": "Yes. PineGen AI generates Pine Script v6 by default. The current TradingView standard including the updated strategy() function. It also converts older v4 and v5 scripts to v6 automatically, resolving type errors, deprecated functions, and compatibility issues in the process.",
+            "question": "Does PineGen AI support Pine Script v6?"
+          },
+          {
+            "answer": "Yes. PineGen AI generates strategies for all TradingView instruments including AUD/USD, ASX 200, Gold, and crypto pairs. It supports AEST timezone session logic and DST-aware session filters so your strategy signals fire at the right time for Australian market hours, not US or European sessions.",
+            "question": "Does PineGen AI work for Australian traders and Australian markets?"
+          },
+          {
+            "answer": "The Pine Editor is TradingView's built-in coding environment; it runs and displays your Pine Script but does not write it for you. PineGen AI is a Pine Script AI generator that creates the code from your plain-English description, validates it, and helps you refine it, then you paste the finished script directly into the Pine Editor on TradingView.",
+            "question": "How is PineGen AI different from the TradingView Pine Editor?"
+          },
+          {
+            "answer": "Yes. PineGen AI is specifically built as a no-code Pine Script generator. Describe your strategy in plain English, your instrument, timeframe, entry logic, exit conditions, and risk rules and PineGen AI writes the Pine Script for you. The Prompt Builder guides you through the process if you are not sure where to start.",
+            "question": "Can I use PineGen AI to write Pine Script without coding?"
+          },
+          {
+            "answer": "PineGen AI supports all standard TradingView indicators and Pine Script functions including EMA, SMA, MACD crossover strategies, RSI, Bollinger Bands, ATR-based stop-losses, multi-timeframe logic, and more.",
+            "question": "What indicators does PineGen AI support?"
+          }
+        ],
+        "features": [
+          {
+            "title": "Instant Pine Script Code Generation",
+            "bullets": [
+              "Generate Pine Script v6 strategy code from natural language prompts",
+              "Compiled and validated output, no syntax errors, no guessing",
+              "Covers entries, exits, stop-losses, and risk controls in every script",
+              "Supports AUD/USD, ASX 200, Gold, crypto, and all major TradingView markets",
+              "The fastest way to create Pine Script without writing a single line manually"
+            ],
+            "description": "PineGen AI validates every line before it reaches you. So what you get is TradingView-ready, v6-compatible code built directly from your plain-English trading idea. No hallucinations. No broken syntax."
+          },
+          {
+            "title": "TradingView Live Chart Preview",
+            "bullets": [
+              "See exactly how your strategy performs directly on a live TradingView chart",
+              "Spot logic issues visually before they cost you in real trades",
+              "Useful for complete beginners and experienced Pine Script coders alike",
+              "Removes the guesswork between code generation and live execution"
+            ],
+            "description": "PineGen AI gives you an instant TradingView chart preview so you can visualise entries, exits, and signal logic, not just read the code and hope for the best."
+          },
+          {
+            "title": "Backtesting Summary",
+            "bullets": [
+              "Instantly review strategy performance on TradingView historical data",
+              "The pine script strategy tester works best when the underlying code is clean.",
+              "Helps identify weak points before you go anywhere near a live chart",
+              "Designed for traders who want real performance data."
+            ],
+            "description": "PineGen AI generates strategies with proper backtesting logic. What you see in the Strategy Tester reflects how the strategy actually behaves in real conditions."
+          },
+          {
+            "title": "Refine, Refactor, and Upgrade Your Pine Script",
+            "bullets": [
+              "Refine strategy logic through simple follow-up prompts",
+              "Update entries, exits, filters, and position sizing in seconds",
+              "Convert Pine Script v4 or v5 code to Pine Script v6 automatically",
+              "Clean up and restructure messy inherited or AI-generated code",
+              "Fix Pine Script errors with AI. Paste the error, get a working version back instantly"
+            ],
+            "description": "Your strategy shouldn't be static. PineGen AI acts as your personal Pine Script editor and AI assistant, letting you update entries and exits, tighten risk settings, or convert old v5 scripts to Pine Script v6. One conversation, continuous improvement."
+          },
+          {
+            "title": "Continue Building Without Losing Context",
+            "bullets": [
+              "Add new conditions without re-explaining your entire strategy",
+              "Continue from exactly where you left off, every session",
+              "Better for building multi-condition TradingView strategies",
+              "Modify existing scripts through natural follow-up prompts",
+              "Consistent context across the full Pine Script development workflow"
+            ],
+            "description": "Building a complex strategy shouldn't mean starting from scratch every session. PineGen AI keeps the full context of your strategy in one continuous conversation, so you can add rules, adjust logic, and refine your Pine Script without repeating yourself every time."
+          },
+          {
+            "title": "Keep Every Strategy in Its Own Workspace",
+            "bullets": [
+              "Dedicated workspace per Pine Script project",
+              "Compare and contrast different strategy concepts easily",
+              "Track iterations and experiments without confusion",
+              "Revisit any previous thread and pick up where you left off",
+              "Built for active traders developing more than one TradingView script simultaneously"
+            ],
+            "description": "Running multiple strategies at once? PineGen AI gives each one its own thread so your scalping script never mix into your swing strategy."
+          },
+          {
+            "title": "Prompt Builder - Better Prompts, Better Pine Script",
+            "bullets": [
+              "Guides you to describe entry, exit, and filter logic clearly",
+              "Reduces vague prompts that produce incomplete or incorrect code",
+              "Perfect for traders new to Pine Script AI who aren't sure how to start",
+              "Improves generated output quality on the first attempt",
+              "Turns a raw trading idea into a precise, actionable Pine Script prompt"
+            ],
+            "description": "The quality of your Pine Script output depends on how clearly you describe your strategy. The Prompt Builder guides you through structuring your request so PineGen AI generates exactly what you meant."
+          },
+          {
+            "title": "Understand Every Line of Your Pine Script Code",
+            "bullets": [
+              "Clear, plain-English explanation for Pine Script code",
+              "Understand the logic behind entries, exits, and indicator conditions",
+              "Spot mistakes and mismatched logic before they hit your live chart",
+              "Essential when debugging inherited, copied, or AI-generated scripts",
+              "Helps you build real Pine Script knowledge as you go."
+            ],
+            "description": "Generated code you don't understand is code you can't improve. PineGen AI can explain every part of your strategy in plain English so you know exactly what your script is doing, why it's doing it, and how to make smarter refinements over time."
+          }
+        ],
+        "heroLabel": "Built for traders who need Pine Script that actually compiles.",
+        "metaTitle": "TradingView Pine Script AI Generator Australia | PineGen AI",
+        "heroBadgeText": "Best Pine Script Generator for  2026",
+        "heroTitleLine1": "The Best AI Pine Script Generator",
+        "heroTitleLine2": "for TradingView in Australia",
+        "whyChooseItems": [
+          {
+            "title": "No Coding Needed",
+            "description": "Create Pine Script with AI using simple English prompts. No code Pine Script generator"
+          },
+          {
+            "title": "Compiler-Validated Output",
+            "description": "Every script is checked before you receive it. No broken code, no runtime errors."
+          },
+          {
+            "title": "Real-time Code Compilation",
+            "description": "Generate, validate, and test Pine Script instantly. No manual fixes needed."
+          },
+          {
+            "title": "Built for the Australian Market",
+            "description": "AUD/USD, ASX 200, Gold, and AEST session logic. PineGen AI understands how Australian traders generate strategies."
+          },
+          {
+            "title": "Secure and Cloud-Based",
+            "description": "Your Pine Script strategies are stored securely in the cloud accessible from any device, any time."
+          },
+          {
+            "title": "Smart Debugging Built In",
+            "description": "Paste your broken script, get a working version back. PineGen AI identifies the error and fixes it."
+          }
+        ],
+        "heroDescription": "Stop working with broken code. PineGen AI generates compiler-validated Pine Script strategies for TradingView from a plain-English prompt. No coding. No errors. Start free.",
+        "metaDescription": "Pine Script AI built for AUD/USD, ASX 200 & AEST sessions. Error-free, v6-compatible, compiler-validated. The smarter TradingView tool for Aussie traders.",
+        "primaryCtaLabel": "Generate Your First Strategy Free",
+        "statsUsersLabel": "Users",
+        "statsUsersValue": "200K+",
+        "keyFeaturesTitle": "What PineGen AI Does That",
+        "statsSupportLabel": "Support System",
+        "statsSupportValue": "24/7",
+        "contactSectionTitle": "Got Questions? We're Here to Help.",
+        "whyChooseTitlePart1": "Why Traders Switch to PineGen AI",
+        "productOverviewTitle": "PineGen AI is built for anyone who has a strategy in their head but no way to code it. It generates compiler-validated version 6 Pine Script that you can test, refine, and improve without writing a single line of code.",
+        "statsStrategiesLabel": "Strategies",
+        "statsStrategiesValue": "80K+",
+        "tradingStrategySteps": [
+          {
+            "title": "Describe Your Strategy",
+            "description": "Simply describe your setup, timeframe, and risk management in plain English."
+          },
+          {
+            "title": "Generate with AI",
+            "description": "PineGen AI converts your idea into compiler-validated Pine Script v6 code."
+          },
+          {
+            "title": "Preview, Backtest, and Refine",
+            "description": "Review live chart performance and refine it through conversation."
+          }
+        ],
+        "statsSuccessRateLabel": "Success Rate",
+        "statsSuccessRateValue": "98%",
+        "keyFeaturesDescription": "Every feature is built around one goal. Pine Script code that works the first time you paste it into TradingView.",
+        "tradingStrategySubtitle": "No code. No setup. No debugging. Just a working Pine Script strategy ready to test.",
+        "contactSectionDescription": "Whether you're generating your first Pine Script strategy or migrating a complex v5 setup to Pine Script v6, our team is ready to help you get the most out of PineGen AI.",
+        "keyFeaturesTitleHighlight": "Other Pine Script Tools Don't",
+        "startBuildingSectionTitle": "Ready to Build TradingView Strategies That Actually Work?",
+        "tradingStrategyTitlePart1": "From Trading Idea to TradingView",
+        "tradingStrategyTitlePart2": "Strategy in Three Steps",
+        "startBuildingSectionCtaText": "Get Started Free - No Credit Card Required",
+        "startBuildingSectionDescription": "Join thousands of traders using PineGen AI to generate Pine Script strategies faster without broken code or version errors."
+      }
+    },
+    "en": {
+      "pageKey": "home",
+      "locale": "en",
+      "revision": 14,
+      "updatedAt": "2026-07-09T05:33:05.546+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "faqs": [
+          {
+            "answer": "PineGen AI is an AI-powered Pine Script code generator built for TradingView. It helps users generate, refine, and explain Pine Script strategies faster using a no-code workflow, along with a live preview chart and backtesting summary.",
+            "question": "What is PineGen AI?"
+          },
+          {
+            "answer": "Yes, AI can help create Pine Script for TradingView, and PineGen AI is designed to make that process easier. With PineGen AI, you can turn a trading idea into Pine Script strategy code faster, then use its workflow to refine, test, and improve your TradingView strategy.",
+            "question": "Can AI help create Pine Script for TradingView?"
+          },
+          {
+            "answer": "Yes, you can use Pine Script on TradingView with a free TradingView account, and beginners often start that way. However, some TradingView features, alerts, and advanced tools may depend on your plan. Using PineGen AI, you can get help to create TradingView Pine Script faster with AI.",
+            "question": "Can I use TradingView Pine Script for free?"
+          },
+          {
+            "answer": "Some of the most common Pine Script mistakes include repainting issues, wrong entry and exit logic, bad risk management settings, misuse of indicators, and syntax errors. Reduce these problems by generating structured Pine Script code that is validated and compiled using PineGen AI.",
+            "question": "What are common Pine Script coding mistakes?"
+          },
+          {
+            "answer": "Pine Script can be challenging for beginners at first, especially when learning strategy logic, syntax, and TradingView-specific rules. PineGen AI helps make that easier by giving beginners a simpler way to create, understand, and refine Pine Script strategies using simple prompts.",
+            "question": "Is Pine Script hard for beginners to learn?"
+          },
+          {
+            "answer": "You can automate a Pine Script strategy by creating strategy logic in TradingView and using alerts to trigger your trading workflow. PineGen AI helps with this by generating Pine Script strategies from a simple prompt, so you can build alert-ready strategy code faster and prepare it for TradingView strategy automation.",
+            "question": "How can I automate a Pine Script strategy?"
+          },
+          {
+            "answer": "Yes, getting started with PineGen AI is simple and free. New users can explore how to generate Pine Script strategies for TradingView with a single sign-up.",
+            "question": "Is it really free to get started with PineGen AI?"
+          },
+          {
+            "answer": "You can backtest a Pine Script strategy in TradingView by applying the strategy to a chart and checking its performance with the Strategy Tester. PineGen AI makes this process easier by helping you create Pine Script strategy code along with a realtime TradingView chart and backtest preview.",
+            "question": "How do I backtest a Pine Script strategy?"
+          },
+          {
+            "answer": "TradingView currently uses Pine Script v6, and PineGen AI also uses Pine Script v6 to generate code. This helps users build and improve TradingView strategies using the latest Pine Script environment.",
+            "question": "Which Pine Script version does TradingView support?"
+          }
+        ],
+        "features": [
+          {
+            "title": "Pine Script Code Generator",
+            "bullets": [
+              "Describe your strategy in simple english",
+              "Generate TradingView Pine Script Code in version 6 faster than manual coding",
+              "Great for beginner traders, trading experts, Pine script developers and non-coders",
+              "Built for faster error-free strategy building."
+            ],
+            "description": "PineGen AI helps you turn a plain-English trading idea into Pine Script for TradingView without needing to code. It gives US users faster compiled and validated strategy code, move past manual coding and build with a simpler no-code workflow."
+          },
+          {
+            "title": "TradingView Chart Preview",
+            "bullets": [
+              "Preview strategy behavior faster",
+              "Understand entries, exits, and logic more clearly",
+              "Useful for both new and experienced TradingView users",
+              "Makes Pine Script creation feel more practical and less technical"
+            ],
+            "description": "Instead of guessing what your code will do, PineGen AI gives you a more visual way to understand your strategy with a built-in TradingView chart preview. This helps traders in the USA review strategy behavior faster, understand logic more clearly, and make Pine Script creation feel more practical."
+          },
+          {
+            "title": "Backtesting Summary",
+            "bullets": [
+              "Review key performance results in one place",
+              "Spot faster whether an idea is worth improving",
+              "Make Pine Script backtesting easier to understand",
+              "Connect code output with trading performance more clearly"
+            ],
+            "description": "PineGen AI helps traders review how their TradingView strategy performs, so they can understand results faster before refining the script. It gives transparency to connect Pine Script output with actual strategy performance."
+          },
+          {
+            "title": "Iterative Refinement",
+            "bullets": [
+              "Ask for changes to entries, exits, filters, or risk settings",
+              "Refactor code to make it cleaner and easier to manage",
+              "Test new versions of the same strategy faster",
+              "Useful for traders who want continuous improvement"
+            ],
+            "description": "PineGen AI also works like a Pine Script AI assistant, helping you refine trading rules, update strategy logic, and improve code structure as your TradingView strategy evolves. This gives users a faster way to test changes, clean up code, and keep improving strategies through a simpler no-code workflow."
+          },
+          {
+            "title": "Chat Continuation Memory",
+            "bullets": [
+              "Add new rules without repeating everything",
+              "Modify existing strategies through follow-up prompts",
+              "Better for complex strategy development",
+              "Makes Pine Script generation feel more natural and guided",
+              "Continue from where you left off",
+              "Keep your previous strategy context in chat"
+            ],
+            "description": "Instead of writing one prompt and starting over, PineGen AI lets you continue the same conversation so your AI Pine Script workflow stays more consistent. This helps trading beginners and experts in USA add new rules, refine existing TradingView strategies, and build with a smoother, more guided workflow."
+          },
+          {
+            "title": "Chat Thread Management",
+            "bullets": [
+              "Keep each Pine Script strategy in its own workspace",
+              "Compare different strategy concepts more easily",
+              "Track revisions and experiments with less confusion",
+              "Revisit previous threads anytime",
+              "Better for active traders building more than one trading strategy"
+            ],
+            "description": "PineGen AI helps traders manage different AI trading strategies and TradingView script ideas in separate chats, so nothing gets mixed together. That makes it easier to manage Pine Script workflows, compare strategy ideas, and follow up without confusion."
+          },
+          {
+            "title": "Prompt Builder",
+            "bullets": [
+              "Helps beginners describe strategies more clearly",
+              "Create better prompts for better output",
+              "Make entry, exit, and logic requests more specific and complete",
+              "Improve the quality of generated Pine Script output",
+              "Reduce confusion in strategy creation"
+            ],
+            "description": "Prompt Builder helps users structure their strategy requests more clearly, so PineGen AI can generate better TradingView Pine Script. It gives a simpler way to describe strategy ideas, define logic more precisely, and improve the quality of generated output."
+          },
+          {
+            "title": "Code Explanation",
+            "bullets": [
+              "Helps understand your Pine Script code more clearly",
+              "Learn how each part of the strategy works",
+              "Spot logic issues more easily",
+              "Improve your strategy with better understanding"
+            ],
+            "description": "Understand what your Pine Script code is doing with clear, easy-to-follow explanations. PineGen AI helps traders improve TradingView strategies with more confidence by making strategy logic easier to understand. You can simply ask how your code works, and get answers in plain English."
+          }
+        ],
+        "heroLabel": "Trusted by traders worldwide",
+        "metaTitle": "Pine Script AI Generator for TradingView | PineGen AI",
+        "heroTitleLine1": "Best Pine Script AI Code Generator",
+        "heroTitleLine2": "For TradingView Strategies",
+        "heroDescription": "Generate, fix, and backtest compiler-validated Pine Script v6 strategies using AI. Free to start. No coding needed.",
+        "metaDescription": "Build, refine, and backtest TradingView strategies with Pine Script AI Code Generator by PineGen AI. Real-time validation, live preview chart, and faster iteration. No coding needed.",
+        "primaryCtaLabel": "Generate Your Strategy Free",
+        "statsUsersLabel": "Users",
+        "statsUsersValue": "200K+",
+        "keyFeaturesTitle": "Essential Pine Script Features",
+        "statsSupportLabel": "Support System",
+        "statsSupportValue": "24/7",
+        "productOverviewTitle": "PineGen AI is the Pine Script AI Generator built even for traders with no coding knowledge, helps turn trading ideas into compiler-validated strategies that can be refined, tested, and improved faster.",
+        "statsStrategiesLabel": "Pine Scripts Generated",
+        "statsStrategiesValue": "80K+",
+        "tradingStrategySteps": [
+          {
+            "title": "Describe the Idea",
+            "description": "Describe your TradingView strategy rules in plain English."
+          },
+          {
+            "title": "Generate with AI",
+            "description": "Generate TradingView-ready Pine Script automatically."
+          },
+          {
+            "title": "Backtest Live on TradingView",
+            "description": "Preview and backtest on charts, then refine fast."
+          }
+        ],
+        "statsSuccessRateLabel": "Success Rate",
+        "statsSuccessRateValue": "98%",
+        "keyFeaturesDescription": "Discover the core features that help you turn trading ideas into Pine Script strategies faster and improve them with more confidence.",
+        "tradingStrategySubtitle": "No code. No setup. PineGen AI generates your TradingView Strategy",
+        "keyFeaturesTitleHighlight": "for Better Strategy Building",
+        "startBuildingSectionTitle": "Start Generating Pine Script Strategies with PineGen AI Today",
+        "tradingStrategyTitlePart1": "How to Generate a Pine Script Strategy",
+        "startBuildingSectionCtaText": "Get Started",
+        "startBuildingSectionDescription": "Turn trading ideas into AI-generated Pine Script strategies"
+      }
+    },
+    "sg": {
+      "pageKey": "home",
+      "locale": "sg",
+      "revision": 3,
+      "updatedAt": "2026-06-19T10:46:23.711+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "faqs": [
+          {
+            "answer": "PineGen AI is a Pine Script AI code generator built for TradingView. It helps traders create, refine, debug, and understand Pine Script strategies faster using simple prompts, with support for a TradingView live preview chart, backtesting summary, and Pine Script code explanation.",
+            "question": "What is PineGen AI?"
+          },
+          {
+            "answer": "Yes. AI can help create Pine Script for TradingView by turning a plain-English trading idea into structured strategy code. PineGen AI makes this easier by helping users generate Pine Script with AI, then refine, test, and improve the strategy before using it on TradingView.",
+            "question": "Can AI help create Pine Script for TradingView?"
+          },
+          {
+            "answer": "Yes, beginners can start using Pine Script on TradingView with a free TradingView account. Some advanced TradingView features, alerts, or testing tools may depend on your plan. PineGen AI helps you create TradingView-ready Pine Script faster, even if you do not want to write everything manually.",
+            "question": "Can I use TradingView Pine Script for free?"
+          },
+          {
+            "answer": "Common Pine Script mistakes include repainting issues, incorrect entry and exit logic, weak risk settings, indicator misuse, and syntax errors. PineGen AI helps reduce these problems by generating structured, compiler-validated Pine Script that can be reviewed, explained, refined, and tested before final use.",
+            "question": "What are common Pine Script coding mistakes?"
+          },
+          {
+            "answer": "Pine Script can be challenging for beginners because it involves syntax, strategy logic, TradingView rules, and testing concepts. PineGen AI gives beginners a simpler way to create Pine Script with AI, understand how the code works, and improve TradingView strategies through guided prompts.",
+            "question": "Is Pine Script hard for beginners to learn?"
+          },
+          {
+            "answer": "You can automate a Pine Script strategy by building strategy logic in TradingView and using alerts to connect that logic with your trading setup. PineGen AI helps by generating alert-ready Pine Script strategy code from a simple prompt, making it easier to prepare, refine, and test your TradingView strategy automation setup.",
+            "question": "How can I automate a Pine Script strategy?"
+          },
+          {
+            "answer": "Yes. You can get started with PineGen AI for free and explore how the Pine Script AI generator works before choosing a paid plan. New users can sign up, generate Pine Script strategies for TradingView, test the output, and see how AI can support strategy creation.",
+            "question": "Is it really free to get started with PineGen AI?"
+          },
+          {
+            "answer": "You can backtest a Pine Script strategy in TradingView by applying the strategy to a chart and reviewing performance in the Strategy Tester. PineGen AI supports this process by helping you create Pine Script strategy code, review it with a live TradingView chart preview, and understand the backtesting summary more easily.",
+            "question": "How do I backtest a Pine Script strategy?"
+          },
+          {
+            "answer": "TradingView uses Pine Script v6 for the latest Pine Script development, and PineGen AI generates Pine Script v6 strategy code. This helps users build, test, and improve TradingView strategies with code designed for the current Pine Script environment.",
+            "question": "Which Pine Script version does TradingView support?"
+          }
+        ],
+        "features": [
+          {
+            "title": "Instant Pine Script Code Generation",
+            "bullets": [
+              "Generate Pine Script with AI from natural language prompts",
+              "Use a Pine Script code generator built for strategies",
+              "Create TradingView-ready strategy code faster",
+              "Reduce syntax errors with validation-first checks",
+              "Helpful for beginners, traders, and non-coders",
+              "Build compiler validated Pine Script for testing and clearer backtesting support tools"
+            ],
+            "description": "PineGen AI helps you turn a plain-English trading idea into TradingView-ready Pine Script v6 strategy code without manual coding."
+          },
+          {
+            "title": "TradingView Live Preview Chart",
+            "bullets": [
+              "Preview strategy behavior faster on an in-built TradingView chart",
+              "Understand entries, exits, conditions, and logic more clearly",
+              "Useful for beginners and experienced TradingView users",
+              "Make Pine Script creation feel practical, visual, and less technical",
+              "Reduce guesswork before backtesting your generated strategy code faster"
+            ],
+            "description": "Instead of guessing how generated code behaves, PineGen AI gives you a clearer TradingView live preview chart to review your Pine Script strategy visually before testing."
+          },
+          {
+            "title": "Backtesting Summary",
+            "bullets": [
+              "Assess whether a strategy idea is worth improving",
+              "Connect generated Pine Script code with trading performance",
+              "Compare strategy versions in a Pine Script strategy tester",
+              "Make TradingView backtesting easier for beginners to understand",
+              "Help experienced traders spot weak points and refine logic",
+              "Support smarter decisions before testing the next version"
+            ],
+            "description": "PineGen AI helps traders review TradingView strategy results, so they can understand performance before refining Pine Script logic."
+          },
+          {
+            "title": "Iterative Refinement and Code Refactoring",
+            "bullets": [
+              "Refine generated Pine Script code before final TradingView use",
+              "Adjust entries, exits, filters, alerts, or risk settings",
+              "Use Pine Script debugging AI to make code cleaner and easier to manage",
+              "Convert older Pine Script code into Pine Script v6",
+              "Test improved versions with clearer strategy refinement support",
+              "Useful for Singapore traders who want continuous strategy improvement"
+            ],
+            "description": "PineGen AI works like a Pine Script AI assistant, helping traders refine rules, update logic, debug code, and improve structure as strategies evolve."
+          },
+          {
+            "title": "Chat Continuation",
+            "bullets": [
+              "Add new rules without repeating everything",
+              "Continue from where strategy stopped",
+              "Modify TradingView strategies through follow-up prompts",
+              "Better for complex Pine Script strategy development",
+              "Make Pine Script generation feel natural, guided, and easier",
+              "Keep previous strategy context inside the same chat",
+              "Build TradingView-ready strategy updates with clarity"
+            ],
+            "description": "Instead of starting again after one prompt, PineGen AI lets you continue the same discussion, keeping Pine Script AI strategy context clear."
+          },
+          {
+            "title": "Chat Thread Management",
+            "bullets": [
+              "Keep each Pine Script strategy in its own focused space",
+              "Compare different TradingView strategy concepts more easily",
+              "Track edits, tests, and revisions with less confusion",
+              "Revisit previous threads anytime",
+              "Better for active traders building multiple strategy ideas"
+            ],
+            "description": "PineGen AI helps traders organize Pine Script AI strategy ideas and TradingView scripts in separate chats, keeping each concept clear."
+          },
+          {
+            "title": "Prompt Builder",
+            "bullets": [
+              "Help beginners describe strategies, entries, exits, and logic clearly",
+              "Create better prompts for stronger code results",
+              "Make strategy requests more specific and complete",
+              "Improve generated Pine Script output quality",
+              "Reduce strategy creation confusion"
+            ],
+            "description": "PineGen AI helps turn trading ideas into clear prompts, so its Pine Script AI can generate better TradingView Pine Script output."
+          },
+          {
+            "title": "Code Explanation",
+            "bullets": [
+              "Understand Pine Script strategy logic more clearly",
+              "Learn how entries, exits, filters, and conditions work",
+              "Spot logic issues before refining or debugging",
+              "Improve strategy decisions with better code understanding",
+              "Useful when reviewing TradingView-ready Pine Script strategies",
+              "Supports Pine Script code explanation for beginners"
+            ],
+            "description": "Understand what your Pine Script code does with clear, beginner-friendly explanations, so PineGen AI helps you improve TradingView strategies with more confidence."
+          }
+        ],
+        "metaTitle": "Pine Script AI Generator for TradingView Singapore | PineGen AI",
+        "heroBadgeText": "Best Pine Script Generator for  2026",
+        "heroTitleLine1": "Best Pine Script AI Code",
+        "heroTitleLine2": "Editor and Generator for Singapore",
+        "whyChooseItems": [
+          {
+            "title": "No Coding Needed",
+            "description": "Create TradingView strategies using simple text prompts. No programming required."
+          },
+          {
+            "title": "Error Free",
+            "description": "Generate clean Pine Script code that compiles correctly in Pine Script v6."
+          },
+          {
+            "title": "Real-time Code Compilation",
+            "description": "Generate, validate, and test Pine Script instantly - built for traders working across local and overlapping global market hours."
+          },
+          {
+            "title": "Cost Effective",
+            "description": "Save time and money while building high-quality TradingView strategies faster, without hiring a developer."
+          },
+          {
+            "title": "Safe & Cloud-Based",
+            "description": "Pine Script strategies are stored securely in the cloud and accessible anytime, from any device."
+          },
+          {
+            "title": "Smart Debugging",
+            "description": "Instantly fix broken or incomplete Pine Script with an AI debugger trained specifically on Pine Script v6."
+          }
+        ],
+        "heroDescription": "PineGen AI helps Singapore traders generate TradingView-ready Pine Script code, fix errors, and test strategies faster.",
+        "metaDescription": "Generate, fix and backtest TradingView Pine Script with AI. PineGen AI helps Singapore traders turn ideas into validated v6 strategies - no coding needed.",
+        "primaryCtaLabel": "Generate Strategy",
+        "statsUsersLabel": "Users",
+        "statsUsersValue": "200K+",
+        "keyFeaturesTitle": "PineGen AI Features for TradingView",
+        "statsSupportLabel": "Support System",
+        "statsSupportValue": "24/7",
+        "productOverviewTitle": "PineGen AI is a Pine Script code generator built even for traders with no coding background, turning trading ideas into compiler-validated strategies you can refine, backtest, and deploy faster - built for the multi-market trading day across forex, US equities, and the STI.",
+        "statsStrategiesLabel": "Strategies",
+        "statsStrategiesValue": "80K+",
+        "tradingStrategySteps": [
+          {
+            "title": "Describe the Idea",
+            "description": "Describe your TradingView strategy rules in plain English - whether you're trading local blue chips or major currency pairs."
+          },
+          {
+            "title": "Generate with AI",
+            "description": "Generate TradingView-ready Pine Script automatically, built to handle Asian session timing and multi-market setups out of the box."
+          },
+          {
+            "title": "Live Validate on Charts",
+            "description": "Preview and backtest on your charts during local trading hours, then refine fast before you go live."
+          }
+        ],
+        "statsSuccessRateLabel": "Success Rate",
+        "statsSuccessRateValue": "98%",
+        "keyFeaturesDescription": "Generate, debug, and backtest TradingView-ready Pine Script strategies with clearer testing support.",
+        "tradingStrategySubtitle": "No code. No setup. PineGen AI generates the Pine Script for you.",
+        "contactSectionDescription": "Whether you’re creating your first TradingView-ready Pine Script strategy, debugging code, or reviewing backtesting results, our team is here to answer questions, listen to feedback, and help you move forward with confidence."
+      }
+    },
+    "uk": {
+      "pageKey": "home",
+      "locale": "uk",
+      "revision": 3,
+      "updatedAt": "2026-06-19T09:44:17.921+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "faqs": [
+          {
+            "answer": "Yes. You can start with the free Basic plan and test how PineGen AI generates Pine Script strategies. This gives you a way to understand the platform before upgrading. Paid plans are better if you need more credits, more saved threads, code explanation, debugging, and stronger support.",
+            "question": "Can I test PineGen AI before choosing a paid plan?"
+          },
+          {
+            "answer": "The Pro plan is a strong choice for users who create and refine Pine Script strategies regularly. It gives more credits, more chat threads, code explanation, debugging, priority support, and the option to buy extra credits. The Business plan is better for higher-volume users who need more credits, more saved threads, and premium support.",
+            "question": "Which PineGen AI plan is best for regular strategy building?"
+          },
+          {
+            "answer": "Yes. PineGen AI can explain generated Pine Script code when you ask for it. This helps you understand how the strategy works, including the entry rules, exit logic, risk settings, indicators, and backtesting behaviour before using the code in TradingView.",
+            "question": "Can PineGen AI explain the Pine Script code it generates?"
+          },
+          {
+            "answer": "Yes. PineGen AI is designed to generate cleaner Pine Script strategy code and help reduce common syntax and logic issues. It can also help explain or debug code when something needs to be adjusted before testing in TradingView.",
+            "question": "Can PineGen AI help reduce Pine Script errors?"
+          },
+          {
+            "answer": "Yes. PineGen AI is suitable for beginners who want to create TradingView strategy code without learning Pine Script from scratch. You can start with a simple idea such as an RSI strategy, moving average crossover, breakout setup, or stop loss rule. PineGen AI helps generate the code and lets you continue refining it through chat.",
+            "question": "Can beginners use PineGen AI without learning Pine Script first?"
+          },
+          {
+            "answer": "Yes. PineGen AI generates Pine Script v6 strategy code for TradingView. This helps users build strategies using the latest Pine Script version supported by TradingView. It is especially useful when you want cleaner, more up-to-date strategy code instead of trying to fix older Pine Script examples manually.",
+            "question": "Does PineGen AI support Pine Script v6?"
+          },
+          {
+            "answer": "Yes. PineGen AI can help you create TradingView strategies based on London session behaviour. You can ask for rules around session highs and lows, opening range breakouts, time-based entries, session filters, or closing-time conditions. PineGen AI then helps convert those rules into Pine Script strategy code that you can review and test inside TradingView.",
+            "question": "Can I create London session strategies with PineGen AI?"
+          },
+          {
+            "answer": "Yes. PineGen AI includes a live preview chart so you can see how the generated Pine Script strategy appears visually. This helps you review signals, entries, exits, and overall strategy behaviour before making further changes or testing it in TradingView.",
+            "question": "Does PineGen AI show a live preview chart?"
+          },
+          {
+            "answer": "Yes. PineGen AI provides a backtest summary to help you review how a generated Pine Script strategy performs. You can use it to check key results, understand the strategy behaviour, and decide whether the logic needs to be refined before testing further in TradingView.",
+            "question": "Does PineGen AI provide a backtest summary?"
+          }
+        ],
+        "features": [
+          {
+            "title": "Instant Pine Script Code Generation",
+            "bullets": [
+              "Generate Pine Script v6 strategy code from natural language prompts",
+              "Produce TradingView-ready strategy code without manual scripting",
+              "Uses a validation-first approach to reduce syntax errors from the start",
+              "Ideal for beginners, independent traders, and non-coders building automated trading strategies",
+              "Go from concept to compiled, working code faster"
+            ],
+            "description": "Turn your trading idea into working TradingView Pine Script. No coding experience needed. PineGen AI takes your plain-English strategy description and converts it into compiler-validated Pine Script v6 code, ready to load directly into TradingView's Pine Editor."
+          },
+          {
+            "title": "Real-Time Code Compilation and Validation",
+            "bullets": [
+              "Validates Pine Script code during generation not after",
+              "Helps reduce syntax errors and broken script outputs before they reach Pine Editor",
+              "Supports a more reliable, error-free Pine Script generation experience",
+              "Spend less time debugging and more time refining strategy logic"
+            ],
+            "description": "Bad syntax is one of the most common frustrations in Pine Script development. PineGen AI addresses this with built-in, real-time compilation and validation throughout the generation workflow. For traders who've struggled with TradingView's Pine Editor throwing errors on every iteration, PineGen AI alone changes the workflow significantly."
+          },
+          {
+            "title": "Live TradingView Chart Preview",
+            "bullets": [
+              "Instantly preview strategy behavior on a TradingView chart",
+              "Understand entry and exit signals more clearly before exporting code",
+              "Useful for both first-time Pine Script users and experienced TradingView traders",
+              "Reduces the need to guess how your generated code performs visually"
+            ],
+            "description": "Stop guessing how strategy behaves. PineGen AI includes a built-in TradingView chart preview to see entries, exits, and overall strategy logic visually, right inside the platform.Visual confirmation before deployment means fewer surprises when you go live."
+          },
+          {
+            "title": "Backtesting Summary",
+            "bullets": [
+              "Understand whether a strategy idea has potential before investing more time",
+              "Connect Pine Script code directly to TradingView backtesting results",
+              "Helps experienced traders spot weak points and logical gaps faster",
+              "Supports better decision-making before refining or expanding strategy logic"
+            ],
+            "description": "PineGen AI connects the generated Pine Script code with a clear backtesting summary that helps evaluate performance quickly."
+          },
+          {
+            "title": "Iterative Refinement and Code Refactoring",
+            "bullets": [
+              "Refine generated Pine Script code before final deployment",
+              "Request changes to entries, exits, filters, stop loss rules, or risk parameters",
+              "Convert older Pine Script versions to Pine Script v6",
+              "Test new iterations of the same strategy faster",
+              "Built for traders who want continuous, structured improvement not just a one-time output"
+            ],
+            "description": "PineGen AI acts as an ongoing Pine Script AI assistant helping update rules, refactor logic, and improve structure as strategy evolves."
+          },
+          {
+            "title": "Chat Continuation",
+            "bullets": [
+              "Add new rules without repeating your full strategy description",
+              "Continue refining from exactly where you left off",
+              "Modify existing strategies through natural follow-up prompts",
+              "Better suited for complex, multi-layered strategy development",
+              "Makes Pine Script generation feel more guided and less repetitive",
+              "Maintain prior strategy context across the entire session"
+            ],
+            "description": "Most AI tools make you start from scratch every time. PineGen AI keeps your full strategy context active within the same conversation, so your workflow stays consistent and efficient."
+          },
+          {
+            "title": "Chat Thread Management",
+            "bullets": [
+              "Keep each Pine Script strategy in its own dedicated workspace",
+              "Compare different concepts and approaches without mixing them up",
+              "Track revisions, experiments, and iterations with less confusion",
+              "Revisit any previous thread at any time"
+            ],
+            "description": "Building more than one strategy? PineGen AI let organize separate TradingView strategy ideas into individual chat threads keeping each project clean and clearly separated."
+          },
+          {
+            "title": "Prompt Builder",
+            "bullets": [
+              "Helps beginners describe their strategies in a way the AI can act on",
+              "Create more specific entry, exit, and filter logic requests",
+              "Makes strategy descriptions more complete and precise",
+              "Directly improves the quality and accuracy of generated Pine Script output"
+            ],
+            "description": "Not sure how to describe your strategy clearly enough for strong output? The PineGen AI Prompt Builder helps you structure your trading idea into a well-formed prompt, so the generator produces better, more accurate Pine Script code. Better input leads to better code and the Prompt Builder bridges that gap."
+          },
+          {
+            "title": "Pine Script Code Explanation",
+            "bullets": [
+              "Understand exactly what your Pine Script code is doing and why",
+              "Learn how each component of the strategy logic works",
+              "Identify potential logic issues before they affect live performance",
+              "Improve strategy from a position of understanding, not assumption",
+              "Especially useful when refining, debugging, or adapting an existing strategy"
+            ],
+            "description": "Not every trader wants to just use the code, some want to understand it. PineGen AI's built-in code explanation feature breaks down your Pine Script line by line, in plain English."
+          }
+        ],
+        "metaTitle": "Pine Script AI Generator for TradingView in UK | PineGen AI",
+        "heroTitleLine1": "Best AI Pine Script Generator",
+        "heroTitleLine2": "for Tradingview in UK",
+        "whyChooseItems": [
+          {
+            "title": "No Coding Needed",
+            "description": "Create TradingView strategy code using simple text prompts. No coding required."
+          },
+          {
+            "title": "Error Free",
+            "description": "Generate clean Pine Script v6 code that compiles correctly in tradingview"
+          },
+          {
+            "title": "Real-time Code Compilation",
+            "description": "Generate, validate, and test Pine Script code instantly. No waiting. No manual fixes."
+          },
+          {
+            "title": "Cost Effective",
+            "description": "Save time and money while building high-quality TradingView strategies faster."
+          },
+          {
+            "title": "Safe & Cloud-Based",
+            "description": "Pine Script strategies are stored securely in the cloud and accessible anytime."
+          },
+          {
+            "title": "Smart Debugging",
+            "description": "Instantly fix broken or incomplete Pine Script code using PineGen AI"
+          }
+        ],
+        "heroDescription": "PineGen AI helps TradingView users create Pine Script strategy code from simple prompts, preview the result, backtest and fix errors without getting stuck in the Pine Editor.",
+        "metaDescription": "Got a trading idea? PineGen AI generates it as Pine Script v6 code for TradingView — generate, fix and test your strategy without writing code.",
+        "primaryCtaLabel": "Generate Pine Script code",
+        "statsUsersLabel": "Users",
+        "statsUsersValue": "200K+",
+        "statsSupportLabel": "Support System",
+        "statsSupportValue": "24/7",
+        "contactSectionTitle": "Need a hand with PineGen AI?",
+        "productOverviewTitle": "PineGen AI is a Pine Script AI code generator for traders with no coding knowledge. Built by Team PineGen AI, it helps turn trading ideas into compiler-validated Pine Script strategies that can be refined, backtested, and improved faster with a simple Pine Script strategy builder.",
+        "statsStrategiesLabel": "Strategies",
+        "statsStrategiesValue": "80K+",
+        "tradingStrategySteps": [
+          {
+            "title": "Describe the Trading Idea",
+            "description": "Describe your TradingView strategy rules in plain English prompts."
+          },
+          {
+            "title": "Generate with PineGen AI",
+            "description": "Generate TradingView-ready Pine Script Code automatically."
+          },
+          {
+            "title": "Live Validate on Charts",
+            "description": "Preview and backtest on charts, then refine fast."
+          }
+        ],
+        "statsSuccessRateLabel": "Success Rate",
+        "statsSuccessRateValue": "98%",
+        "keyFeaturesDescription": "Everything you need to generate, fix, and backtest Pine Script strategies smarter, without writing a single line of code.",
+        "tradingStrategySubtitle": "No code. Just prompts. PineGen AI generates the Pine Script code",
+        "contactSectionDescription": "Have a question about plans, credits, billing, Pine Script generation, backtesting, debugging, or your account? Our team is here to help our users get clear answers and keep building strategies smoothly.",
+        "startBuildingSectionTitle": "Build Your Next TradingView Strategy with PineGen AI",
+        "tradingStrategyTitlePart1": "How to generate a Pine Script strategy code",
+        "tradingStrategyTitlePart2": "in 3 Simple Steps",
+        "startBuildingSectionCtaText": "Start free",
+        "startBuildingSectionDescription": "From trading idea to working Pine Script Code in minutes"
+      }
+    },
+    "us": {
+      "pageKey": "home",
+      "locale": "us",
+      "revision": 7,
+      "updatedAt": "2026-07-07T09:08:09.718+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "faqs": [
+          {
+            "answer": "PineGen AI is an AI-powered Pine Script strategy generator for TradingView that helps users in the United States create strategy code faster with a no-code workflow. It makes it easier to generate Pine Script, refine strategy logic, fix errors, and prepare TradingView strategies for backtesting in one place.",
+            "question": "What is Pinegen AI?"
+          },
+          {
+            "answer": "Yes. AI can help create Pine Script for TradingView, and PineGen AI is built to make that process easier for users in the United States. It works as a Pine Script AI generator that helps you turn a trading idea into TradingView strategy code faster with a no-code workflow.",
+            "question": "Can AI help create Pine Script for TradingView?"
+          },
+          {
+            "answer": "Yes. You can use Pine Script on TradingView with a free TradingView account, and many beginners in the United States start that way. Some TradingView features, alerts, and advanced tools may depend on your plan. PineGen AI helps US users create TradingView Pine Script faster with AI starting from a free plan that you can upgrade for advanced Pine Script Generations.",
+            "question": "Can I use TradingView Pine Script for free?"
+          },
+          {
+            "answer": "Some of the most common Pine Script coding mistakes USA trading audience come across include repainting issues, incorrect entry and exit logic, poor risk management settings, misuse of indicators, and basic syntax errors. PineGen AI helps TradingView users reduce these issues by generating validated and compiled Pine Script Code.",
+            "question": "What are common Pine Script coding mistakes?"
+          },
+          {
+            "answer": "Pine Script can be challenging for beginners at first, especially when learning strategy logic, syntax, and TradingView-specific rules. PineGen AI helps make that easier for users in the United States by providing a no-code workflow to create Pine Script strategies using simple English prompts.",
+            "question": "Is Pine Script hard for beginners to learn?"
+          },
+          {
+            "answer": "You can automate a Pine Script strategy by building strategy logic in TradingView and using alerts to trigger your trading workflow. Using PineGen AI it helps to turn your ideas into a simple prompt using prompt builder (if needed) and generate Pine Script strategy code faster. This helps you build alert-ready code and prepare your TradingView strategy for automation.",
+            "question": "How can I automate a Pine Script strategy?"
+          },
+          {
+            "answer": "Yes. Getting started with PineGen AI is free and simple. Most new users in the United States explore how to generate Pine Script strategies for TradingView with a single sign-up and upgrade plans for advanced strategy generations. Get Started for free.",
+            "question": "Is it really free to get started with PineGen AI?"
+          },
+          {
+            "answer": "You can backtest a Pine Script strategy in TradingView by applying the strategy to a chart and reviewing its performance in the Strategy Tester. PineGen AI helps make this easier with an built-in tradingview chart preview and realtime backtesting summary.",
+            "question": "How do I backtest a Pine Script strategy?"
+          },
+          {
+            "answer": "TradingView currently uses Pine Script v6, and PineGen AI also uses Pine Script v6 to generate code. This helps users build and improve TradingView strategies using the latest Pine Script environment.",
+            "question": "Which Pine Script version does TradingView support?"
+          }
+        ],
+        "features": [
+          {
+            "title": "Pine Script Code Generator",
+            "bullets": [
+              "Describe your strategy in simple english",
+              "Generate TradingView Pine Script Code in version 6 faster than manual coding",
+              "Great for beginner traders, trading experts, Pine script developers and non-coders",
+              "Built for faster error-free strategy building."
+            ],
+            "description": "PineGen AI helps you turn a plain-English trading idea into Pine Script for TradingView without needing to code. It gives US users faster compiled and validated strategy code, move past manual coding and build with a simpler no-code workflow."
+          },
+          {
+            "title": "Visualize strategy through TradingView Chart Preview",
+            "bullets": [
+              "Preview strategy behavior faster",
+              "Understand entries, exits, and logic more clearly",
+              "Useful for both new and experienced TradingView users",
+              "Makes Pine Script creation feel more practical and less technical"
+            ],
+            "description": "Instead of guessing what your code will do, PineGen AI gives you a more visual way to understand your strategy with a built-in TradingView chart preview. This helps traders in the USA review strategy behavior faster, understand logic more clearly, and make Pine Script creation feel more practical."
+          },
+          {
+            "title": "Backtesting Summary",
+            "bullets": [
+              "Review key performance results in one place",
+              "Spot faster whether an idea is worth improving",
+              "Make Pine Script backtesting easier to understand",
+              "Connect code output with trading performance more clearly"
+            ],
+            "description": "PineGen AI helps traders review how their TradingView strategy performs, so they can understand results faster before refining the script. It gives transparency to connect Pine Script output with actual strategy performance."
+          },
+          {
+            "title": "Iterative Refinement",
+            "bullets": [
+              "Ask for changes to entries, exits, filters, or risk settings",
+              "Refactor code to make it cleaner and easier to manage",
+              "Test new versions of the same strategy faster",
+              "Useful for traders who want continuous improvement"
+            ],
+            "description": "PineGen AI also works like a Pine Script AI assistant, helping you refine trading rules, update strategy logic, and improve code structure as your TradingView strategy evolves. This gives users a faster way to test changes, clean up code, and keep improving strategies through a simpler no-code workflow."
+          },
+          {
+            "title": "Chat Continuation Memory",
+            "bullets": [
+              "Add new rules without repeating everything",
+              "Modify existing strategies through follow-up prompts",
+              "Better for complex strategy development",
+              "Makes Pine Script generation feel more natural and guided",
+              "Continue from where you left off",
+              "Keep your previous strategy context in chat"
+            ],
+            "description": "Instead of writing one prompt and starting over, PineGen AI lets you continue the same conversation so your AI Pine Script workflow stays more consistent. This helps trading beginners and experts in USA add new rules, refine existing TradingView strategies, and build with a smoother, more guided workflow."
+          },
+          {
+            "title": "Chat Thread Management",
+            "bullets": [
+              "Keep each Pine Script strategy in its own workspace",
+              "Compare different strategy concepts more easily",
+              "Track revisions and experiments with less confusion",
+              "Revisit previous threads anytime",
+              "Better for active traders building more than one trading strategy"
+            ],
+            "description": "PineGen AI helps traders manage different AI trading strategies and TradingView script ideas in separate chats, so nothing gets mixed together. That makes it easier to manage Pine Script workflows, compare strategy ideas, and follow up without confusion."
+          },
+          {
+            "title": "Prompt Builder",
+            "bullets": [
+              "Helps beginners describe strategies more clearly",
+              "Create better prompts for better output",
+              "Make entry, exit, and logic requests more specific and complete",
+              "Improve the quality of generated Pine Script output",
+              "Reduce confusion in strategy creation"
+            ],
+            "description": "Prompt Builder helps users structure their strategy requests more clearly, so PineGen AI can generate better TradingView Pine Script. It gives a simpler way to describe strategy ideas, define logic more precisely, and improve the quality of generated output."
+          },
+          {
+            "title": "Code Explanation",
+            "bullets": [
+              "Helps understand your Pine Script code more clearly",
+              "Learn how each part of the strategy works",
+              "Spot logic issues more easily",
+              "Improve your strategy with better understanding"
+            ],
+            "description": "Understand what your Pine Script code is doing with clear, easy-to-follow explanations. PineGen AI helps traders improve TradingView strategies with more confidence by making strategy logic easier to understand. You can simply ask how your code works, and get answers in plain English."
+          }
+        ],
+        "metaTitle": "Best AI-Powered Pine Script Generator for TradingView | PineGen AI",
+        "heroTitleLine1": "Pine Script AI Generator for",
+        "heroTitleLine2": "TradingView in USA",
+        "heroDescription": "Create Pine Script strategies faster with AI using a no-code workflow built for USA traders and builders. Generate code, refine strategy logic, fix errors, and prepare your error-free strategies for backtesting in one place.",
+        "metaDescription": "PineGen AI is the best Pine Script code generator for TradingView. Instantly create, refine, backtest AI-powered trading strategies - no coding required.",
+        "primaryCtaLabel": "Generate Your Strategy",
+        "statsUsersLabel": "Users",
+        "statsUsersValue": "200K+",
+        "statsSupportLabel": "Support System",
+        "statsSupportValue": "24/7",
+        "statsStrategiesLabel": "Strategies",
+        "statsStrategiesValue": "80K+",
+        "statsSuccessRateLabel": "Success Rate",
+        "statsSuccessRateValue": "98%",
+        "keyFeaturesDescription": "Discover the core features that help you turn trading ideas into Pine Script strategies faster and improve them with more confidence.",
+        "startBuildingSectionTitle": "Start Building TradingView Strategies with PineGen AI Today",
+        "startBuildingSectionCtaText": "Get Started",
+        "startBuildingSectionDescription": "Turn trading ideas into validated Pine Script Code"
+      }
+    }
+  }
+}
