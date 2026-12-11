@@ -1,0 +1,35 @@
+{
+  "page": "refund",
+  "title": "Refund Policy",
+  "lastUpdated": "2026-02-20",
+  "introduction": "At PineGen AI, we aim to deliver an exceptional experience for those who use our AI-powered tool to generate, test, and refine Pine Script strategies and indicators. To ensure complete transparency, this Refund Policy explains how we handle payments, cancellations, and refund requests.",
+  "sections": [
+    {
+      "heading": "No Refunds After Purchase",
+      "content": "All purchases made on PineGen AI including subscriptions for monthly and yearly are non-refundable once completed. Because our product provides immediate digital access to proprietary AI models, generated code, and premium features, the value is delivered instantly at the point of purchase.\n\nThis policy applies to all plan types, including Pro and Business",
+      "order": 1
+    },
+    {
+      "heading": "Reasons for the No-Refund Policy",
+      "content": "We believe in full clarity about why refunds are not available:\n- Instant Access to Premium Features: Upon payment, users gain immediate access to PineGen AI’s full suite of generation tools, saved thread management, advanced prompt capabilities, and proprietary model access.\n\n- Digital and Non-Returnable Nature: PineGen AI is a web-based digital platform. Once your plan is activated, access to digital resources, data, and AI-generated outputs cannot be reversed or “returned.”\n\n- Transparent Information: Each plan is clearly described on our website, including its capabilities, limitations, and pricing, allowing you to make an informed choice before subscribing.\n\n- Free Trial and Demos: We offer a Free Plan so users can explore core functionalities before upgrading to a paid plan.\n\n\n## **2.1 Billing Error Exceptions**\n\nWhile purchases are generally non-refundable, refunds may be issued only in limited situations involving verified billing issues, such as:\n\n- Duplicate charges for the same subscription period\n- Incorrect billing caused by a payment processing error\n- Unauthorized payments, where a user can provide reasonable proof the payment method was used without permission\n\nAny refund decision under this section is solely at PineGen AI’s discretion, based on verification of the issue.\n\n## **2.2 Abuse Prevention**\n\nTo prevent misuse of our platform and protect service integrity:\n\nThe Free Plan is intended for evaluation only and may not be used to bypass paid plan limits, including generation limits, feature gating, or usage restrictions.\n\nWe may restrict access, suspend accounts, or deny refund requests where we detect abuse, fraud, chargeback misuse, refund manipulation attempts, or violations of our <a href=\"https://www.pinegen.ai/terms-of-service\">Terms of Service.</a>\n",
+      "order": 2
+    },
+    {
+      "heading": "Subscription Management",
+      "content": "You can cancel your subscription at any time to prevent future billing. Canceling will stop automatic renewals, but no refunds will be issued for payments already processed. You will retain access to your paid features until the end of the current billing cycle.\n\n## **3.1 Disputes, Billing Questions, and Chargebacks**\n\nIf you believe you were billed incorrectly or have a payment dispute, please contact us before initiating a chargeback so we can investigate and resolve the issue.\n\n**Dispute Contact Method:**\n\n **Email:** support@pinegen.ai\n **Live chat:** available via our website \n \nWhen contacting us, please include:\n- the email associated with your PineGen AI account\n- payment date and amount\n- a brief explanation of the issue",
+      "order": 3
+    },
+    {
+      "heading": "Customer Assistance",
+      "content": "Even though refunds are not provided, our support team is dedicated to ensuring your satisfaction. If you face technical issues or have trouble accessing features:\n\nContact our support team via email or chat for assistance.\n\nBrowse our <a href=\"https://www.pinegen.ai/faq\">FAQs</a> for quick solutions.\n\nWe’re here to make sure you get the best value out of PineGen AI.\n",
+      "order": 4
+    },
+    {
+      "heading": "Agreement and Acknowledgment",
+      "content": "By purchasing or subscribing to PineGen AI, you confirm that you have read, understood, and agreed to this Refund Policy. \n\nPlease review all plan details carefully before completing your payment.\n\nThank you for choosing PineGen AI, where trading ideas turn into intelligent, executable code.",
+      "order": 5
+    }
+  ],
+  "metaTitle": "Refund Policy | PineGen AI",
+  "metaDescription": "Refund Policy for PineGen AI users."
+}
