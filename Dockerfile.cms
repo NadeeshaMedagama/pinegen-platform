@@ -1,0 +1,49 @@
+FROM node:24-alpine AS base
+
+RUN apk add --no-cache libc6-compat
+
+FROM base AS deps
+
+WORKDIR /pinegenapp
+
+COPY package.json package-lock.json* .npmrc* ./
+COPY apps/cms/package.json ./apps/cms/
+
+RUN \
+  if [ -f package-lock.json ]; then npm ci --fetch-retries=5 --fetch-retry-mintimeout=20000 --fetch-retry-maxtimeout=120000 --no-audit --prefer-offline; \
+  else echo "package-lock.json not found." && exit 1; \
+  fi
+
+FROM base AS builder
+WORKDIR /pinegenapp
+
+COPY --from=deps /pinegenapp/node_modules ./node_modules
+COPY . .
+
+ENV NEXT_TELEMETRY_DISABLED=1
+ENV NODE_ENV=production
+ENV CI=true
+
+WORKDIR /pinegenapp/apps/cms
+RUN npm run build
+
+FROM base AS runner
+WORKDIR /pinegenapp
+
+ENV NODE_ENV=production
+ENV NEXT_TELEMETRY_DISABLED=1
+ENV PORT=3001
+
+RUN addgroup --system --gid 1001 nodejs && \
+    adduser --system --uid 1001 --ingroup nodejs nextjs
+
+COPY --from=builder --chown=nextjs:nodejs /pinegenapp/apps/cms/.next/standalone ./
+COPY --from=builder --chown=nextjs:nodejs /pinegenapp/apps/cms/.next/static ./apps/cms/.next/static
+COPY --from=builder --chown=nextjs:nodejs /pinegenapp/app ./app
+
+USER nextjs
+
+EXPOSE 3001
+ENV HOSTNAME="0.0.0.0"
+
+CMD ["node", "apps/cms/server.js"]
