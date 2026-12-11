@@ -1,0 +1,77 @@
+/**
+ * CMS theme palette - single source of truth.
+ *
+ * Light mode (4 colors):
+ *   1. #2C5EAD  primary accent
+ *   2. #1591DC  soft accent / hover
+ *   3. #4BB8FA  panel tint / subtle border
+ *   4. #C4E2F5  soft background tint
+ *
+ * Dark mode (6 colors):
+ *   1. #7C6AF7  primary accent
+ *   2. #64FFDA  secondary accent / readable text
+ *   3. #12181F  page background
+ *   4. #1E2235  surface / cards
+ *   5. #1E2A4A  panel / hover
+ *   6. #1A2A1A  support color
+ */
+
+[data-cms-theme="light"] {
+  /* Light palette */
+  --cms-light-primary: #2c5ead;
+  --cms-light-soft: #1591dc;
+  --cms-light-panel: #4bb8fa;
+  --cms-light-background: #c4e2f5;
+
+  /* Semantic tokens (derived from light palette). Keep light mode neutral and admin-like. */
+  --cms-bg: color-mix(in srgb, var(--cms-light-background) 24%, white);
+  --cms-surface: #ffffff;
+  --cms-panel: color-mix(in srgb, var(--cms-light-background) 34%, white);
+  --cms-accent: var(--cms-light-primary);
+  --cms-accent-soft: var(--cms-light-soft);
+  --cms-text: #0f172a;
+  --cms-text-muted: #475569;
+  --cms-border: rgb(44 94 173 / 0.14);
+  --cms-border-strong: rgb(44 94 173 / 0.28);
+  --cms-input-bg: #ffffff;
+  --cms-hover: rgb(75 184 250 / 0.11);
+  --cms-primary-fg: #ffffff;
+  --cms-danger: #b84444;
+}
+
+.dark {
+  /* Dark palette */
+  --cms-dark-primary: #7c6af7;
+  --cms-dark-secondary: #64ffda;
+  --cms-dark-background: #12181f;
+  --cms-dark-surface: #1e2235;
+  --cms-dark-panel: #1e2a4a;
+  --cms-dark-support: #1a2a1a;
+
+  /* Semantic tokens (derived from dark palette) */
+  --cms-bg: var(--cms-dark-background);
+  --cms-surface: var(--cms-dark-surface);
+  --cms-panel: var(--cms-dark-panel);
+  --cms-accent: var(--cms-dark-primary);
+  --cms-accent-soft: #8a7cff;
+  --cms-text: #e7ebf3;
+  --cms-text-muted: #9aa5bd;
+  --cms-border: rgb(132 148 255 / 0.18);
+  --cms-border-strong: rgb(132 148 255 / 0.32);
+  --cms-input-bg: var(--cms-dark-background);
+  --cms-hover: rgb(30 42 74 / 0.72);
+  --cms-primary-fg: #ffffff;
+  --cms-danger: #ff8f9f;
+  --cms-success: var(--cms-dark-secondary);
+  --cms-support-bg: rgb(26 42 26 / 0.45);
+}
+
+[data-cms-theme="light"] select option {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+.dark select option {
+  background-color: var(--cms-dark-surface);
+  color: var(--cms-text);
+}
