@@ -1,0 +1,83 @@
+{
+  "providers": {
+    "gmail.com": {
+      "name": "Gmail",
+      "url": "https://mail.google.com/",
+      "icon": "SiGmail"
+    },
+    "googlemail.com": {
+      "name": "Gmail",
+      "url": "https://mail.google.com/",
+      "icon": "SiGmail"
+    },
+    "hotmail.com": {
+      "name": "Outlook",
+      "url": "https://outlook.live.com/mail/",
+      "icon": "FaMicrosoft"
+    },
+    "outlook.com": {
+      "name": "Outlook",
+      "url": "https://outlook.live.com/mail/",
+      "icon": "FaMicrosoft"
+    },
+    "live.com": {
+      "name": "Outlook",
+      "url": "https://outlook.live.com/mail/",
+      "icon": "FaMicrosoft"
+    },
+    "yahoo.com": {
+      "name": "Yahoo Mail",
+      "url": "https://mail.yahoo.com/",
+      "icon": "FaYahoo"
+    },
+    "icloud.com": {
+      "name": "iCloud Mail",
+      "url": "https://www.icloud.com/mail/",
+      "icon": "SiApple"
+    },
+    "protonmail.com": {
+      "name": "Proton Mail",
+      "url": "https://mail.proton.me/",
+      "icon": "SiProtonmail"
+    },
+    "proton.me": {
+      "name": "Proton Mail",
+      "url": "https://mail.proton.me/",
+      "icon": "SiProtonmail"
+    },
+    "aol.com": {
+      "name": "AOL Mail",
+      "url": "https://mail.aol.com/",
+      "icon": "SiAol"
+    },
+    "gmx.de": {
+      "name": "GMX",
+      "url": "https://www.gmx.de/"
+    },
+    "web.de": {
+      "name": "WEB.DE",
+      "url": "https://web.de/"
+    },
+    "mail.ru": {
+      "name": "Mail.ru",
+      "url": "https://mail.ru/"
+    },
+    "qq.com": {
+      "name": "QQ Mail",
+      "url": "https://mail.qq.com/",
+      "icon": "SiTencentqq"
+    },
+    "yopmail.com": {
+      "name": "YOPmail",
+      "url": "https://yopmail.com/"
+    }
+  },
+  "customDomains": [
+    "devdigs.com",
+    "coursora.com",
+    "luxpolar.com",
+    "misehub.com",
+    "powerscrews.com"
+  ]
+}
+
