@@ -1,0 +1,100 @@
+{
+  "page": "privacy",
+  "title": "Privacy Policy",
+  "lastUpdated": "2026-02-20",
+  "introduction": "This Privacy Policy explains how PineGen AI (“we,” “our,” or “us”) collects, uses, and protects your personal information when you access or use our website and AI-powered trading script generation services. We are committed to maintaining your privacy and ensuring transparency in how your data is handled.\n\nBy using PineGen AI, you agree to the collection and use of information in accordance with this Privacy Policy.\n",
+  "sections": [
+    {
+      "heading": "Interpretation and Definitions",
+      "content": "## **Interpretation**\n\nWords with their initial letters capitalized have meanings defined under the following conditions. These definitions apply equally whether they appear in singular or plural form.\n\n## **Definitions**\nFor the purposes of this Privacy Policy:\n\n- Account means a unique profile created by you to access our platform and its features.\n- Affiliate means any entity that controls, is controlled by, or is under common control with PineGen AI.\n- Company (referred to as “the Company,” “we,” “us,” or “our”) refers to PineGen AI.\n- Device means any device capable of accessing the Service, including computers, smartphones, or tablets.\n- Personal Data means any information relating to an identified or identifiable individual.\n- Service refers to the PineGen AI platform and website.\n- Service Provider means any natural or legal person who processes the data on behalf of the Company. It refers to third-party companies or individuals employed by the Company to facilitate the Service, to provide the Service on behalf of the Company, to perform services related to the Service or to assist the Company in analyzing how the Service is used.\n- Usage Data refers to data collected automatically through your interaction with our Service, such as time spent, page views, and browser type.\n- Website refers to PineGen AI, accessible at https://pinegen.ai.\n- You means the individual or entity using our Service.\n",
+      "order": 1
+    },
+    {
+      "heading": "Collecting and Using Your Data",
+      "content": "## **Personal Data**\nWhen using our platform, we may request certain personal information to provide you with access to features or to communicate with you. This may include:\nName\n- Email address\n- Account credentials\n- Payment details (processed securely via third-party providers)\n- Usage Data\n\n## **Usage Data**\nWe automatically collect certain information when you interact with our website, including:\n- IP address, browser type, and device identifiers\n- Pages visited, session duration, and referral URLs\n- Technical diagnostics for performance and security\n",
+      "order": 2
+    },
+    {
+      "heading": "Use of Your Personal Data",
+      "content": "We may use your Personal Data for the following purposes:\n- To provide and maintain the Service: Including account management, AI generation, and data processing.\n- To manage your Account: to manage Your registration as a user of the Service. The Personal Data You provide can give You access to different functionalities of the Service that are available to You as a registered user.\n- To improve our platform: By analyzing feedback, usage patterns, and system performance.\n- To contact You: To contact You by email, telephone calls, SMS, or other equivalent forms of electronic communication, such as a mobile application's push notifications regarding updates or informative communications related to the functionalities, products or contracted services, including the security updates, when necessary or reasonable for their implementation.\n- To ensure security: Detecting, preventing, and addressing fraud or misuse.\n- To comply with legal obligations: Or when required by law or governmental authorities.\n- For other purposes: We may use Your information for other purposes, such as data analysis, identifying usage trends, determining the effectiveness of our promotional campaigns and to evaluate and improve our Service, products, services, marketing and your experience.\n\n",
+      "order": 3
+    },
+    {
+      "heading": "Legal Basis for Processing Personal Data",
+      "content": "We process Personal Data only when we have a valid legal basis to do so. Depending on your jurisdiction and the context of data collection, PineGen AI may process Personal Data based on one or more of the following legal bases:\n- Consent: Where you have given consent for specific processing activities.\n- Contractual necessity: Where processing is necessary to provide the Service, manage your account, process transactions, or deliver features you request.\n- Legal obligations: Where processing is required to comply with applicable laws, regulations, lawful requests, or government authorities.\n- Legitimate interests: Where processing is necessary for legitimate business interests such as improving the Service, maintaining security, preventing fraud, and ensuring platform integrity, provided such interests do not override your fundamental rights and freedoms.\n",
+      "order": 4
+    },
+    {
+      "heading": "Sharing Your Data",
+      "content": "We do not sell or rent your personal information. However, your data may be shared in limited cases:\n- For business transfers: We may share or transfer Your personal information in connection with, or during negotiations of, any merger, sale of Company assets, financing, or acquisition of all or a portion of Our business to another company.\n- With other users: when You share personal information or otherwise interact in the public areas with other users, such information may be viewed by all users and may be publicly distributed outside.\n- With Your consent: We may disclose Your personal information for any other purpose with Your consent.",
+      "order": 5
+    },
+    {
+      "heading": "Third-Party Tools and Services",
+      "content": "We use trusted third-party services to support the operation of PineGen AI. These may include services for:\n\nPayment processing\n\n- Analytics and performance monitoring\n- Hosting and infrastructure\n- Customer communications and support tools\n\nThese third-party service providers process data only as necessary to perform their functions and are expected to follow confidentiality and data protection obligations under their own policies and applicable agreements.\n",
+      "order": 6
+    },
+    {
+      "heading": "Data Retention",
+      "content": "We retain your Personal Data only as long as necessary to fulfill the purposes outlined in this policy.\n\nUsage Data may be retained for analysis or security purposes for a reasonable period.\n\nWhen data is no longer required, it will be securely deleted or anonymized.\n",
+      "order": 7
+    },
+    {
+      "heading": "Data Transfers",
+      "content": "Your information, including Personal Data, may be processed at the Company’s main offices or any other locations where the parties involved in data processing operate. This means that your data could be transferred to and stored on servers located outside your state, province, or country, where data protection laws may differ from those in your jurisdiction.\n\nBy submitting your information and agreeing to this Privacy Policy, you consent to such transfers.\n\nThe Company takes all reasonable measures to ensure that your data is handled securely and in accordance with this Privacy Policy. No transfer of your Personal Data will occur to any organization or country unless sufficient safeguards and data protection standards are in place to ensure the security of your information.\n",
+      "order": 8
+    },
+    {
+      "heading": "Deletion and Control of Your Data",
+      "content": "You can:\n- Update or delete your account information through your profile settings.\n- Contact us to request deletion or correction of your personal data.\n\nPlease note that certain data may be retained if required for legal compliance or legitimate business interests.\n",
+      "order": 9
+    },
+    {
+      "heading": "Your Data Protection Rights",
+      "content": "Depending on your jurisdiction, you may have certain rights regarding your Personal Data. These may include the right to:\n\n- Access data\n- Correct data\n- Delete data\n- Restrict processing\n- Data portability\n- Withdraw consent\n\nTo exercise these rights, you may contact us using the details provided in the Contact Us section. We may request verification of identity before fulfilling a request.\n",
+      "order": 10
+    },
+    {
+      "heading": "Disclosure of Your Personal Data",
+      "content": "## **Business Transactions**\n\nIn the event that the Company is involved in a merger, acquisition, restructuring, or sale of assets, your Personal Data may be transferred as part of that transaction. If such a transfer occurs, we will provide advance notice before your information becomes subject to a different Privacy Policy.\n\n## **Law Enforcement**\n\nThe Company may be required to disclose your Personal Data when mandated by law or in response to lawful requests from public authorities (for example, a court order or a government agency).\n\n## **Other Legal Requirements**\n\nThe Company may disclose your Personal Data in good faith when such action is necessary to:\n- Comply with a legal obligation;\n- Protect and enforce the rights or property of the Company;\n- Prevent or investigate potential misconduct related to the Service;\n- Safeguard the safety of users and the public;\n- Defend against legal claims or liabilities.\n",
+      "order": 11
+    },
+    {
+      "heading": "Data Breach Notification",
+      "content": "In the event of a data breach that may affect your Personal Data, we will take reasonable steps to investigate, mitigate, and remediate the incident. Where legally required, we will notify affected users and relevant authorities within legally required timeframes.",
+      "order": 12
+    },
+    {
+      "heading": "Security of Your Personal Data",
+      "content": "We value the protection of your Personal Data and take reasonable security measures to safeguard it. However, please note that no online transmission or electronic storage system is completely secure. While we strive to use industry-standard practices to protect your data, we cannot guarantee absolute security.",
+      "order": 13
+    },
+    {
+      "heading": "Children’s Privacy",
+      "content": "Our Service is not intended for individuals under the age of 13. We do not knowingly collect personal information from children under this age. If you are a parent or guardian and believe your child has provided us with Personal Data, please contact us immediately. Upon verification, we will take prompt steps to delete such information from our systems.\n\nIf parental consent is required under your country’s laws, we may request it before collecting or processing any data from minors.\n",
+      "order": 14
+    },
+    {
+      "heading": "Links to Other Websites",
+      "content": "Our Service may include links to third-party websites not operated or controlled by the Company. When you click on a third-party link, you will be directed to that external site. We strongly recommend reviewing the Privacy Policy of any site you visit, as we do not have control over their content, policies, or practices and are not responsible for how they handle your data.\n",
+      "order": 15
+    },
+    {
+      "heading": "AI Data Usage",
+      "content": "PineGen AI may process user inputs (including prompts, scripts, or strategy-related content) to provide and improve the Service experience and to generate outputs requested by you.\n\nWe do not use private user-generated scripts or strategies to train public AI models without explicit consent. If we ever introduce training programs or opt-in data usage for model improvement, we will provide clear notice and appropriate controls where applicable.\n",
+      "order": 16
+    },
+    {
+      "heading": "Changes to This Privacy Policy",
+      "content": "We may revise this Privacy Policy periodically to reflect updates in our practices or for other operational, legal, or regulatory reasons. Any changes will be posted on this page with an updated “Last updated” date.\n\nIf the changes are significant, we will notify you by email or through a prominent notice on our platform before they take effect.\n\nWe encourage you to review this Privacy Policy regularly to stay informed about how we protect your information. Changes become effective once posted on this page.\n",
+      "order": 17
+    },
+    {
+      "heading": "Contact Us",
+      "content": "If you have any questions about this Privacy Policy or wish to exercise your data rights, please contact us:\n\n<a href=\"info@pinegen.ai\">info@pinegen.ai</a>",
+      "order": 18
+    }
+  ],
+  "metaTitle": "Privacy Policy | PineGen AI",
+  "metaDescription": "Privacy Policy for PineGen AI users."
+}
