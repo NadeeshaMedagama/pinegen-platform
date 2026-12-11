@@ -1,0 +1,12 @@
+{
+  "active_feedback_types": {
+    "STRATEGY_SIMPLE": true,
+    "STRATEGY_DETAILED": true,
+    "PAGE_FEEDBACK": true
+  },
+  "flow_order": ["STRATEGY_SIMPLE", "STRATEGY_DETAILED", "PAGE_FEEDBACK"],
+  "targeting": {
+    "enabled": true,
+    "priority_order": ["STRATEGY_SIMPLE", "STRATEGY_DETAILED", "PAGE_FEEDBACK"]
+  }
+}

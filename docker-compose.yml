@@ -1,0 +1,41 @@
+services:
+  # Next.js Application
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        # Build arguments - only NEXT_PUBLIC_* variables from .env that need to be embedded at build time
+        NEXT_PUBLIC_APP_URL: ${NEXT_PUBLIC_APP_URL:-}
+        NEXT_PUBLIC_STRAPI_URL: ${NEXT_PUBLIC_STRAPI_URL:-}
+        NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY: ${NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY:-}
+        NEXT_PUBLIC_SOLANA_RECEIVER_WALLET: ${NEXT_PUBLIC_SOLANA_RECEIVER_WALLET:-}
+        NEXT_PUBLIC_ETH_RECEIVER_WALLET: ${NEXT_PUBLIC_ETH_RECEIVER_WALLET:-}
+        NEXT_PUBLIC_BASE_RECEIVER_WALLET: ${NEXT_PUBLIC_BASE_RECEIVER_WALLET:-}
+        NEXT_PUBLIC_BNB_RECEIVER_WALLET: ${NEXT_PUBLIC_BNB_RECEIVER_WALLET:-}
+        NEXT_PUBLIC_POLYGON_RECEIVER_WALLET: ${NEXT_PUBLIC_POLYGON_RECEIVER_WALLET:-}
+        NEXT_PUBLIC_BACKEND_URL: ${NEXT_PUBLIC_BACKEND_URL:-}
+        NEXT_PUBLIC_GOOGLE_CLIENT_ID: ${NEXT_PUBLIC_GOOGLE_CLIENT_ID:-}
+    container_name: pinegen
+    ports:
+      - "3000:3000"
+    environment:
+      # Runtime environment variables - only from .env file
+      MONGODB_URI: ${MONGODB_URI:-}
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
+      JWT_SECRET: ${JWT_SECRET:-}
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+      WS_PORT: ${WS_PORT:-4003}
+      PORT: ${PORT:-3000}
+      NEXTAUTH_SECRET: ${NEXTAUTH_SECRET:-}
+      GA_PROPERTY_ID: ${GA_PROPERTY_ID:-}
+      GA_CLIENT_EMAIL: ${GA_CLIENT_EMAIL:-}
+
+    restart: unless-stopped
+    networks:
+      - pine-scripts-network
+
+networks:
+  pine-scripts-network:
+    driver: bridge
