@@ -1,0 +1,162 @@
+{
+  "generatedAt": "2026-08-05T06:48:17.930Z",
+  "source": "Supabase cms_pages (env_key=prod, page_key=features)",
+  "locales": [
+    "en"
+  ],
+  "data": {
+    "en": {
+      "pageKey": "features",
+      "locale": "en",
+      "revision": 1,
+      "updatedAt": "2026-08-05T03:48:44.97278+00:00",
+      "updatedBy": "system_seed",
+      "payload": {
+        "h1": "PineGen AI Features",
+        "sections": [
+          {
+            "id": "instant-code-generation",
+            "body": "PineGen AI helps traders turn ideas into usable TradingView strategies in seconds with AI for Pine Script that is built for speed, accuracy, and usability.  Instead of spending hours writing and fixing code manually, users can describe their strategy in plain English and get Pine Script v6 code that is structured, readable, syntax-highlighted, and ready to use inside TradingView.",
+            "steps": [
+              {
+                "title": "Describe your strategy idea",
+                "imageUrl": "https://cms.pinegen.ai/uploads/Instant_Code_Generation_03_1_1_fbbd191c00.png",
+                "description": "Type your trading idea in plain English, including indicators, entry rules, exit rules, risk settings, or any custom logic you want."
+              },
+              {
+                "title": "Generate clean Pine Script v6",
+                "imageUrl": "https://cms.pinegen.ai/uploads/Instant_Code_Generation_03_2_1_bab0ee888c.png",
+                "description": "PineGen AI instantly processes your prompt and generates structured, valid code that's fully compatible with the latest TradingView standards."
+              },
+              {
+                "title": "Test it on TradingView",
+                "imageUrl": "https://cms.pinegen.ai/uploads/Instant_Code_Generation_03_3_35688bc77b.png",
+                "description": "Copy the code, paste it into the TradingView Pine Editor, and immediately see your strategy applied to the live chart."
+              }
+            ],
+            "title": "Instant Code Generation",
+            "benefits": [
+              {
+                "title": "No coding knowledge required",
+                "description": "Users can create Pine Script strategies without learning syntax from scratch. PineGen AI makes Pine Script for TradingView more accessible by translating strategy ideas into code automatically."
+              },
+              {
+                "title": "Fast generation",
+                "description": "Instead of manually building strategies line by line, users can generate code within seconds. This shortens the time between idea, testing, and refinement."
+              },
+              {
+                "title": "High code accuracy",
+                "description": "PineGen AI is built to produce logic that is structured and reliable, helping users avoid unnecessary rewriting and reduce mistakes early in the workflow."
+              },
+              {
+                "title": "Bug-free code",
+                "description": "The feature is designed around a validation-first approach, helping generate 100% bug-free code that compiles cleanly and is ready for use in Tradingview code editor."
+              },
+              {
+                "title": "TradingView-ready results",
+                "description": "The generated code is created for practical use in TradingView, not just for display. Users can move directly from prompt to usable Pine Script strategy output."
+              }
+            ],
+            "subtitle": "Instant Pine Script AI Code Generation",
+
+            "isVisible": true,
+            "stepsTitle": "How It Works",
+            "benefitsTitle": "What This Feature Does",
+            "highlightText": "For beginners, it removes the coding barrier.\nFor advanced users, it reduces friction and speeds up the path from idea to backtest.",
+            "stepsSubtitle": "How PineGen AI code generation works",
+            "benefitsSubtitle": "Turn natural language trading idea into Pine Script v6 instantly"
+          },
+          {
+            "id": "real-time-code-compilation-and-validation",
+            "body": "Say goodbye to compilation errors. PineGen AI automatically validates the generated Pine Script against the latest v6 compiler rules before you even copy it. If there's an issue, the AI catches and fixes it instantly.",
+            "title": "Real-Time Code Compilation",
+            "subtitle": "Error-Free TradingView Code",
+            "isVisible": true,
+            "highlightText": "For beginners, no more confusing error messages.\nFor advanced users, less time debugging and more time trading."
+          },
+          {
+            "id": "iterative-refinement",
+            "body": "Don't settle for the first draft. Simply tell the AI what you want to change—whether it's adding a new condition, modifying a visual element, or tightening your risk parameters—and it will precisely update the script without breaking the existing logic.",
+            "title": "Iterative Refinement",
+            "subtitle": "Tweak and Improve with Ease",
+            "isVisible": true,
+            "highlightText": "Build complex strategies layer by layer.\nRefine your entry and exit conditions conversationally.",
+            "ctaBlock": {
+              "title": "Refine and improve Pine Script with less manual effort",
+              "subtitle": "Use PineGen AI to fix errors, fine-tune logic, and improve strategy code step by step.",
+              "buttonLabel": "Get Started",
+              "buttonLink": "/app",
+              "style": "gradient"
+            },
+            "ctaBlock2": {
+              "title": "Need to update or repair existing Pine Script?",
+              "subtitle": "Try PineGen AI to refactor code, optimise strategies, and convert scripts to Pine Script v6 more easily.",
+              "buttonLabel": "Try the App",
+              "buttonLink": "/app",
+              "style": "horizontal"
+            }
+          },
+          {
+            "id": "chat-continuation-memory",
+            "body": "PineGen AI retains the full context of your conversation. You can jump back into a strategy you were building days ago, and the AI will pick right up where you left off, understanding the entire history of your code changes.",
+            "title": "Chat Continuation Memory",
+            "subtitle": "Your AI Remembers Everything",
+            "isVisible": true,
+            "highlightText": "No need to restate your rules.\nSeamlessly continue long-term strategy development."
+          },
+          {
+            "id": "thread-management",
+            "body": "Keep your workspace clean. Manage multiple strategy ideas simultaneously with dedicated chat threads. Easily switch between building a momentum indicator, a mean-reversion strategy, and a custom screener without losing track of your progress.",
+            "title": "Thread Management",
+            "subtitle": "Organize Your Strategies",
+            "isVisible": true,
+            "highlightText": "Switch contexts instantly.\nKeep your indicators and strategies perfectly organized."
+          },
+          {
+            "id": "live-preview-chart",
+            "body": "See exactly how your strategy performs before pasting it into TradingView. Our built-in live preview chart instantly renders buy/sell signals, indicator plots, and overlays directly in your browser.",
+            "title": "Live Preview Chart",
+            "subtitle": "Visualize Before You Copy",
+            "isVisible": true,
+            "highlightText": "Instantly verify visual logic.\nSpot issues before executing real trades."
+          },
+          {
+            "id": "backtesting-summary",
+            "body": "PineGen AI analyzes your generated script and provides a simulated backtesting summary based on historical data patterns. Get immediate insights into potential win rates, drawdown, and profitability to filter out bad ideas fast.",
+            "title": "Backtesting Summary",
+            "subtitle": "Instant Strategy Metrics",
+            "isVisible": true,
+            "highlightText": "Validate your logic quantitatively.\nFocus only on strategies with statistical edge."
+          },
+          {
+            "id": "code-explanation",
+            "body": "Not sure how a specific function works? Paste any Pine Script into PineGen AI, and it will break down the logic line-by-line in plain English, explaining exactly how the entry, exit, and math conditions are calculated.",
+            "title": "Code Explanation",
+            "subtitle": "Understand Every Line of Code",
+            "isVisible": true,
+            "highlightText": "The fastest way to learn Pine Script.\nDemystify complex open-source indicators."
+          },
+          {
+            "id": "prompt-builder",
+            "body": "Not sure how to phrase your strategy? Our interactive Prompt Builder guides you through selecting indicators, defining entry/exit rules, and setting risk management parameters to ensure the AI generates exactly what you need on the first try.",
+            "title": "Prompt Builder",
+            "subtitle": "Craft the Perfect Request",
+            "isVisible": true,
+            "highlightText": "No prompt engineering skills required.\nStructured inputs for highly accurate outputs."
+          },
+          {
+            "id": "user-friendly-and-ease-to-use",
+            "body": "We believe strategy automation should be accessible to everyone. PineGen AI features an intuitive, distraction-free interface that puts the focus entirely on your trading ideas, stripping away the complexity of traditional IDEs.",
+            "title": "User-friendly and Easy to Use",
+            "subtitle": "Built for Traders, Not Programmers",
+            "isVisible": true,
+            "highlightText": "Zero coding experience required.\nA premium, focused environment for serious traders."
+          }
+        ],
+        "introText": "Everything you need to automate your trading strategies faster.",
+        "metaTitle": "PineGen AI Features | The Best Pine Script Generator",
+        "metaDescription": "Explore all the features of PineGen AI, from instant code generation to real-time compilation, chat memory, and backtesting."
+      }
+    }
+  }
+}
