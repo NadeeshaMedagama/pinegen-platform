@@ -1,0 +1,328 @@
+{
+  "exportedAt": "2026-06-11T04:33:26.817Z",
+  "source": "strapi",
+  "categoriesCount": 3,
+  "itemsCount": 42,
+  "payload": {
+    "metaTitle": "PineGen AI FAQ | Pine Script AI for TradingView",
+    "metaDescription": "Find answers about Pine Script AI for TradingView, including generation, real-time validation, pricing, subscriptions, and troubleshooting support.",
+    "h1": "FAQ",
+    "introText": "These are the most commonly asked questions about PineGen AI. Can't find what you are looking for? Chat to our friendly team!",
+    "categories": [
+      {
+        "name": "About PineGen AI",
+        "slug": "faq-about-pinegenai",
+        "order": 1,
+        "isVisible": true
+      },
+      {
+        "name": "Pricing",
+        "slug": "faq-category-pricing",
+        "order": 2,
+        "isVisible": true
+      },
+      {
+        "name": "Privacy & Policy",
+        "slug": "faq-category-privacy-and-policy",
+        "order": 3,
+        "isVisible": true
+      }
+    ],
+    "items": [
+      {
+        "question": "How does PineGen AI work from idea to finish Pine Script Code?",
+        "answer": "You start by describing your trading idea in plain language. PineGen AI then generates structured error-free Pine Script v6 code, shows a visual preview, provides backtest results, and lets you refine the strategy further before you copy or export it for use on TradingView. ",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 1,
+        "isVisible": true
+      },
+      {
+        "question": "Can I start with an existing script instead of a new idea?",
+        "answer": "Yes. PineGen AI can also help with existing Pine Script code, including fixing errors, debugging problems, and improving more complex scripts so you do not always have to start from a new idea.",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 2,
+        "isVisible": true
+      },
+      {
+        "question": "Can I use this tool without knowing how to code?",
+        "answer": "Absolutely. Our platform is designed for traders and non-developers. Just type your strategy idea in plain English, and our AI will generate the Pine Script for you. No coding experience needed.\n",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 3,
+        "isVisible": true
+      },
+      {
+        "question": "What kind of strategies can I generate with this AI?",
+        "answer": "You can create code for any strategy including RSI, EMA, MACD crossovers, trend-following systems, alert conditions, and custom entry/exit logic, all compatible with TradingView.",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 4,
+        "isVisible": true
+      },
+      {
+        "question": "Is the Pine Script generated compatible with TradingView?",
+        "answer": "Yes. PineGen AI generates TradingView-compatible Pine Script. It can produce Pine Script code across versions, and by default it will generate Pine Script v6 so you can copy-paste directly into TradingView’s Pine Editor.\n",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 5,
+        "isVisible": true
+      },
+      {
+        "question": "Can I export or share my Pine Script?",
+        "answer": "Yes. You can copy your scripts and use on TradingView or share them with others.",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 6,
+        "isVisible": true
+      },
+      {
+        "question": "Is it really free to generate Pine Scripts?",
+        "answer": "You can generate free Pine Script code with a limited number of prompts in basic plan. For unlimited access, advanced features, and storage, you can upgrade to one of our paid plans.",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 7,
+        "isVisible": true
+      },
+      {
+        "question": "What makes PineGen AI different from ChatGPT for Pine Script?",
+        "answer": "PineGen AI is built specifically for TradingView Pine Script strategies. Unlike ChatGPT, it compiles and validates your code in real time to fix errors and helps you iteratively refine strategies with clean output for a faster code.\n",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 8,
+        "isVisible": true
+      },
+      {
+        "question": "Is PineGen AI suitable for beginners?",
+        "answer": "Yes. PineGen AI is beginner-friendly. You can describe your strategy in plain English, and it generates clean Pine Script code. ",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 9,
+        "isVisible": true
+      },
+      {
+        "question": "What version of Pine Script does PineGen AI support?",
+        "answer": "PineGen AI supports TradingView Pine Script v6 for generating code.",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 10,
+        "isVisible": true
+      },
+      {
+        "question": "Who is PineGen AI built for?",
+        "answer": "PineGen AI is built for traders who want to create, refine, and test Pine Script strategies faster, whether they are beginners, non-coders, or more advanced users.\n",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 11,
+        "isVisible": true
+      },
+      {
+        "question": "Can PineGen AI fix broken Pine Script code?",
+        "answer": "Yes. PineGen AI includes smart debugging and code-fixing support for broken or incomplete Pine Script. You can paste in your script, describe the issue, and use it to generate corrected or optimized code.",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 12,
+        "isVisible": true
+      },
+      {
+        "question": "Can I backtest the strategies created by PineGen AI?",
+        "answer": "Yes, PineGen AI strategies can be backtested in TradingView, with limited backtesting on the Basic plan and unlimited backtesting on the paid plans.",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 13,
+        "isVisible": true
+      },
+      {
+        "question": "Can PineGen AI explain the code it generates?",
+        "answer": "Yes. PineGen AI includes a Code Explanation feature that helps you understand what the script is doing, how each part works, and where logic issues may exist.\n",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 14,
+        "isVisible": true
+      },
+      {
+        "question": "Can I continue working on the same strategy later?",
+        "answer": "Yes. PineGen AI includes Chat Continuation, which lets you keep building on the same strategy without repeating earlier prompts. It keeps previous context so continuing later is easier.",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 15,
+        "isVisible": true
+      },
+      {
+        "question": "Can I manage multiple strategy projects inside PineGen AI?",
+        "answer": "Yes. PineGen AI uses separate threads for different strategies, and the manual describes one thread as one project. This makes it easier to manage multiple ideas, compare them, and revisit earlier work.\n",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 16,
+        "isVisible": true
+      },
+      {
+        "question": "What is the Prompt Builder and when should I use it?",
+        "answer": "Prompt Builder is a feature designed to help you structure clearer prompts so PineGen AI can generate better Pine Script. It is especially useful when you are not sure how to describe your strategy clearly or want to be more precise about your trading logic.",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 17,
+        "isVisible": true
+      },
+      {
+        "question": "Can I preview my strategy before copying it to TradingView?",
+        "answer": "Yes. PineGen AI includes a Live Preview chart that shows the visual output of your generated strategy right after you run a prompt, so you can check plots, entries, and exits before copying anything into TradingView.",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 18,
+        "isVisible": true
+      },
+      {
+        "question": "How do I refine a generated Pine Script strategy?",
+        "answer": "After PineGen AI gives you the first result, you can keep improving it with follow-up prompts instead of starting over. The platform is built for refine-and-repeat workflow, with AI chat refinement, live preview, and backtesting so you can adjust the strategy step by step. ",
+        "categorySlug": "faq-about-pinegenai",
+        "order": 19,
+        "isVisible": true
+      },
+      {
+        "question": "Does PineGen AI include all features in free tier?",
+        "answer": "Typically, the free plan includes limited Pine Script AI generations and basic features so users can try generating strategies with PineGen AI. Advanced features (like higher generation limits, faster queue, premium templates, project history, or priority support) are usually available on paid plans.",
+        "categorySlug": "faq-category-pricing",
+        "order": 1,
+        "isVisible": true
+      },
+      {
+        "question": "Is there any trial period for paid plans?",
+        "answer": "We don’t offer a traditional trial, but the free plan provides limited Pine Script code generation through AI to test the product.",
+        "categorySlug": "faq-category-pricing",
+        "order": 2,
+        "isVisible": true
+      },
+      {
+        "question": "How much does PineGen AI cost per month?",
+        "answer": "PineGen AI pricing depends on the plan you choose. Our paid plans start from USD $39/month and scale based on features and billing period (monthly/yearly). Check more details in pricing page: https://www.pinegen.ai/pricing",
+        "categorySlug": "faq-category-pricing",
+        "order": 3,
+        "isVisible": true
+      },
+      {
+        "question": "Can I upgrade or downgrade my plan anytime?",
+        "answer": "Yes. You can upgrade or downgrade your PineGen AI plan anytime from your subscription settings.",
+        "categorySlug": "faq-category-pricing",
+        "order": 4,
+        "isVisible": true
+      },
+      {
+        "question": "What happens if I cancel my subscription?",
+        "answer": "If you cancel, your plan remains active until the end of your current billing period. After that, your account switches to the free plan with limits on Pine Script AI code generations. ",
+        "categorySlug": "faq-category-pricing",
+        "order": 5,
+        "isVisible": true
+      },
+      {
+        "question": "What should I do if my payment failed / card was declined?",
+        "answer": "Failed payments are usually caused by your bank/card security rules (declines or blocked payments), not the PineGen AI app itself. \n\nTry these fixes in order:\n1. Check for bank verification (3D Secure / OTP / banking app approval) - Sometimes the bank requires an extra confirmation step before the payment can complete.\n\n2. Try again in an Incognito/Private window (or a different browser)\n\n3. Disable ad blockers / privacy extensions temporarily (some block checkout steps)\n\n4. Turn off VPN and retry (sudden location changes can trigger blocks)\n\n5. Make sure the card can do online + international payments (common issue for some banks)\n\n6. Try a different payment method (PineGen AI supports Card / Crypto as payment methods).\n\n7. If it still fails: contact your bank and ask why the transaction is being declined/blocked (they can see the exact reason).\n\n8. Contact our customer support to arrange another payment method.",
+        "categorySlug": "faq-category-pricing",
+        "order": 6,
+        "isVisible": true
+      },
+      {
+        "question": "Are there any setup fees or hidden charges?",
+        "answer": "No. There are no setup fees, and the pricing is shown clearly by plan. You only pay for the plan you choose.",
+        "categorySlug": "faq-category-pricing",
+        "order": 7,
+        "isVisible": true
+      },
+      {
+        "question": "What payment methods are accepted?",
+        "answer": "You can pay using major debit and credit cards, digital wallets, bank transfer, and crypto. Payment options include Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay, Cash App Pay, Link, UnionPay, and Bitcoin.",
+        "categorySlug": "faq-category-pricing",
+        "order": 8,
+        "isVisible": true
+      },
+      {
+        "question": "How do credits work in PineGen AI?",
+        "answer": "Credits are your monthly usage units. PineGen AI currently offers 5 credits on Basic, 50 on Pro, and 200 on Business. Pro and Business also support extra credit purchases if you need more.",
+        "categorySlug": "faq-category-pricing",
+        "order": 9,
+        "isVisible": true
+      },
+      {
+        "question": "Are there usage limits on my plan?",
+        "answer": "Yes. Your plan limits depend on the number of monthly credits, the number of conversation threads, and which features are included. For example, the pricing page shows 1 thread on Basic, 5 on Pro, and 20 on Business.",
+        "categorySlug": "faq-category-pricing",
+        "order": 10,
+        "isVisible": true
+      },
+      {
+        "question": "What happens when I run out of credits?",
+        "answer": "Once you use all of your included credits, you will need more credits to keep using the service normally. PineGen AI gives feature to buy extra credits for Pro and Business, and upgrading to a higher plan gives you a larger credit limit. ",
+        "categorySlug": "faq-category-pricing",
+        "order": 11,
+        "isVisible": true
+      },
+      {
+        "question": "Can I upgrade my plan later?",
+        "answer": "Yes. PineGen AI has Basic, Pro, and Business plans, so you can move to a higher plan when you need more credits, more chat threads, or access to additional features. ",
+        "categorySlug": "faq-category-pricing",
+        "order": 12,
+        "isVisible": true
+      },
+      {
+        "question": "Where can I see my current plan or billing details?",
+        "answer": "After logging in to the app, click the profile icon on left bottom corner and go to Settings. Then select Subscription to view your current plan and billing-related details. ",
+        "categorySlug": "faq-category-pricing",
+        "order": 13,
+        "isVisible": true
+      },
+      {
+        "question": "What happens to my data if I delete my account?",
+        "answer": "If you delete your account, it will be removed permanently and cannot be recovered.",
+        "categorySlug": "faq-category-pricing",
+        "order": 14,
+        "isVisible": true
+      },
+      {
+        "question": "Is my Pine Script strategy prompt and generated code private?",
+        "answer": "Yes. Your Pine Script strategy prompt and generated Pine Script code are treated as private and is not shared with any third parties. PineGen AI only uses your prompts and outputs to generate your PineScript AI code.",
+        "categorySlug": "faq-category-privacy-and-policy",
+        "order": 1,
+        "isVisible": true
+      },
+      {
+        "question": "When I delete my chat history / projects, will they be deleted permanently?",
+        "answer": "Yes, once you delete your PineGen AI chat history or projects, they’re permanently removed and cannot be recovered.",
+        "categorySlug": "faq-category-privacy-and-policy",
+        "order": 2,
+        "isVisible": true
+      },
+      {
+        "question": "How secure is my data and script history?",
+        "answer": "PineGen AI uses standard security practices to protect PineScript AI user data.",
+        "categorySlug": "faq-category-privacy-and-policy",
+        "order": 3,
+        "isVisible": true
+      },
+      {
+        "question": "Do you store my TradingView login details?",
+        "answer": "No. PineGen AI does not ask for or store TradingView login credentials.\nPineGen AI generates Pine Script code through AI, but you publish/manage scripts inside TradingView using your own TradingView account.\n",
+        "categorySlug": "faq-category-privacy-and-policy",
+        "order": 4,
+        "isVisible": true
+      },
+      {
+        "question": "What personal data do you collect?",
+        "answer": "PineGen AI typically collects account info like email, usage data like feature usage and credit usage amount, support data like messages you send to support chat.",
+        "categorySlug": "faq-category-privacy-and-policy",
+        "order": 5,
+        "isVisible": true
+      },
+      {
+        "question": "What happens to my data when I cancel my subscription?",
+        "answer": "After cancellation your account may revert to the free tier (if available), your Pine Script AI project history will remain until you delete them.",
+        "categorySlug": "faq-category-privacy-and-policy",
+        "order": 6,
+        "isVisible": true
+      },
+      {
+        "question": "Can I delete my account?",
+        "answer": "Yes, you can delete your PineGen AI account anytime, and once deleted it can’t be recovered.",
+        "categorySlug": "faq-category-privacy-and-policy",
+        "order": 7,
+        "isVisible": true
+      },
+      {
+        "question": "How safe are payments for PineGen AI plans? ",
+        "answer": "Payments are securely processed by Stripe, and PineGen AI does not store your card details, your payment information is handled directly by Stripe using industry-standard encryption and security.",
+        "categorySlug": "faq-category-privacy-and-policy",
+        "order": 8,
+        "isVisible": true
+      },
+      {
+        "question": "Does PineGen AI share my data with third parties?",
+        "answer": "No. Your prompts and generated code are treated as private and are not shared with third parties. Your information is only used to support your experience with the platform and its core features. ",
+        "categorySlug": "faq-category-privacy-and-policy",
+        "order": 9,
+        "isVisible": true
+      }
+    ]
+  }
+}
