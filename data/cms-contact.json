@@ -1,0 +1,556 @@
+{
+  "generatedAt": "2026-08-05T06:48:17.925Z",
+  "source": "Supabase cms_pages (env_key=prod, page_key=contact)",
+  "locales": [
+    "au",
+    "en",
+    "sg",
+    "uk",
+    "us"
+  ],
+  "data": {
+    "au": {
+      "pageKey": "contact",
+      "locale": "au",
+      "revision": 5,
+      "updatedAt": "2026-07-15T11:59:11.55+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "faqItems": [
+          {
+            "order": 0,
+            "answer": "You can contact PineGen AI using the contact form on this page, by sending an email, or by booking a meeting.",
+            "question": "How do I contact PineGen AI?",
+            "isVisible": true
+          },
+          {
+            "order": 1,
+            "answer": "You can contact us about anything related to PineGen AI, Pine Script strategy generation, prompt improvement, Pine Script v6 errors, TradingView compatibility, technical issues, account access, billing, subscriptions, and general product questions.",
+            "question": "What kind of issues can I contact PineGen AI about?",
+            "isVisible": true
+          },
+          {
+            "order": 2,
+            "answer": "Yes. If you need help creating a Pine Script strategy, improving your prompt, understanding your generated output, or getting better results from PineGen AI as your Pine Script AI generator, our team can assist. This includes strategies for AUD/USD, ASX 200, crypto, Gold, and any other instrument available on TradingView.",
+            "question": "Can I get help with Pine Script AI generation?",
+            "isVisible": true
+          },
+          {
+            "order": 3,
+            "answer": "Schedule a meeting when your request needs a full real-time discussion such as a business enquiry or a detailed Pine Script strategy conversation. For standard support questions about PineGen AI, the contact form, support chat or email is usually faster.",
+            "question": "When should I schedule a meeting instead of sending a message?",
+            "isVisible": true
+          },
+          {
+            "order": 4,
+            "answer": "Include a short explanation of what you need help with, what you were trying to do, and what happened. For Pine Script or technical issues, it also helps to include your prompt, the generated script, any error message.",
+            "question": "What should I include in my message?",
+            "isVisible": true
+          },
+          {
+            "order": 5,
+            "answer": "Yes. If you have questions before getting started about how PineGen AI works as a Pine Script AI generator, whether it supports your markets or trading style, how it compares to other Pine Script tools, or what the free plan includes feel free to reach out.",
+            "question": "Can I contact PineGen AI before signing up?",
+            "isVisible": true
+          },
+          {
+            "order": 6,
+            "answer": "Yes. You can use this page to send feedback, feature suggestions, or ideas based on your experience using PineGen AI. We value input from traders using the platform in real conditions and use it directly to improve the product over time.",
+            "question": "Is this the right place to send product feedback?",
+            "isVisible": true
+          },
+          {
+            "order": 7,
+            "answer": "That is fine. Just describe it in the simplest way you can, tell us what you were trying to do and what seems wrong. We will do our best to help from there.",
+            "question": "What if I am not sure how to explain my issue?",
+            "isVisible": true
+          }
+        ],
+        "faqTitle": "Frequently Asked Questions",
+        "heroTitle": "Contact Us",
+        "metaTitle": "Contact PineGen AI | Help TradingView Pine Script Generation",
+        "helpTopics": [
+          {
+            "order": 0,
+            "answer": "If you are unsure how to turn your trading idea into a clear Pine Script request, you can reach out and we will help you get started. Even a rough description of your strategy goal your entry logic, exit conditions, or risk rules is enough for us to point you in the right direction.",
+            "question": "Pine Script Strategy Generation",
+            "isVisible": true
+          },
+          {
+            "order": 1,
+            "answer": "A better prompt leads to better Pine Script output. If you are unsure how much detail to include, how to describe your entry and exit rules clearly, or why your generated code is not matching your original idea, we can help you improve your approach.",
+            "question": "Prompt Improvement",
+            "isVisible": true
+          },
+          {
+            "order": 2,
+            "answer": "Technical support is not only for major errors. If something feels unclear, inconsistent, or not quite right while using the platform, a script that will not compile, a Pine Script preview that is not loading, or a feature behaving unexpectedly, you can contact us.\n\nSharing a short explanation of the issue along with any relevant details makes troubleshooting faster. You do not need to understand the cause before reaching out. Just tell us what happened and we will investigate.",
+            "question": "Technical Issues",
+            "isVisible": true
+          },
+          {
+            "order": 3,
+            "answer": "If you are unsure about your current plan, having trouble accessing your PineGen AI account, or need help with a payment-related concern you can use this page to reach out. A simple explanation of the problem is enough to get started.",
+            "question": "Billing and Account Access",
+            "isVisible": true
+          },
+          {
+            "order": 4,
+            "answer": "If you think you have found a bug, the more detail you can share, the faster we can look into it. Let us know where it happened, what you were doing at the time, what you expected to happen, and what actually occurred.",
+            "question": "Reporting a Bug",
+            "isVisible": true
+          },
+          {
+            "order": 5,
+            "answer": "For technical issues, browser and device details can help us narrow down the problem more quickly. If possible, include the browser you were using, your device type, and your operating system. This is particularly helpful for display issues, loading problems, or anything that may be environment-specific.",
+            "question": "Browser or Device Details for Troubleshooting",
+            "isVisible": true
+          },
+          {
+            "order": 6,
+            "answer": "If your payment did not go through, was declined, or your account access did not update after a successful transaction you can contact us through this page. It helps to mention what happened, whether you saw an error message, and whether the issue is related to a card decline, payment confirmation, or your plan not reflecting after payment.",
+            "question": "Payment Issue Troubleshooting",
+            "isVisible": true
+          },
+          {
+            "order": 7,
+            "answer": "If you want to understand how a specific feature works, how PineGen AI compares to other Pine Script tools, or how it fits into your existing TradingView workflow this is the right place to ask.\n\nWhether you are exploring PineGen AI for the first time or trying to use it more effectively as your main Pine Script AI generator, our team is happy to walk you through how things work.",
+            "question": "Product Questions",
+            "isVisible": true
+          },
+          {
+            "order": 8,
+            "answer": "Feedback does not have to come in the form of a problem. If something could be clearer, more useful, or easier to use or if you have a suggestion for a feature that would make Pine Script generation more useful for your trading style we would love to hear it.",
+            "question": "Feedback and Suggestions",
+            "isVisible": true
+          }
+        ],
+        "feedbackBody": "The Contact Us page is not only for problems or support requests. It is also the right place to share ideas that could help improve PineGen AI.\n\nIf you have a suggestion for a new feature, a better workflow, or feedback based on your experience building Pine Script strategies on TradingView we want to hear it. Real feedback from active traders shapes how the platform evolves, and your input genuinely matters.",
+        "heroSubtitle": "Get in touch for Pine Script support, plan questions, or to see how PineGen AI fits your TradingView workflow.",
+        "contactOptions": [],
+        "hereToHelpBody": "Our goal is to make PineGen AI easier to use, easier to understand, and more genuinely useful for every trader. Whether you are contacting us with a Pine Script support issue, a question about TradingView strategy generation, a billing concern, we want the process to feel simple and straightforward.",
+        "metaDescription": "Need help with Pine Script AI? Contact PineGen AI. Support for Australian Pine Script users. Questions on features, pricing & your account answered fast.",
+        "beforeContactBody": "You do not need coding experience or prior Pine Script knowledge to contact us. PineGen AI is built for traders at every level from those generating their first TradingView indicator using a plain-English prompt, to experienced developers refactoring complex Pine Script v6 strategies.\n\nIf you are just getting started and want to understand how PineGen AI works, whether it suits your trading workflow, or how to get better results from your first few prompts our team is happy to help. Even if you are not fully sure how to describe your question, just send us a message and we will guide you from there.",
+        "beforeContactTitle": "New to Pine Script AI? You Can Still Reach Out",
+        "messageDetailsBody": "",
+        "stillNeedHelpTitle": "Still need help?",
+        "contactOptionsTitle": "",
+        "messageDetailsItems": [],
+        "messageDetailsTitle": "",
+        "helpTopicsDescription": "You can contact PineGen AI for support across a wide range of topics.",
+        "messageDetailsListTitle": "",
+        "stillNeedHelpButtonLink": "/help-center/support",
+        "stillNeedHelpButtonLabel": "Send Message",
+        "stillNeedHelpDescription": "Send us a message and our team will get back to you as soon as possible.",
+        "contactOptionsDescription": "If you are not sure which option is best, this quick guide can help.\n\nUse the contact form if you want to send a new support request, ask a general question, or share feedback through the website.\nUse email if you prefer direct communication from your inbox or if you are already in an ongoing conversation and want to continue it.\nUse a meeting if your request is more detailed and would be easier to discuss in real time, especially for in-depth conversations."
+      }
+    },
+    "en": {
+      "pageKey": "contact",
+      "locale": "en",
+      "revision": 3,
+      "updatedAt": "2026-07-15T11:58:50.665+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "faqItems": [
+          {
+            "order": 0,
+            "answer": "Use the contact form on this page, email info@pinegen.ai, or schedule a meeting. You can also reach us through in-app chat for faster help.",
+            "question": "How can I contact PineGen AI?",
+            "isVisible": true
+          },
+          {
+            "order": 1,
+            "answer": "In-app chat and the contact form are usually the quickest options. Include your account email and a clear description of the issue.",
+            "question": "What is the fastest way to get support?",
+            "isVisible": true
+          },
+          {
+            "order": 2,
+            "answer": "Use the form for product, billing, and technical questions. It creates a trackable request our team can respond to by email.",
+            "question": "When should I use the contact form?",
+            "isVisible": true
+          },
+          {
+            "order": 3,
+            "answer": "Email info@pinegen.ai when you need to send files, verification details, or continue an existing conversation.",
+            "question": "When should I email PineGen AI instead?",
+            "isVisible": true
+          },
+          {
+            "order": 4,
+            "answer": "Schedule a call for demos, onboarding, or in-depth technical discussions with our team.",
+            "question": "When should I schedule a meeting?",
+            "isVisible": true
+          }
+        ],
+        "faqTitle": "Frequently Asked Questions",
+        "heroTitle": "Contact Us",
+        "metaTitle": "PineGen AI | Contact Us",
+        "heroSubtitle": "Having an issue with PineGen AI? Chat with us 24/7 and we'll help you resolve it.",
+        "metaDescription": "Having an issue with PineGen AI? Chat with us 24/7 and we'll help you resolve it.",
+        "stillNeedHelpTitle": "Still need help?",
+        "stillNeedHelpButtonLink": "/help-center/support",
+        "stillNeedHelpButtonLabel": "Send Message",
+        "stillNeedHelpDescription": "Send us a message and our team will be happy to assist you."
+      }
+    },
+    "sg": {
+      "pageKey": "contact",
+      "locale": "sg",
+      "revision": 5,
+      "updatedAt": "2026-07-15T12:00:21.378+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "faqItems": [
+          {
+            "order": 0,
+            "answer": "Through the contact form, by email, or by booking a meeting. For most support questions, the contact form or email is the best place to start. For longer discussions, such as a business inquiry or product demonstration, a meeting may be more useful.",
+            "question": "How can I contact PineGen AI?",
+            "isVisible": true
+          },
+          {
+            "order": 1,
+            "answer": "Anything related to PineGen AI, including Pine Script AI generation, TradingView strategy creation, prompt improvement, technical issues, billing, subscriptions, account access, product feedback, and general platform questions.",
+            "question": "What can I ask support about?",
+            "isVisible": true
+          },
+          {
+            "order": 2,
+            "answer": "Yes. We can help you create a TradingView strategy, improve your prompt, understand your generated output, or turn a trading idea into Pine Script.",
+            "question": "Can I get help with Pine Script strategy generation?",
+            "isVisible": true
+          },
+          {
+            "order": 3,
+            "answer": "Yes. Explain what happened and, where possible, include what you were trying to do, the page or feature involved, any error message, and a screenshot.",
+            "question": "Can I report a technical issue?",
+            "isVisible": true
+          },
+          {
+            "order": 4,
+            "answer": "Yes. We can help with billing, payments (in SGD), subscriptions, credits, plan access, and login issues. Please do not include passwords, full card details, or other sensitive information.",
+            "question": "Can I contact you about billing or login problems?",
+            "isVisible": true
+          },
+          {
+            "order": 5,
+            "answer": "When your request needs a deeper discussion, such as a partnership, business inquiry, product demo, or team use case. Meetings can be scheduled within Singapore business hours.",
+            "question": "When should I book a meeting instead of emailing?",
+            "isVisible": true
+          },
+          {
+            "order": 6,
+            "answer": "A short explanation of what you need help with, what you were trying to do, and what happened. For generation issues, it also helps to include your prompt, script, expected result, error message, or a screenshot.",
+            "question": "What should I include in my support message?",
+            "isVisible": true
+          },
+          {
+            "order": 7,
+            "answer": "Yes. Reach out if you want to understand how PineGen AI works or whether it suits your TradingView strategy needs.",
+            "question": "Can I contact you before signing up?",
+            "isVisible": true
+          },
+          {
+            "order": 8,
+            "answer": "That is fine. Describe it as simply as you can: what you were trying to do, what seems wrong, and what kind of help you need. We will do our best to guide you.",
+            "question": "What if I do not know how to explain my issue?",
+            "isVisible": true
+          }
+        ],
+        "faqTitle": "Frequently Asked Questions",
+        "heroTitle": "Contact PineGen AI Support",
+        "metaTitle": "Contact PineGen AI | TradingView Pine Script Support",
+        "helpTopics": [
+          {
+            "order": 0,
+            "answer": "Reach out if you are unsure how to turn your trading idea into a clear Pine Script request. Even a simple explanation of your goal helps us understand what guidance you need.\n\nIf your first result does not fully match your idea, we can help you understand what to improve next. This may include making your entry rules clearer, adjusting exit logic, improving filters, or describing your risk settings more precisely. PineGen AI is designed to help you create Pine Script with AI, but the quality of the result often depends on how clearly the idea is described. If you are unsure how to explain yours, we can point you in the right direction.",
+            "question": "Pine Script Strategy Generation",
+            "isVisible": true
+          },
+          {
+            "order": 1,
+            "answer": "A better prompt often leads to a better result. If you are unsure how much detail to include, how to describe your entry and exit rules, or how to make your request clearer, you can reach out for support.\n\nThis is especially helpful if you want your output to feel more accurate, more structured, or closer to your original idea. You may also contact us to learn how to write a stronger prompt for a Pine Script code generator, or how to describe a TradingView strategy in plain English. For beginners, this can make Pine Script generation feel less technical. For experienced traders, it can produce cleaner strategy logic with fewer unclear instructions.",
+            "question": "Prompt Improvement",
+            "isVisible": true
+          },
+          {
+            "order": 2,
+            "answer": "Technical support is not only for major problems. You can also contact us if something feels unclear, inconsistent, or not quite right while using PineGen AI.\n\nThis may include issues with the app, your account, generated Pine Script code, the backtesting preview, chat threads, prompt history, or the TradingView live preview chart. A short explanation of the issue, with any useful details, makes troubleshooting easier. Where possible, tell us what you were trying to do, what happened, and whether the issue appeared after generating, refining, explaining, or testing a strategy.",
+            "question": "Technical Issues",
+            "isVisible": true
+          },
+          {
+            "order": 3,
+            "answer": "If you are unsure about your plan, having trouble accessing your account, or need help with a payment-related concern, you can reach out here. You do not need to know the exact cause before contacting us; a simple explanation is enough to get started.\n\nWe can help with questions about your plan, subscription, credits, payment status, account access, login issues, or plan-related features. Pricing and payments are handled in Singapore Dollars (SGD), so any billing questions can be addressed in local terms.",
+            "question": "Billing and Account Access",
+            "isVisible": true
+          },
+          {
+            "order": 4,
+            "answer": "If you think you have found a bug, please tell us where it happened, what action you were taking, what you expected to happen, and what actually happened instead. It also helps to include the page name, any error message, and a screenshot if available.\n\nFor example, if the issue occurred while using the Pine Script editor, generating strategy code, checking the backtesting summary, or reviewing a code explanation, mention that in your message. Clear details make it much easier for us to review.",
+            "question": "Reporting a Bug",
+            "isVisible": true
+          },
+          {
+            "order": 5,
+            "answer": "For technical issues, browser and device details can make a problem easier to understand. Where possible, include the browser, device type, and operating system you were using. This is especially helpful if the issue looks visual, loads slowly, appears only on one device, or affects how a feature displays. You do not need to include technical information you do not know.",
+            "question": "Browser or device details.",
+            "isVisible": true
+          },
+          {
+            "order": 6,
+            "answer": "If your payment did not go through, was declined, or your access did not update as expected, contact us through this page. It helps to mention what happened, whether you saw an error, and whether the issue relates to payment confirmation, a card decline, subscription renewal, or account access after payment. Please do not include full card details, passwords, or highly sensitive payment information in your message; share only what is needed to explain the issue.",
+            "question": "Payment issue troubleshooting.",
+            "isVisible": true
+          },
+          {
+            "order": 7,
+            "answer": "This page is also useful if you want to understand how specific features work or how the platform fits your strategy-building process. Whether you are exploring PineGen AI for the first time or trying to use it more effectively, you are welcome to ask.\n\nYou may have questions about AI Pine Script generation, compiler-validated Pine Script, Pine Script v6, backtesting summaries, code explanation, debugging support, chat threads, credits, Prompt Builder, or how to create TradingView-ready Pine Script from a trading idea. If something on the platform feels unclear, this is a good place to ask.",
+            "question": "Product Questions",
+            "isVisible": true
+          },
+          {
+            "order": 8,
+            "answer": "Feedback can take many forms, from small ideas to larger suggestions about the overall experience. If something could be clearer, more useful, or easier to use, we would be glad to hear about it. Your input helps us understand what users need more of and what could be improved over time.\n\nIf you have ideas for better strategy generation, clearer explanations, more useful backtesting support, or smoother account features, please share them here.",
+            "question": "Feedback and Suggestions",
+            "isVisible": true
+          }
+        ],
+        "heroSubtitle": "Need help with TradingView strategy code or account questions? Reach us at any time. We aim to help you resolve your issue quickly and clearly.",
+        "contactOptions": [
+          {
+            "label": "Use the contact form",
+            "order": 0,
+            "isVisible": true,
+            "description": "to send a new support request, ask a general question, report an issue, or share feedback through the website."
+          },
+          {
+            "label": "Use email",
+            "order": 1,
+            "isVisible": true,
+            "description": "if you prefer direct communication from your inbox, need to share more detail, or are continuing an ongoing conversation."
+          },
+          {
+            "label": "Use a meeting",
+            "order": 2,
+            "isVisible": true,
+            "description": "if your request is more detailed and would be easier to discuss in real time, especially for business inquiries, team use cases, or product demonstrations. For most users, the contact form is the easiest place to start."
+          }
+        ],
+        "hereToHelpBody": "Our goal is to make PineGen AI easier to use and more helpful for every trader in Singapore and beyond. Whether you are contacting us with a support issue, a general question, a billing concern, or a business inquiry, we want the process to feel simple and clear.",
+        "metaDescription": "Contact PineGen AI for help with Pine Script on TradingView. Email us or book a 1:1 call - 24/7 chat support for traders in Singapore and beyond.",
+        "stillNeedHelpTitle": "Still need help?",
+        "helpTopicsDescription": "You can contact us for support across a wide range of topics, including Pine Script strategy generation, prompt improvement, technical support, billing, account access, and product feedback.",
+        "stillNeedHelpButtonLink": "/help-center/support",
+        "stillNeedHelpButtonLabel": "Send Message",
+        "stillNeedHelpDescription": "Send us a message through the contact form or email, or book a meeting, and our team will be happy to assist you."
+      }
+    },
+    "uk": {
+      "pageKey": "contact",
+      "locale": "uk",
+      "revision": 5,
+      "updatedAt": "2026-07-15T11:59:04.717+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "faqItems": [
+          {
+            "order": 0,
+            "answer": "You can contact Pinegen AI by using the contact form on this page, sending us an email, or booking a meeting. For most questions, the contact form or email is the best option. If your request needs a longer discussion, a meeting may be better.",
+            "question": "How do I contact Pinegen AI?",
+            "isVisible": true
+          },
+          {
+            "order": 1,
+            "answer": "You can contact us about anything related to Pinegen AI, including Pine Script strategy generation, prompt improvement, technical problems, account access, billing, subscriptions, product questions, and general support.",
+            "question": "What kind of issues can I contact Pinegen AI about?",
+            "isVisible": true
+          },
+          {
+            "order": 2,
+            "answer": "Yes. You can contact us if you need help creating a strategy, improving your prompt, understanding your output, or getting better results from Pinegen AI.\nThis can include help with entry rules, exit rules, stop loss logic, take profit logic, TradingView Pine Script structure, and strategy backtesting preparation.",
+            "question": "Can I contact Pinegen AI for help with Pine Script strategy generation?",
+            "isVisible": true
+          },
+          {
+            "order": 3,
+            "answer": "Yes. If something is not working properly, contact us and explain the issue. If possible, include what you were doing, what happened, and any error message or screenshot so we can help more effectively.",
+            "question": "Can I contact Pinegen AI about a technical issue?",
+            "isVisible": true
+          },
+          {
+            "order": 4,
+            "answer": "Yes. You can reach out if you need help with billing, payments, subscriptions, login problems, or account access.\nPlease avoid sending passwords, full card details, or sensitive payment information in your message.",
+            "question": "Can I contact Pinegen AI about billing or account access?",
+            "isVisible": true
+          },
+          {
+            "order": 5,
+            "answer": "Schedule a meeting when your request needs a full discussion, such as a business enquiry, collaboration, partnership, or a more detailed conversation. For normal support questions, email or the contact form is usually the faster option.",
+            "question": "When should I schedule a meeting instead of sending an email?",
+            "isVisible": true
+          },
+          {
+            "order": 6,
+            "answer": "Use the contact form when you want to quickly send us a new message through the website. Use email if you prefer contacting us directly from your inbox or if you are continuing an existing conversation.",
+            "question": "When should I use the contact form instead of email?",
+            "isVisible": true
+          },
+          {
+            "order": 7,
+            "answer": "Include a short explanation of what you need help with, what you were trying to do, and what happened. If your issue is technical, it also helps to include your prompt, script, error message, browser details, or screenshot.",
+            "question": "What should I include in my message?",
+            "isVisible": true
+          },
+          {
+            "order": 8,
+            "answer": "Yes. If you have questions before using Pinegen AI, feel free to contact us. We are happy to help you understand how it works and whether it is the right fit for your needs.",
+            "question": "Can I contact Pinegen AI before getting started?",
+            "isVisible": true
+          },
+          {
+            "order": 9,
+            "answer": "Yes. You can use this page to send feedback, suggestions, or ideas for improving Pinegen AI. We value user feedback and use it to improve the platform.",
+            "question": "Is this the right place to send product feedback?",
+            "isVisible": true
+          },
+          {
+            "order": 10,
+            "answer": "That is okay. Just explain it in the simplest way you can. Tell us what you were trying to do, what seems wrong, and what kind of help you need.\nIf your question is about a Pine Script result, include the prompt you used and describe what you expected the output to do.",
+            "question": "What if I am not sure how to explain my issue?",
+            "isVisible": true
+          },
+          {
+            "order": 11,
+            "answer": "Pinegen AI can help you understand and improve Pine Script strategy code generated through the platform. If you are trying to fix Pine Script code, explain the error, share the relevant script or prompt, and include the TradingView error message if available.",
+            "question": "Can Pinegen AI help me fix Pine Script code?",
+            "isVisible": true
+          },
+          {
+            "order": 12,
+            "answer": "Pinegen AI is designed to help users create, refine, explain, and improve Pine Script strategies for TradingView. If you are looking for a TradingView strategy generator, TradingView Pine Script AI support, or a clearer way to build strategy logic, you can contact us with your questions.",
+            "question": "Is Pinegen AI suitable for TradingView strategy building?",
+            "isVisible": true
+          }
+        ],
+        "faqTitle": "Frequently Asked Questions",
+        "heroTitle": "Contact Us",
+        "metaTitle": "Contact PineGen AI | Get Support",
+        "heroSubtitle": "Having an issue with PineGen AI? we'll help you resolve it",
+        "metaDescription": "Got a question or running into an issue with PineGen AI? Chat with our team, email us or book a meeting — we'll help you get sorted.",
+        "messageDetailsBody": "To help us support you faster, please include a few helpful details in your message. Let us know what you were trying to do, what happened, and what kind of help you need. If your question is related to PineGen AI usage, it also helps to share your prompt, script, or a short explanation of the result you expected. This is especially useful if you are using Pinegen AI as a Pine Script code generator, Pine Script strategy generator, or Pine Script debugger AI.\n\nIf you are reporting a technical issue, please include the exact error message if you have it.",
+        "stillNeedHelpTitle": "Still need help?",
+        "messageDetailsItems": [
+          "What you were trying to do",
+          "What happened",
+          "Your prompt or script",
+          "The result you expected",
+          "Any error message",
+          "A screenshot if available",
+          "Your browser or device type if the issue is technical"
+        ],
+        "helpTopicsDescription": "You can contact PineGen AI for support with a wide range of topics related to the platform. This includes technical issues, billing and account access, reporting a bug, browser or device details for troubleshooting, product questions and feedback & suggestions.",
+        "stillNeedHelpButtonLink": "/help-center/support",
+        "stillNeedHelpButtonLabel": "Send Message",
+        "stillNeedHelpDescription": "Send us a message and our team will be happy to assist you."
+      }
+    },
+    "us": {
+      "pageKey": "contact",
+      "locale": "us",
+      "revision": 9,
+      "updatedAt": "2026-07-15T11:58:57.81+00:00",
+      "updatedBy": "pinegeneditoradmin@pinegen.ai",
+      "payload": {
+        "faqItems": [
+          {
+            "order": 0,
+            "answer": "Use the contact form on this page, email info@pinegen.ai, or schedule a meeting during business hours. U.S. customers can reach our support team 24/7 through the in-app chat as well.",
+            "question": "How can I contact PineGen AI from the United States?",
+            "isVisible": true
+          },
+          {
+            "order": 1,
+            "answer": "For urgent issues, use the in-app chat or the contact form with a clear subject line. Include your account email and a short description so we can help you faster.",
+            "question": "What is the fastest way to get support?",
+            "isVisible": true
+          },
+          {
+            "order": 2,
+            "answer": "Use the contact form for product questions, billing help, feature requests, or anything that needs a written record. Attach details about your issue and we will reply by email.",
+            "question": "When should I use the contact form?",
+            "isVisible": true
+          },
+          {
+            "order": 3,
+            "answer": "Email info@pinegen.ai when you need to share attachments, account verification details, or follow up on an existing ticket outside the contact form.",
+            "question": "When should I email PineGen AI instead?",
+            "isVisible": true
+          },
+          {
+            "order": 4,
+            "answer": "Book a meeting for demos, onboarding walkthroughs, team training, or complex technical discussions that are easier to resolve live.",
+            "question": "When should I schedule a meeting?",
+            "isVisible": true
+          }
+        ],
+        "faqTitle": "Frequently Asked Questions",
+        "heroTitle": "Contact Us",
+        "metaTitle": "Have Questions on Pine Script AI? Contact PineGen AI",
+        "helpTopics": [
+          {
+            "order": 0,
+            "answer": "Technical support is not only for major problems. You can also contact us if something feels unclear, inconsistent, or not quite right while using the platform.\n\nThis may include issues with loading pages, generating outputs, viewing results, copying code, accessing your account, or using specific features. Sharing a short explanation of the issue, along with any useful details, can help make troubleshooting easier and more effective.\n\nIf possible, tell us what page you were on, what action you were taking, what happened, and whether the problem happened once or repeatedly.",
+            "question": "Technical Issues",
+            "isVisible": true
+          },
+          {
+            "order": 1,
+            "answer": "If you are unsure about your plan, having trouble accessing your account, or need help with a payment-related concern, you can still use this page to reach out.\n\nYou do not need to know the exact cause of the issue before contacting us. A simple explanation of the problem is enough to get started.",
+            "question": "Billing and Account Access",
+            "isVisible": true
+          },
+          {
+            "order": 2,
+            "answer": "If you think you have found a bug, please tell us where it happened, what action you were taking, what you expected to happen, and what actually happened instead. It also helps to include the page name, any error message, and a screenshot if one is available.",
+            "question": "Reporting a Bug",
+            "isVisible": true
+          },
+          {
+            "order": 3,
+            "answer": "For technical issues, browser or device details can sometimes make the problem easier to understand. If possible, include the browser you were using, your device type, and your operating system along with your message.",
+            "question": "Browser or Device Details for Troubleshooting",
+            "isVisible": true
+          },
+          {
+            "order": 4,
+            "answer": "If your payment did not go through, was declined, or your access did not update as expected, you can still contact us through this page. It helps to mention what happened, whether you saw an error, and whether the issue is related to payment confirmation, card decline, or account access after payment.\n\nIt helps to mention what happened, whether you saw an error, and whether the issue is related to payment confirmation, card decline, subscription access, account login, or access after payment. Please do not send full card numbers or sensitive payment information through the contact form.",
+            "question": "Payment Issue Troubleshooting",
+            "isVisible": true
+          },
+          {
+            "order": 5,
+            "answer": "Contact us if you want to understand how specific features work or how PineGen AI fits into your workflow. Whether you are exploring the platform for the first time or trying to use it more effectively, you can contact us with your questions.\n\nIf something on the platform feels unclear, this page is a good place to ask.",
+            "question": "Product Questions",
+            "isVisible": true
+          },
+          {
+            "order": 6,
+            "answer": "Feedback can come in many forms, from small ideas to bigger suggestions about the overall experience. If something could be clearer, more useful, or easier to use, we would be glad to hear about it.\n\nYour input can help us understand what users need more of and what could be improved over time.",
+            "question": "Feedback and Suggestions",
+            "isVisible": true
+          }
+        ],
+        "heroSubtitle": "Having an issue with PineGen AI? Chat with us 24/7 and we'll help you resolve it.",
+        "metaDescription": "Have questions about PineGen AI? Contact our team via email or meeting. We're here to help with technical issues, billing, and feature inquiries.",
+        "beforeContactBody": "Before sending your message, we recommend checking the [FAQ](https://www.pinegen.ai/us/frequently-asked-questions) and [Manual](https://www.pinegen.ai/us/user-manual) first. These resources can help answer common questions, explain how PineGen AI works, and guide you through basic platform usage. In many cases, they may already provide the information you need, which can save time and help you move forward more quickly.\n\nThe [FAQ](https://www.pinegen.ai/us/frequently-asked-questions) is useful for quick answers about general topics such as account access, billing, support options, and how to get help with Pine Script strategy generation. The [Manual](https://www.pinegen.ai/us/user-manual) is a better place to look if you want more detailed guidance on how to use PineGen AI, understand platform features, and improve your overall workflow.\n\nYou may also find it helpful to explore the [Resources page](https://www.pinegen.ai/resources) and our [YouTube channel](https://www.youtube.com/@pinegenai). These include useful content such as case studies, user guides, Pine Script strategies, blog articles, and videos that can help you learn more and solve simpler questions on your own.\n\nIf you still need help after checking these resources, feel free to contact us. Whether your question is technical, account-related, or connected to strategy generation, you can use the options on this page to reach out and get the support you need.",
+        "messageDetailsBody": "To help us support you faster, please include a few helpful details in your message. Let us know what you were trying to do, what happened, and what kind of help you need.\n\nIf your question is related to PineGen AI usage, it also helps to share your prompt, script, or a short explanation of the result you expected. \n\nIf you are using PineGen AI to build TradingView strategies, explain the strategy idea clearly. \n\nIf you are reporting a technical issue, please include the exact error message if you have it. A screenshot can also be helpful when it makes the issue easier to understand. You do not need to send a long message, but including the right details can help us guide you more clearly.",
+        "stillNeedHelpTitle": "Still need help?",
+        "stillNeedHelpButtonLink": "/help-center/support",
+        "stillNeedHelpButtonLabel": "Send Message",
+        "stillNeedHelpDescription": "Send us a message and our team will be happy to assist you."
+      }
+    }
+  }
+}
