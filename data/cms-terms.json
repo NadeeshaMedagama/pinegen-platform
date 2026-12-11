@@ -1,0 +1,90 @@
+{
+  "page": "terms",
+  "title": "Terms and Conditions",
+  "lastUpdated": "2026-02-20",
+  "introduction": "## **Welcome to PineGen AI!**\n\nThese Terms and Conditions govern your access to and use of PineGen AI’s website, products, and services, located at https://pinegen.ai.\n\nBy using our website or services, you acknowledge that you have read, understood, and agreed to comply with these Terms. If you do not agree, please discontinue using PineGen AI.\n\nThe following terms apply to this terms and conditions.:\n\n- “User,” “You,” “Client,” or “Your” refers to any person or organization accessing or using our website and services.\n- “Company,” “We,” “Us,” or “Our” refers to PineGen AI, the legal entity providing the platform and associated services.\n- \"Service” refers to the PineGen AI website, platform, applications, and related digital tools.\n- “Parties” means both You and the Company collectively.\n\nAll terms refer to the offer, acceptance, and consideration of payment necessary to undertake the process of assistance to the Client in the most appropriate manner for the express purpose of meeting the Client’s needs in respect of the provision of the Company’s stated services, in accordance with the applicable laws of Sri Lanka. Any use of the above terminology or other words in the singular, plural, capitalization and/or he/she or they, are taken as interchangeable and therefore as referring to the same.\n\nBy accessing or using PineGen AI, You agree to be bound by these Terms and any additional guidelines, policies, or rules that may be posted on the website. Continued use of the Service following changes to these Terms will constitute acceptance of those modifications.\n",
+  "sections": [
+    {
+      "heading": "Intellectual Property Rights",
+      "content": "Unless otherwise stated, PineGen AI and/or its licensors own all intellectual property rights for materials, features, code, and content on this website. All rights are reserved.\nYou may view and use the content for personal or internal business purposes only.\n\nAny unauthorized use of the platform’s intellectual property will result in termination of access and may lead to legal action.\n\n",
+      "order": 1
+    },
+    {
+      "heading": "User Content and Conduct (Rewritten)",
+      "content": "Certain sections of our website may allow users to submit or share content (such as prompts, messages, feedback, comments, or code snippets) (“User Content”).\n\n## **No Public Posting or Sharing**\n\nPineGen AI does not use, post, publish, or share your User Content publicly, including on social media, marketing materials, advertisements, or public webpages, unless you give separate explicit permission.\n\n## **Limited Use for Service Operation Only**\n\nPineGen AI may access and use User Content only as necessary to:\n- provide the code generation and related platform features,\n- maintain and troubleshoot the service,\n- enforce safety, prevent abuse, and comply with legal obligations.\n\n## **User Responsibility**\n\nYou are solely responsible for the User Content you submit. You agree that you will not submit content that is unlawful, harmful, defamatory, obscene, or that promotes illegal or malicious activity.\n\n## **Intellectual Property Assurance**\n\nBy submitting User Content, you represent and warrant that:\n\n- you own the User Content or have the necessary rights to submit it;\n- your User Content does not infringe any third-party rights (including copyright, trademark, or patent).\n\n## **Moderation and Removal**\n\nPineGen AI may monitor User Content and remove or restrict access to any content that violates these Terms and Conditions or applicable laws.",
+      "order": 2
+    },
+    {
+      "heading": "Use License",
+      "content": "We grant You a limited, revocable, non-transferable license to access and use our platform for personal or internal business use. You agree not to:\n\n- Use the Service for any unlawful purpose;\n- Attempt to reverse-engineer or decompile any part of the Service;\n- Interfere with security-related features;\n- Use automation tools (bots, scrapers, or crawlers) to extract data;\n- Upload malicious code or attempt unauthorized access to the website or servers.\n\nViolation of this license will result in immediate suspension or termination of access.\n",
+      "order": 3
+    },
+    {
+      "heading": "Financial / Trading Disclaimer",
+      "content": "The following organizations may link to our website without prior written approval:\n- Government agencies\n- Search engines\n- News organizations\n- Online directory distributors\n- Accredited business directories\n\nThese organizations may link to our homepage, publications, or other information as long as the link:\n(a) is not misleading or deceptive;\n(b) does not falsely imply sponsorship or endorsement by PineGen AI; and\n(c ) fits within the context of the linking site.\n\nUse of PineGen AI’s logo, trademarks, or other brand assets for linking purposes is not permitted without an official trademark or licensing agreement.\n",
+      "order": 4
+    },
+    {
+      "heading": "iFrames and Embeds",
+      "content": "You may not create frames or embeds around our webpages that alter the visual presentation or design of PineGen AI without prior approval.",
+      "order": 5
+    },
+    {
+      "heading": "Third-Party Content and External Links",
+      "content": "Our website may contain links or content provided by third-party sites. PineGen AI does not control and is not responsible for the accuracy, policies, or practices of external websites.\n\nBy using our website, You acknowledge that We are not liable for any damages or losses arising from your use of third-party content or websites linked through PineGen AI.\n",
+      "order": 6
+    },
+    {
+      "heading": "Reservation of Rights",
+      "content": "PineGen AI reserves the right to:\n\n- Request removal of any links to our website at any time;\n- Modify or update these Terms and our linking policy without prior notice;\n- Restrict or terminate user access for violations or misuse of our platform.\n\nContinued use of PineGen AI signifies your agreement to any updated Terms.\n",
+      "order": 7
+    },
+    {
+      "heading": "Removal of Links from Our Website",
+      "content": "If you come across any link on our website that you believe to be inappropriate, offensive, or otherwise objectionable, you may contact us at any time to notify us. While we will review and consider all such requests, we are not obligated to remove the link or to provide an individual response.\n\nWe do not guarantee that all information provided on this website is accurate, complete, or up to date. Furthermore, we make no commitment to ensure continuous website availability or that all materials published will always remain current.\n",
+      "order": 8
+    },
+    {
+      "heading": "Disclaimer of Warranties and Limitation of Liability",
+      "content": "To the fullest extent permitted by applicable law, PineGen AI disclaims all representations, warranties, and conditions related to this website and your use of it. Nothing in this disclaimer shall:\n\n- Limit or exclude our or your liability for death or personal injury;\n- Limit or exclude our or your liability for fraud or fraudulent misrepresentation;\n- Restrict any of our or your liabilities in a manner not permitted under applicable law; or\n- Exclude any of our or your liabilities that cannot legally be excluded.\n\nThe limitations and exclusions of liability described in this section, and elsewhere in this disclaimer, are subject to the provisions above and apply to all forms of liability, including those arising from contract, tort, or breach of statutory duty.\n",
+      "order": 9
+    },
+    {
+      "heading": "Termination",
+      "content": "We may suspend or terminate your access to PineGen AI without notice if you breach these Terms or engage in activity that could harm the platform or other users.\n\nUpon termination, your right to access the Service will cease immediately.\n",
+      "order": 10
+    },
+    {
+      "heading": "Modifications to These Terms",
+      "content": "We reserve the right to amend or update these Terms at any time. Changes will take effect once posted on this page with an updated “Last Updated” date.\n\nYour continued use of PineGen AI after any modifications constitutes acceptance of the revised Terms.\n\nYou acknowledge and agree that any reliance on AI-generated output is at your own risk.\n",
+      "order": 11
+    },
+    {
+      "heading": "Account Security and Responsibility",
+      "content": "You are responsible for maintaining the confidentiality and security of your account credentials and for all activities that occur under your account.\n\nYou agree to notify PineGen AI immediately if you suspect unauthorized access, security breaches, or misuse of your account.\n",
+      "order": 12
+    },
+    {
+      "heading": "Service Availability and Maintenance",
+      "content": "We do not guarantee uninterrupted, timely, secure, or error-free operation of the Service. From time to time, the Service may be unavailable due to maintenance, upgrades, technical issues, or circumstances beyond our control.\n\nWe reserve the right to modify, suspend, or discontinue any part of the Service at any time for operational, security, or business reasons.\n",
+      "order": 13
+    },
+    {
+      "heading": "Fair Use / Abuse Clause",
+      "content": "Excessive usage, automated abuse, scraping, system exploitation, abnormal request volumes, or any behavior that degrades platform performance or interferes with other users’ access may result in rate limiting, suspension, or termination of access, at our sole discretion.\n",
+      "order": 14
+    },
+    {
+      "heading": "Governing Law and Dispute Resolution",
+      "content": "These Terms and Conditions are governed by and construed in accordance with the laws of Sri Lanka.\n\nAny dispute, claim, or controversy arising out of or relating to these Terms, the Service, or your use of PineGen AI shall be subject to the exclusive jurisdiction of the courts of Sri Lanka.\n",
+      "order": 15
+    },
+    {
+      "heading": "Contact Us",
+      "content": "If you have any questions or concerns about these Terms and Conditions, please contact us at:\n<a href=\"info@pinegen.ai\">info@pinegen.ai.</a>",
+      "order": 16
+    }
+  ],
+  "metaTitle": "Terms and Conditions | PineGen AI",
+  "metaDescription": "Terms and Conditions for PineGen AI users."
+}
