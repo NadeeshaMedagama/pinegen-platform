@@ -20,6 +20,7 @@
 
 <p align="center">
   <a href="https://www.pinegen.ai">Website</a> ·
+  <a href="https://pinegen-platform.vercel.app">Live on Vercel</a> ·
   <a href="#getting-started">Getting Started</a> ·
   <a href="#documentation">Documentation</a>
 </p>
@@ -367,6 +368,8 @@ Every public page declares its page template once through `<PageSchema />`. The 
 See the [schema platform guide](lib/schema/README.md) for the architecture, how-to guides and verification commands.
 
 ## CI/CD and Deployment
+
+The production application is available at [https://pinegen-platform.vercel.app](https://pinegen-platform.vercel.app).
 
 GitHub Actions workflows in `.github/workflows` do the following:
 
