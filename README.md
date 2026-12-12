@@ -371,7 +371,7 @@ See the [schema platform guide](lib/schema/README.md) for the architecture, how-
 GitHub Actions workflows in `.github/workflows` do the following:
 
 - **Every pull request and push** to `main` or `develop` runs the CI/CD Pipeline: type check, tests with coverage, the production build, a Docker build of both images and, on pull requests, a dependency review. Its **CI result** check is the one to require in branch protection.
-- **Every push to `main`** deploys production to **Vercel** once the pipeline passes: the app is built on the runner and uploaded with the Vercel CLI, then smoke-tested.
+- **Every push to `main`** deploys production to **Vercel** once the pipeline passes: the app is built on the runner and uploaded with the Vercel CLI, then smoke-tested. This is off until the `VERCEL_AUTO_DEPLOY` repository variable is set to `true`.
 - **Tagging a version** (`v1.2.0`) creates a GitHub release with generated notes and publishes the images to Docker Hub and GitHub Packages.
 - **Security and upkeep**: CodeQL scans, Copilot code review on pull requests, weekly Dependabot updates with auto-merge for minor and patch versions, and a weekly lockfile refresh.
 

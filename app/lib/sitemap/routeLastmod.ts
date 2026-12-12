@@ -5,22 +5,30 @@ import { normalizePath } from "@/lib/urls/normalize";
 import routeLastmodManifest from "./routeLastmodManifest.json";
 
 const memoryCache = new Map<string, Date | undefined>();
-let gitAvailable: boolean | null = null;
+let fullGitHistory: boolean | null = null;
 
-function isGitAvailable(): boolean {
-  if (gitAvailable !== null) return gitAvailable;
+/**
+ * True in a git checkout with full history. A shallow clone (what
+ * actions/checkout makes by default in CI) only has the newest commit, so
+ * `git log` would give every page that commit's date.
+ */
+function hasFullGitHistory(): boolean {
+  if (fullGitHistory !== null) return fullGitHistory;
   try {
     const gitDir = path.join(process.cwd(), ".git");
     if (!fs.existsSync(gitDir)) {
-      gitAvailable = false;
+      fullGitHistory = false;
       return false;
     }
-    execSync("git --version", { stdio: "ignore" });
-    gitAvailable = true;
+    const shallow = execSync("git rev-parse --is-shallow-repository", {
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trim();
+    fullGitHistory = shallow === "false";
   } catch {
-    gitAvailable = false;
+    fullGitHistory = false;
   }
-  return gitAvailable;
+  return fullGitHistory;
 }
 
 function resolvePageFileForRoute(routePath: string): string | null {
@@ -63,9 +71,13 @@ function resolvePageFileForRoute(routePath: string): string | null {
 }
 
 /**
- * Returns the genuine content-updated date for a given public route.
- * Prioritizes git commit history and CMS content updates, falling back to
- * the static build manifest or file modification time.
+ * Returns the date a public route's content last changed, for the sitemap.
+ * 1. routeLastmodManifest.json, written by `npm run sitemap:generate-lastmod`
+ *    from git history and CMS update dates. It is committed, so tests, CI,
+ *    builds and production all give the same dates.
+ * 2. For a route that is not in the manifest yet: the last commit of its
+ *    page file, when the checkout has full git history.
+ * 3. The page file's modification time.
  * Never returns `new Date()` (the sitemap generation time).
  */
 export function getRouteLastModified(routePath: string): Date | undefined {
@@ -74,10 +86,12 @@ export function getRouteLastModified(routePath: string): Date | undefined {
     return memoryCache.get(norm);
   }
 
-  let dateStr: string | null = null;
+  // 1. Committed manifest
+  let dateStr: string | null =
+    (routeLastmodManifest as Record<string, string>)[norm] || null;
 
-  // 1. Try git commit date if git is available
-  if (isGitAvailable()) {
+  // 2. Git commit date of the page file
+  if (!dateStr && hasFullGitHistory()) {
     const file = resolvePageFileForRoute(norm);
     if (file) {
       try {
@@ -89,14 +103,6 @@ export function getRouteLastModified(routePath: string): Date | undefined {
           dateStr = raw;
         }
       } catch {}
-    }
-  }
-
-  // 2. Fall back to static build-time manifest
-  if (!dateStr) {
-    const manifestDate = (routeLastmodManifest as Record<string, string>)[norm];
-    if (manifestDate) {
-      dateStr = manifestDate;
     }
   }
 

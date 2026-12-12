@@ -11,6 +11,38 @@ const root = path.join(__dirname, "..");
 
 process.chdir(root);
 
+function git(command: string): string {
+  try {
+    return execSync(command, {
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trim();
+  } catch {
+    return "";
+  }
+}
+
+if (git("git rev-parse --is-shallow-repository") === "true") {
+  console.error(
+    "This is a shallow clone: git only has the newest commits, so it cannot tell when pages last changed. Run `git fetch --unshallow`, then try again.",
+  );
+  process.exit(1);
+}
+
+/** Date of the newest commit that added ("A") or modified ("M") the file. */
+function lastCommitDate(file: string, diffFilter: "A" | "M"): string | null {
+  return git(`git log -1 --diff-filter=${diffFilter} --format=%cI -- "${file}"`) || null;
+}
+
+function latestDate(...dates: (string | null | undefined)[]): string | null {
+  let best: string | null = null;
+  for (const date of dates) {
+    if (!date || Number.isNaN(new Date(date).getTime())) continue;
+    if (!best || new Date(date).getTime() > new Date(best).getTime()) best = date;
+  }
+  return best;
+}
+
 function resolvePageFile(routePath: string): string | null {
   const norm = normalizePath(routePath);
   const rel = norm === "/" ? "" : norm.replace(/^\//, "");
@@ -90,27 +122,30 @@ const routes = discoverSiteMapRoutesUncached()
   .map((r) => normalizePath(r.path))
   .filter(isPublicSitemapPath);
 
+const outPath = path.join(root, "app", "lib", "sitemap", "routeLastmodManifest.json");
+
+let previousManifest: Record<string, string> = {};
+try {
+  previousManifest = JSON.parse(fs.readFileSync(outPath, "utf8"));
+} catch {}
+
 const manifest: Record<string, string> = {};
 
 for (const route of routes) {
   const file = resolvePageFile(route);
-  let gitDate: string | null = null;
-  if (file) {
-    try {
-      gitDate = execSync(`git log -1 --format=%cI -- "${file}"`, {
-        encoding: "utf8",
-        stdio: ["ignore", "pipe", "ignore"],
-      }).trim();
-    } catch {}
-  }
 
-  const cmsDate = getCmsUpdatedDate(route);
+  // The commit that added a page file is not a content edit: this repository's
+  // history restarted in December 2026, when every file was committed again.
+  // So a date already in the manifest is kept unless a later edit commit or
+  // CMS update is found, and the commit that added the file only dates a new page.
+  let bestDate = latestDate(
+    previousManifest[route],
+    file ? lastCommitDate(file, "M") : null,
+    getCmsUpdatedDate(route),
+  );
 
-  let bestDate = gitDate;
-  if (cmsDate) {
-    if (!bestDate || new Date(cmsDate).getTime() > new Date(bestDate).getTime()) {
-      bestDate = cmsDate;
-    }
+  if (!bestDate && file) {
+    bestDate = lastCommitDate(file, "A");
   }
 
   if (!bestDate && file && fs.existsSync(file)) {
@@ -122,6 +157,5 @@ for (const route of routes) {
   }
 }
 
-const outPath = path.join(root, "app", "lib", "sitemap", "routeLastmodManifest.json");
 fs.writeFileSync(outPath, JSON.stringify(manifest, null, 2) + "\n", "utf8");
 console.log(`Wrote ${Object.keys(manifest).length} route lastmod entries to ${path.relative(root, outPath)}`);

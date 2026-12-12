@@ -3,8 +3,9 @@
 # linux/amd64 and linux/arm64, and pushes them to GitHub Container Registry
 # (ghcr.io), the container registry of GitHub Packages.
 # - Called by release.yml for every release tag.
-# - Can be run by hand: give a release tag (v1.2.0), or leave it empty to push
-#   the selected branch as an "edge" image.
+# - Can be run by hand: give an existing release tag (v1.2.0) to publish it
+#   again, or leave it empty to push the selected branch as an "edge" image.
+#   New versions go through release.yml, which creates the tag first.
 #
 # Uses the built-in GITHUB_TOKEN, so no extra secrets are needed.
 name: Publish to GitHub Packages
@@ -20,7 +21,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: Release tag to publish (for example v1.2.0). Empty = selected branch as "edge".
+        description: Existing release tag to publish again (for example v1.2.0). Empty = selected branch as "edge". For a new version, run Release instead.
         type: string
         required: false
         default: ""
@@ -64,9 +65,16 @@ jobs:
         env:
           OWNER: ${{ github.repository_owner }}
           IMAGE_NAME: ${{ matrix.image }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
           if [[ -n "$VERSION" && ! "$VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]; then
             echo "::error title=Bad version::'$VERSION' is not a release tag like v1.2.0 or v1.2.0-rc.1."
+            exit 1
+          fi
+          # The checkout below needs the tag. Release creates it before calling this workflow.
+          if [[ -n "$VERSION" ]] && ! gh api "repos/$REPO/git/ref/tags/$VERSION" --silent; then
+            echo "::error title=Tag $VERSION not found::There is no tag $VERSION in this repository. To publish a new version, run the Release workflow with $VERSION: it creates the tag and the GitHub release, then publishes the images. To publish the selected branch as \"edge\", leave the version empty."
             exit 1
           fi
           # GHCR image names must be lowercase.
