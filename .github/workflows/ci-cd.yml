@@ -3,7 +3,7 @@
 #   production build, Docker image builds and (PRs) dependency review.
 # - Pushes to main: after type check, tests and build pass, deploy to Vercel
 #   production with deploy-production.yml, once the VERCEL_AUTO_DEPLOY
-#   repository variable is set to true (see docs/CI_CD.md).
+#   repository variable is set to true (see docs/VERCEL_DEPLOYMENT.md).
 # - Release (release.yml) reuses this workflow to verify a tag before publishing.
 name: CI/CD Pipeline
 
@@ -210,7 +210,7 @@ jobs:
     steps:
       - name: Note that production deploys are off
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.VERCEL_AUTO_DEPLOY != 'true'
-        run: echo "::notice title=Production deploy skipped::Deploy production runs on pushes to main once the VERCEL_AUTO_DEPLOY repository variable is true. Add the Vercel secrets first; see docs/CI_CD.md."
+        run: echo "::notice title=Production deploy skipped::Deploy production runs on pushes to main once the VERCEL_AUTO_DEPLOY repository variable is true. Add the Vercel secrets first; see docs/VERCEL_DEPLOYMENT.md."
 
       - name: Fail if any CI job failed
         env:

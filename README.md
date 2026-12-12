@@ -226,7 +226,7 @@ Variables prefixed with `NEXT_PUBLIC_` are embedded in the client bundle at buil
 
 Point these values at your environment before you start the application. The file is publicly served, so it must contain **only publishable values**, never secret keys.
 
-The committed file is set up for local development against the QA environment. Production deployments replace it with the `RUNTIME_CONFIG_JS` variable of the GitHub `production` environment, and the deployment stops if production would still get QA hosts, Stripe test keys or `localhost` URLs. See [Production runtime config](docs/CI_CD.md#production-runtime-config) in the CI/CD guide.
+The committed file is set up for local development against the QA environment. Production deployments replace it with the `RUNTIME_CONFIG_JS` variable of the GitHub `production` environment, and the deployment stops if production would still get QA hosts, Stripe test keys or `localhost` URLs. See [Production runtime config](docs/VERCEL_DEPLOYMENT.md#production-runtime-config) in the Vercel deployment guide.
 
 ### Running Locally
 
@@ -371,11 +371,11 @@ See the [schema platform guide](lib/schema/README.md) for the architecture, how-
 GitHub Actions workflows in `.github/workflows` do the following:
 
 - **Every pull request and push** to `main` or `develop` runs the CI/CD Pipeline: type check, tests with coverage, the production build, a Docker build of both images and, on pull requests, a dependency review. Its **CI result** check is the one to require in branch protection.
-- **Every push to `main`** deploys production to **Vercel** once the pipeline passes: the app is built on the runner and uploaded with the Vercel CLI, then smoke-tested. This is off until the `VERCEL_AUTO_DEPLOY` repository variable is set to `true`.
+- **Every push to `main`** deploys production to **Vercel** once the pipeline passes: the app is built on the runner and uploaded with the Vercel CLI, then smoke-tested. This is off until the `VERCEL_AUTO_DEPLOY` repository variable is set to `true`; see the [Vercel deployment guide](docs/VERCEL_DEPLOYMENT.md).
 - **Tagging a version** (`v1.2.0`) creates a GitHub release with generated notes and publishes the images to Docker Hub and GitHub Packages.
 - **Security and upkeep**: CodeQL scans, Copilot code review on pull requests, weekly Dependabot updates with auto-merge for minor and patch versions, and a weekly lockfile refresh.
 
-Setup (secrets, variables, Vercel and repository settings), deploying, releasing and troubleshooting are covered in the [CI/CD guide](docs/CI_CD.md).
+Setup (secrets, variables and repository settings), releasing and troubleshooting are covered in the [CI/CD guide](docs/CI_CD.md). Deploying to Vercel, with its setup, is covered in the [Vercel deployment guide](docs/VERCEL_DEPLOYMENT.md).
 
 ## GitHub Action: PineGen Vercel Deploy
 
@@ -441,7 +441,8 @@ Run `vercel link` once in your project to get the organization and project IDs f
 
 | Topic | Document |
 | --- | --- |
-| CI/CD, deployment and releases | [docs/CI_CD.md](docs/CI_CD.md) |
+| CI/CD and releases | [docs/CI_CD.md](docs/CI_CD.md) |
+| Deploying to Vercel | [docs/VERCEL_DEPLOYMENT.md](docs/VERCEL_DEPLOYMENT.md) |
 | Testing guide | [TESTING.md](TESTING.md) |
 | Structured data platform | [lib/schema/README.md](lib/schema/README.md) |
 | Edge geo-routing | [cloudflare-workers/geo-router/README.md](cloudflare-workers/geo-router/README.md) |

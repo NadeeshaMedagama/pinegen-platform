@@ -1,19 +1,16 @@
-# CI/CD, deployment and releases
+# CI/CD and releases
 
-This guide covers the GitHub Actions workflows in `.github/workflows`, the one-time setup they need, and how to deploy and release PineGen AI.
+This guide covers the GitHub Actions workflows in `.github/workflows`, the one-time setup they need, and how to release PineGen AI. Deploying to Vercel has its own guide: [Deploying to Vercel](VERCEL_DEPLOYMENT.md).
 
 - [How it fits together](#how-it-fits-together)
 - [Workflows](#workflows)
 - [One-time setup](#one-time-setup)
-  - [1. Vercel project](#1-vercel-project)
-  - [2. GitHub secrets](#2-github-secrets)
-  - [3. GitHub variables](#3-github-variables)
-  - [4. Environments](#4-environments)
-    - [Production runtime config](#production-runtime-config)
-  - [5. Repository settings](#5-repository-settings)
-  - [6. Docker Hub and GitHub Packages](#6-docker-hub-and-github-packages)
-  - [7. Copilot code review](#7-copilot-code-review)
-  - [8. GitHub Marketplace](#8-github-marketplace)
+  - [1. GitHub secrets](#1-github-secrets)
+  - [2. GitHub variables](#2-github-variables)
+  - [3. Repository settings](#3-repository-settings)
+  - [4. Docker Hub and GitHub Packages](#4-docker-hub-and-github-packages)
+  - [5. Copilot code review](#5-copilot-code-review)
+  - [6. GitHub Marketplace](#6-github-marketplace)
 - [Deploying to Vercel](#deploying-to-vercel)
 - [Releasing a version](#releasing-a-version)
 - [Dependency updates](#dependency-updates)
@@ -38,14 +35,14 @@ tag v1.2.0 ──► Release ──► Verify (the full CI/CD Pipeline)
                       ──► Marketplace action tags (v1, v1.2)
 ```
 
-Production runs on **Vercel**. The workflows build the app on the GitHub runner with the Vercel CLI and upload the result (`vercel build` + `vercel deploy --prebuilt`), so a deployment only happens after CI passes. `vercel.json` switches off Vercel's own Git deployments, so pushes never deploy twice.
+Production runs on **Vercel**. How deployments work, and how to set them up, is in the [Vercel deployment guide](VERCEL_DEPLOYMENT.md).
 
 ## Workflows
 
 | Workflow | File | Runs on | What it does |
 | --- | --- | --- | --- |
 | CI/CD Pipeline | `ci-cd.yml` | Pull requests and pushes to `main` and `develop`, manual | Type check (`npm run lint`), Jest with coverage and the geo worker sync check, production build, Docker build of both images (not pushed), dependency review on pull requests. The **CI result** job sums them up for branch protection. On a push to `main` it then calls Deploy Production, if the `VERCEL_AUTO_DEPLOY` variable is `true`. |
-| Deploy Production | `deploy-production.yml` | Called by the CI/CD Pipeline, manual (production or preview) | Builds and deploys to Vercel with the root action, then smoke-tests the site. |
+| Deploy Production | `deploy-production.yml` | Called by the CI/CD Pipeline, manual (production or preview) | Builds and deploys to Vercel with the root action, then smoke-tests the site. See the [Vercel deployment guide](VERCEL_DEPLOYMENT.md). |
 | Release | `release.yml` | A pushed `v*` tag, manual with a version | Verifies the version with the full pipeline, creates the GitHub release, then calls the three publish workflows. |
 | Publish Images to Docker Hub | `publish-dockerhub.yml` | Called by Release, manual | Builds `pinegen` and `pinegen-cms` for `linux/amd64` and `linux/arm64` and pushes them to Docker Hub, with SBOM and provenance. |
 | Publish to GitHub Packages | `publish-github-packages.yml` | Called by Release, manual | Pushes the same images to `ghcr.io` and adds signed build provenance attestations (public repositories). |
@@ -60,85 +57,35 @@ The root `action.yml` is a composite action, **PineGen Vercel Deploy**, that Dep
 
 ## One-time setup
 
-Do these steps once, in this order. Until a step is done, the workflows that need it stop early with a message that says what is missing, and the other workflows keep working.
+Do these steps once, in this order. Until a step is done, the workflows that need it stop early with a message that says what is missing, and the other workflows keep working. Vercel deployments have their own [one-time setup](VERCEL_DEPLOYMENT.md#one-time-setup).
 
-### 1. Vercel project
+### 1. GitHub secrets
 
-1. Install the Vercel CLI and link the repository to a new or existing project. Run this in the repository root:
-
-   ```bash
-   npm install --global vercel@68
-   vercel login
-   vercel link
-   ```
-
-   This writes `.vercel/project.json`, which holds `orgId` and `projectId`. The `.vercel` folder is ignored by Git, so never commit it.
-
-2. You don't need to connect the Git repository in Vercel. If you already did, leave it connected: `vercel.json` turns off Git deployments.
-3. In **Project Settings → Environment Variables**, add the variables the app reads at runtime and at build time, for **Production** and, if you use preview deployments, **Preview**. [`.env.example`](../.env.example) lists them all; the main ones are in the [README](../README.md#environment-variables). They include `MONGODB_URI`, the JWT secrets, Stripe and Paddle keys, `RESEND_API_KEY`, the Supabase keys, `STRAPI_URL`, `OPENROUTER_API_KEY` and the `NEXT_PUBLIC_*` values. The deploy workflow downloads them with `vercel pull` for the build, so these secrets stay in Vercel and are never stored in GitHub.
-4. In **Project Settings → Functions**, pick the function region closest to your MongoDB cluster.
-5. In **Project Settings → Domains**, add the production domain.
-6. Create a token in **Account Settings → Tokens**, scoped to the team that owns the project. It goes into the `VERCEL_TOKEN` secret.
-
-Vercel reads the Node.js version from `engines.node` in `package.json` (24.x) and the install and build commands from `vercel.json`. Standalone output, which the Docker images use, is turned off automatically in Vercel builds. `next.config.js` also bundles `public/js/config.js` into the server functions, because the server reads that file at runtime.
-
-### 2. GitHub secrets
-
-Add these in **Settings → Secrets and variables → Actions → Secrets**. You can also put the Vercel secrets on the `production` environment instead (see [Environments](#4-environments)).
+Add these in **Settings → Secrets and variables → Actions → Secrets**. The Vercel secrets are listed in the [Vercel deployment guide](VERCEL_DEPLOYMENT.md#2-github-secrets).
 
 | Secret | Used by | Required | Value |
 | --- | --- | --- | --- |
-| `VERCEL_TOKEN` | Deploy Production | Yes | The Vercel token from step 1.6 |
-| `VERCEL_ORG_ID` | Deploy Production | Yes | `orgId` from `.vercel/project.json`. A variable works too. |
-| `VERCEL_PROJECT_ID` | Deploy Production | Yes | `projectId` from `.vercel/project.json`. A variable works too. |
-| `VERCEL_AUTOMATION_BYPASS_SECRET` | Deploy Production | No | The **Protection Bypass for Automation** secret (Project Settings → Deployment Protection). It lets the smoke test reach deployments behind Vercel Authentication. |
 | `DOCKERHUB_USERNAME` | Docker Hub publishing | For Docker Hub | Your Docker Hub username |
 | `DOCKERHUB_TOKEN` | Docker Hub publishing | For Docker Hub | A Docker Hub personal access token with **Read & Write** access (recommended) |
 | `DOCKERHUB_PASSWORD` | Docker Hub publishing | No | Your Docker Hub password. Used only if `DOCKERHUB_TOKEN` is not set, and it fails if the account has two-factor authentication. |
-| `COPILOT_REVIEW_TOKEN` | Copilot Code Review | No | See [Copilot code review](#7-copilot-code-review) |
+| `COPILOT_REVIEW_TOKEN` | Copilot Code Review | No | See [Copilot code review](#5-copilot-code-review) |
 | `DEPENDENCY_UPDATE_TOKEN` | Dependency Updates | No | See [Dependency updates](#dependency-updates) |
 
 `GITHUB_TOKEN` is created for each run; you don't add it. It publishes to GitHub Packages, creates releases and comments on pull requests.
 
-### 3. GitHub variables
+### 2. GitHub variables
 
-All variables are optional. Add them in **Settings → Secrets and variables → Actions → Variables**, or on an environment where the table says so.
+All of these are optional. Add them in **Settings → Secrets and variables → Actions → Variables**. The variables for Vercel deployments are listed in the [Vercel deployment guide](VERCEL_DEPLOYMENT.md#3-github-variables).
 
 | Variable | Used by | Default | Purpose |
 | --- | --- | --- | --- |
-| `VERCEL_AUTO_DEPLOY` | CI/CD Pipeline | Not set | Set to `true` once the Vercel secrets and the production `RUNTIME_CONFIG_JS` are in place, so that every push to `main` deploys production. Until then Deploy Production is skipped, and the run shows a notice. It must be a repository variable, not an environment one. |
-| `SITE_URL` | Deploy Production | The new deployment URL | Address the smoke test checks, for example `https://www.pinegen.ai`. Set it on the **production environment**, so preview deployments keep testing their own URL. |
-| `SMOKE_TEST_PATH` | Deploy Production | `/` | Path to check. `/api/health` also checks that the deployment can reach MongoDB. |
-| `RUNTIME_CONFIG_JS` | Deploy Production | The committed `public/js/config.js` | **Required on the production environment.** The full contents of the `public/js/config.js` to deploy instead of the committed file, which points at QA. See [Production runtime config](#production-runtime-config). |
 | `DOCKERHUB_NAMESPACE` | Docker Hub publishing | `DOCKERHUB_USERNAME` | Docker Hub organization to push to |
 | `DOCKER_PLATFORMS` | Both image publishers | `linux/amd64,linux/arm64` | Platforms to build. The `linux/arm64` build runs under emulation and takes several times longer, so set `linux/amd64` alone if nobody runs the images on ARM. |
 | `NEXT_PUBLIC_APP_URL`, `NEXT_PUBLIC_BACKEND_URL`, `NEXT_PUBLIC_STRAPI_URL`, `NEXT_PUBLIC_MAIN_DOMAIN`, `NEXT_PUBLIC_SUPPORT_CHAT_URL`, `NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY`, `NEXT_PUBLIC_GOOGLE_CLIENT_ID`, `NEXT_PUBLIC_GOOGLE_CALENDAR_BOOKING_URL` | Both image publishers | Empty | Public build-time values baked into the published app image. Vercel builds take these from the Vercel project instead. |
 | `CODE_SECURITY_ON_PRIVATE` | CodeQL, dependency review | Not set | Set to `true` only if the repository is private **and** has GitHub Code Security. |
 | `DEPENDENCY_UPDATE_BASE` | Dependency Updates | `develop` | Branch the dependency pull request targets |
 
-### 4. Environments
-
-Deploy Production runs in a GitHub environment named after the Vercel target: `production` or `preview`. GitHub creates them on the first run. To make production safer, open **Settings → Environments → production** and:
-
-- under **Deployment branches and tags**, allow only `main`, so a manual run from another branch can't deploy production;
-- optionally, add **Required reviewers** to approve each production deployment;
-- add the `SITE_URL` and `RUNTIME_CONFIG_JS` variables here.
-
-#### Production runtime config
-
-`public/js/config.js` defines `window.env`: the backend, CMS and support URLs and the publishable keys that the browser and the server read at runtime. The committed copy points at the QA environment for local development, so production needs its own copy in the `RUNTIME_CONFIG_JS` variable. Deploy Production stops with **QA config in production** if production would get QA hosts, a Stripe test key (`pk_test_`) or `localhost` URLs.
-
-1. Copy `public/js/config.js` to a file outside the repository, for example `~/config.production.js`.
-2. Change the values to production ones: `BACKEND_URL`, `SUPPORT_CHAT_URL` and `SOCKET_IO_URL` to the production hosts, and `STRIPE_PUBLISHABLE_KEY` to the live publishable key (`pk_live_…`). Check the other values too. Keep the line `window.env = {` exactly as it is, because the server looks for that text.
-3. Save it on the production environment, either in **Settings → Environments → production → Environment variables**, or with the GitHub CLI:
-
-   ```bash
-   gh variable set RUNTIME_CONFIG_JS --env production < ~/config.production.js
-   ```
-
-Only public values belong in this file: every visitor's browser downloads it. Server secrets go in the Vercel project's environment variables.
-
-### 5. Repository settings
+### 3. Repository settings
 
 | Where | Setting | Why |
 | --- | --- | --- |
@@ -150,7 +97,7 @@ Only public values belong in this file: every visitor's browser downloads it. Se
 
 Rulesets, auto-merge, CodeQL and dependency review are free on public repositories. On a private repository owned by a personal account they need a paid plan or are not available, so these workflows skip those parts with a notice until the repository is public.
 
-### 6. Docker Hub and GitHub Packages
+### 4. Docker Hub and GitHub Packages
 
 **Docker Hub.** Create a personal access token in **Account settings → Personal access tokens** with Read & Write access, and save it as `DOCKERHUB_TOKEN` next to `DOCKERHUB_USERNAME`. The images are pushed to `docker.io/<namespace>/pinegen` and `docker.io/<namespace>/pinegen-cms`. Docker Hub creates the repositories on the first push with your account's default visibility. Free accounts can only have a limited number of private repositories, so if the images must be private, create the two repositories first.
 
@@ -174,7 +121,7 @@ To check where an image published to GitHub Packages came from:
 gh attestation verify oci://ghcr.io/<owner>/pinegen:1.2.3 --owner <owner>
 ```
 
-### 7. Copilot code review
+### 5. Copilot code review
 
 Choose one:
 
@@ -183,7 +130,7 @@ Choose one:
 
 Copilot follows the review priorities in [`.github/copilot-instructions.md`](../.github/copilot-instructions.md).
 
-### 8. GitHub Marketplace
+### 6. GitHub Marketplace
 
 The root [`action.yml`](../action.yml) is published to the Marketplace from this repository. GitHub requires that:
 
@@ -204,19 +151,7 @@ GitHub has no API for that checkbox, so repeat step 3 for each release that you 
 
 ## Deploying to Vercel
 
-**Automatically.** Once the [one-time setup](#one-time-setup) is done, set the `VERCEL_AUTO_DEPLOY` repository variable to `true`. From then on, merge into `main`. The CI/CD Pipeline runs. When the type check, the tests and the build pass, it calls Deploy Production, which:
-
-1. checks that the Vercel secrets are set;
-2. writes `public/js/config.js` from `RUNTIME_CONFIG_JS`, if that variable is set. For production, it then stops if the file still has QA hosts, Stripe test keys or `localhost` URLs;
-3. runs `vercel pull`, `vercel build --prod` and `vercel deploy --prebuilt --prod`, through the root action;
-4. requests `SITE_URL` + `SMOKE_TEST_PATH` (or the new deployment URL) until it answers, for up to two minutes;
-5. writes the deployment and inspection links to the run summary and to the `production` environment.
-
-Deployments to the same environment run one at a time. A newer deployment that is waiting replaces an older one that is waiting.
-
-**By hand.** Open **Actions → Deploy Production → Run workflow**, pick the branch, then pick `production` or `preview`. A preview deployment is a quick way to try a branch on Vercel.
-
-**Rolling back.** In the Vercel dashboard, open a previous production deployment and choose **Instant Rollback**, or run `vercel rollback`. If the smoke test fails, the workflow fails and the job summary shows what it checked. Vercel has already switched production to the new deployment at that point, so roll back by hand if needed.
+Deploying to Vercel, with its one-time setup, rolling back and troubleshooting, is covered in the [Vercel deployment guide](VERCEL_DEPLOYMENT.md).
 
 ## Releasing a version
 
@@ -240,7 +175,7 @@ The Release workflow then:
 4. publishes both images to Docker Hub, then to GitHub Packages, which still runs if Docker Hub failed;
 5. moves the floating `v1` and `v1.2` tags for the Marketplace action (stable versions only).
 
-Every step can be re-run: an existing release is kept, and images are pushed again with the same tags. Production on Vercel is not part of a release; it follows `main`.
+Every step can be re-run: an existing release is kept, and images are pushed again with the same tags. Production on Vercel is not part of a release; it follows `main` (see the [Vercel deployment guide](VERCEL_DEPLOYMENT.md)).
 
 ## Dependency updates
 
@@ -267,17 +202,13 @@ To lint the workflows, install [actionlint](https://github.com/rhysd/actionlint)
 
 ## Troubleshooting
 
+Deployment problems are covered in the [Vercel deployment guide](VERCEL_DEPLOYMENT.md#troubleshooting).
+
 | Message or symptom | Fix |
 | --- | --- |
-| `Production deploy skipped`, or Deploy production is skipped on pushes to `main` | Production deploys are off until you set the `VERCEL_AUTO_DEPLOY` repository variable to `true`. Add the Vercel secrets first. |
-| `Vercel not configured` in Deploy Production | Add the secrets it lists, from [GitHub secrets](#2-github-secrets). |
-| `QA config in production` | Set `RUNTIME_CONFIG_JS` on the production environment; see [Production runtime config](#production-runtime-config). |
-| `Bad RUNTIME_CONFIG_JS` | The variable must hold the whole file, with the object written exactly as `window.env = {`. |
-| Smoke test warns about HTTP 401 | The deployment is behind Vercel Authentication. Set `SITE_URL` to a public domain, or add `VERCEL_AUTOMATION_BYPASS_SECRET`. |
-| Smoke test fails with 5xx | Check the function logs from the inspection link in the job summary. Missing environment variables in the Vercel project are the usual cause. |
 | `Tag v1.2.0 not found` in Docker Hub or GitHub Packages | The version has no tag yet. Run **Release** with that version instead: it creates the tag and the GitHub release, then publishes the images. Leave the version empty to publish the branch as `edge`. |
 | `unauthorized: incorrect username or password` from Docker Hub | Use an access token in `DOCKERHUB_TOKEN`. Passwords don't work with two-factor authentication. |
-| `GitHub Actions is not permitted to create or approve pull requests` | Turn on the setting in [Repository settings](#5-repository-settings). |
+| `GitHub Actions is not permitted to create or approve pull requests` | Turn on the setting in [Repository settings](#3-repository-settings). |
 | Dependabot pull requests are not merged automatically | Turn on **Allow auto-merge** and require the **CI result** check on `develop`. The run's log says which one is missing. |
 | CodeQL says it was skipped | The repository is private. It runs once the repository is public. |
 | Release stops with `Tag exists` | Pick a new version, or re-run the Release run of the existing tag. |

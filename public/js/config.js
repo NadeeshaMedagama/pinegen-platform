@@ -2,7 +2,7 @@
 // Everything here is public: every visitor's browser downloads this file, so never
 // put secrets in it. This committed copy points at the QA environment for local
 // development. Production deployments replace it with the RUNTIME_CONFIG_JS
-// variable of the GitHub "production" environment (see docs/CI_CD.md), and Deploy
+// variable of the GitHub "production" environment (see docs/VERCEL_DEPLOYMENT.md), and Deploy
 // Production stops if production would get QA hosts, test keys or localhost URLs.
 // Keep the window.env assignment below formatted as it is: the server looks for it.
 //
