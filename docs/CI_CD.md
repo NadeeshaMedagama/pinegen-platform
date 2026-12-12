@@ -30,6 +30,7 @@ pull request ──► CI/CD Pipeline ─► CI result (required check)
 
 push to develop ──► CI/CD Pipeline
 push to main ─────► CI/CD Pipeline ──(type check, tests, build pass)──► Deploy Production ──► Vercel
+                                     (only when the VERCEL_AUTO_DEPLOY variable is true)
 
 tag v1.2.0 ──► Release ──► Verify (the full CI/CD Pipeline)
                       ──► GitHub release with generated notes
@@ -43,7 +44,7 @@ Production runs on **Vercel**. The workflows build the app on the GitHub runner 
 
 | Workflow | File | Runs on | What it does |
 | --- | --- | --- | --- |
-| CI/CD Pipeline | `ci-cd.yml` | Pull requests and pushes to `main` and `develop`, manual | Type check (`npm run lint`), Jest with coverage and the geo worker sync check, production build, Docker build of both images (not pushed), dependency review on pull requests. The **CI result** job sums them up for branch protection. On a push to `main` it then calls Deploy Production. |
+| CI/CD Pipeline | `ci-cd.yml` | Pull requests and pushes to `main` and `develop`, manual | Type check (`npm run lint`), Jest with coverage and the geo worker sync check, production build, Docker build of both images (not pushed), dependency review on pull requests. The **CI result** job sums them up for branch protection. On a push to `main` it then calls Deploy Production, if the `VERCEL_AUTO_DEPLOY` variable is `true`. |
 | Deploy Production | `deploy-production.yml` | Called by the CI/CD Pipeline, manual (production or preview) | Builds and deploys to Vercel with the root action, then smoke-tests the site. |
 | Release | `release.yml` | A pushed `v*` tag, manual with a version | Verifies the version with the full pipeline, creates the GitHub release, then calls the three publish workflows. |
 | Publish Images to Docker Hub | `publish-dockerhub.yml` | Called by Release, manual | Builds `pinegen` and `pinegen-cms` for `linux/amd64` and `linux/arm64` and pushes them to Docker Hub, with SBOM and provenance. |
@@ -105,6 +106,7 @@ All variables are optional. Add them in **Settings → Secrets and variables →
 
 | Variable | Used by | Default | Purpose |
 | --- | --- | --- | --- |
+| `VERCEL_AUTO_DEPLOY` | CI/CD Pipeline | Not set | Set to `true` once the Vercel secrets and the production `RUNTIME_CONFIG_JS` are in place, so that every push to `main` deploys production. Until then Deploy Production is skipped, and the run shows a notice. It must be a repository variable, not an environment one. |
 | `SITE_URL` | Deploy Production | The new deployment URL | Address the smoke test checks, for example `https://www.pinegen.ai`. Set it on the **production environment**, so preview deployments keep testing their own URL. |
 | `SMOKE_TEST_PATH` | Deploy Production | `/` | Path to check. `/api/health` also checks that the deployment can reach MongoDB. |
 | `RUNTIME_CONFIG_JS` | Deploy Production | The committed `public/js/config.js` | **Required on the production environment.** The full contents of the `public/js/config.js` to deploy instead of the committed file, which points at QA. See [Production runtime config](#production-runtime-config). |
@@ -164,7 +166,7 @@ Rulesets, auto-merge, CodeQL and dependency review are free on public repositori
 | `latest` | Only for stable versions. A pre-release such as `v1.3.0-rc.1` gets only its version tag (`1.3.0-rc.1`) and the commit tag. |
 | Commit | `sha-<short sha>` |
 
-A manual run without a version publishes `edge` and `sha-<short sha>` tags from the selected branch.
+A manual run without a version publishes `edge` and `sha-<short sha>` tags from the selected branch. A manual run with a version publishes an existing release tag again, so the tag must exist; to publish a new version, run [Release](#releasing-a-version), which creates the tag first.
 
 To check where an image published to GitHub Packages came from:
 
@@ -202,7 +204,7 @@ GitHub has no API for that checkbox, so repeat step 3 for each release that you 
 
 ## Deploying to Vercel
 
-**Automatically.** Merge into `main`. The CI/CD Pipeline runs. When the type check, the tests and the build pass, it calls Deploy Production, which:
+**Automatically.** Once the [one-time setup](#one-time-setup) is done, set the `VERCEL_AUTO_DEPLOY` repository variable to `true`. From then on, merge into `main`. The CI/CD Pipeline runs. When the type check, the tests and the build pass, it calls Deploy Production, which:
 
 1. checks that the Vercel secrets are set;
 2. writes `public/js/config.js` from `RUNTIME_CONFIG_JS`, if that variable is set. For production, it then stops if the file still has QA hosts, Stripe test keys or `localhost` URLs;
@@ -267,11 +269,13 @@ To lint the workflows, install [actionlint](https://github.com/rhysd/actionlint)
 
 | Message or symptom | Fix |
 | --- | --- |
+| `Production deploy skipped`, or Deploy production is skipped on pushes to `main` | Production deploys are off until you set the `VERCEL_AUTO_DEPLOY` repository variable to `true`. Add the Vercel secrets first. |
 | `Vercel not configured` in Deploy Production | Add the secrets it lists, from [GitHub secrets](#2-github-secrets). |
 | `QA config in production` | Set `RUNTIME_CONFIG_JS` on the production environment; see [Production runtime config](#production-runtime-config). |
 | `Bad RUNTIME_CONFIG_JS` | The variable must hold the whole file, with the object written exactly as `window.env = {`. |
 | Smoke test warns about HTTP 401 | The deployment is behind Vercel Authentication. Set `SITE_URL` to a public domain, or add `VERCEL_AUTOMATION_BYPASS_SECRET`. |
 | Smoke test fails with 5xx | Check the function logs from the inspection link in the job summary. Missing environment variables in the Vercel project are the usual cause. |
+| `Tag v1.2.0 not found` in Docker Hub or GitHub Packages | The version has no tag yet. Run **Release** with that version instead: it creates the tag and the GitHub release, then publishes the images. Leave the version empty to publish the branch as `edge`. |
 | `unauthorized: incorrect username or password` from Docker Hub | Use an access token in `DOCKERHUB_TOKEN`. Passwords don't work with two-factor authentication. |
 | `GitHub Actions is not permitted to create or approve pull requests` | Turn on the setting in [Repository settings](#5-repository-settings). |
 | Dependabot pull requests are not merged automatically | Turn on **Allow auto-merge** and require the **CI result** check on `develop`. The run's log says which one is missing. |
